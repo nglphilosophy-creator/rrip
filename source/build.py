@@ -7,6 +7,7 @@ Writes index.html to the folder above this one (the root of the website) and
 review/affiliations.csv in this folder, and prints warnings
 about anything in the data that looks wrong. Uses only the Python standard library.
 """
+import html
 import csv, json, html, os, re, sys
 from collections import OrderedDict, defaultdict
 
@@ -275,6 +276,28 @@ for c in CY:
 </div>
 """)
 values["cycle_cards"] = "\n".join(cards)
+
+# Topic breakdown: one area per distinct paper, so co-authored papers count once
+_topic, _seen = defaultdict(int), set()
+for r in read("cycle_papers.csv"):
+    key = (r["title"].strip().lower(), r["journal"])
+    if key in _seen:
+        continue
+    _seen.add(key)
+    if not r.get("area", "").strip():
+        warn(f"cycle_papers.csv: “{r['title']}” needs an area")
+        continue
+    _topic[r["area"].strip()] += 1
+_tn = sum(_topic.values())
+_tmax = max(_topic.values()) if _topic else 1
+values["cycle_topic_n"] = _tn
+values["cycle_topics"] = "\n".join(
+    f'''            <div class="topic-bar-row">
+                <span class="topic-bar-label">{html.escape(a)}</span>
+                <div class="topic-bar-track"><div class="topic-bar-fill" style="width: {round(100 * n / _tmax)}%;"></div></div>
+                <span class="topic-bar-value">{round(100 * n / _tn)}%</span>
+            </div>'''
+    for a, n in sorted(_topic.items(), key=lambda kv: (-kv[1], kv[0])))
 
 # ------------------------------------------------------------------ PGR and APDA
 pgr = []
