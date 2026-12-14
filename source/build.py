@@ -266,9 +266,10 @@ for c in CY:
             <span class="journal">{esc(a['j'])}</span>
             <span class="title">{link(a['u'], esc(a['t'] + ' ' + a['r']))}</span>
         </div>""" for a in cy.values())
+        note = f'<span class="cycle-old"> · completed before {FIRST}, not counted</span>' if c["old"][k] else ""
         blocks.append(f"""
     <div class="cycle-block">
-        <div class="cycle-label">Cycle {k + 1:02d}</div>{arts}
+        <div class="cycle-label">Cycle {k + 1:02d}{note}</div>{arts}
     </div>""")
     cards.append(f"""<div class="philosopher-card">
     <span class="p-name">{link(c['u'], esc(c['p']))}</span>
