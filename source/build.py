@@ -41,8 +41,8 @@ departments = OrderedDict()
 for r in read("departments.csv"):
     if r["department"] in departments:
         warn(f"departments.csv: “{r['department']}” is listed twice")
-    if r["phd"] not in ("yes", "no"):
-        warn(f"departments.csv: phd for “{r['department']}” should be yes or no")
+    if r["phd"] not in ("yes", "no", "ma"):
+        warn(f"departments.csv: phd for “{r['department']}” should be yes, no, or ma (highest degree an MA)")
     departments[r["department"]] = r
 
 def has_phd(dept):
@@ -252,7 +252,7 @@ out["CY_URLS"] = {d: r["website"] for d, r in departments.items() if r["website"
 for c in CY:
     if c["d"] and not departments.get(c["d"], {}).get("region"):
         warn(f"departments.csv: {c['d']} needs a region for the Cycle page’s demographics")
-out["AGG_NON_PHD"] = [d for d, r in departments.items() if r["phd"] == "no"]
+out["AGG_NON_PHD"] = [d for d, r in departments.items() if r["phd"] != "yes"]
 
 esc = lambda x: html.escape(str(x), quote=True)
 def link(url, text):
@@ -331,6 +331,54 @@ values["field_size"] = int(round(n_prog, -1))
 values["top20_share"] = ORD.get(round(n_prog / 20), f"{round(n_prog / 20)}th")
 values["top25_share"] = ORD.get(round(n_prog / 25), f"{round(n_prog / 25)}th")
 values["top10_share"] = ORD.get(round(n_prog / 10), f"{round(n_prog / 10)}th")
+
+# ------------------------------------------------------------------ MA programs
+# Departments whose highest philosophy degree is the MA (phd = "ma"), credited from the same six sources.
+MA_SET = {d for d, r in departments.items() if r["phd"] == "ma"}
+_ma = OrderedDict()
+def _ma_add(printed, src, label, pts=1):
+    key = lookup.get(printed.strip())
+    if key is None:
+        return
+    d = people[key]["department"]
+    if d not in MA_SET:
+        return
+    e = _ma.setdefault(d, {"d": d, "r": departments[d]["region"], "s": defaultdict(float), "p": OrderedDict()})
+    e["s"][src] += pts
+    e["p"].setdefault(key, []).append([src, label, pts])
+for c in CY:
+    for k, cy in enumerate(c["cycles"]):
+        if not c["old"][k]:
+            yrs = [x["y"] for x in cy.values() if isinstance(x["y"], int)]
+            _ma_add(c["p"], "cycle", f"Cycle completed {max(yrs) if yrs else 'forthcoming'}")
+for x in SELECTIONS:
+    for n in x["a"].split(", "):
+        _ma_add(n, "pa", f"Philosopher’s Annual, volume {x['v']} ({x['y']})")
+for c in CREDITS:
+    _ma_add(c["p"], "sanders", f"{c['z']} prize, {c['r'].lower()} ({c['y']})", 1 if c["r"] == "Winner" else 0.5)
+for b in BOOKS:
+    if b[1] >= FIRST:
+        _ma_add(b[2], "books", f"<em>{html.escape(b[4])}</em>, {b[0]}{' honorable mention' if b[3] == 'HM' else ''} ({b[1]})", 1 if b[3] == "W" else 0.5)
+for a in CITES:
+    if a["y"] >= FIRST:
+        for n, _, _ in a["a"]:
+            _ma_add(n, "cites", f"“{html.escape(a['t'])}” ({a['y']})")
+for e in SEP:
+    for n, _, _ in e["a"]:
+        _ma_add(n, "sep", f'<a class="journal-link" href="https://plato.stanford.edu/entries/{e["s"]}/">{html.escape(e["t"])}</a>')
+_keys = ["cycle", "pa", "sanders", "books", "cites", "sep"]
+_mx = {k: max([e["s"][k] for e in _ma.values()] + [0]) for k in _keys}
+MA_DEPTS = []
+for e in _ma.values():
+    score = sum((e["s"][k] / _mx[k] * 100) if _mx[k] else 0 for k in _keys) / len(_keys)
+    MA_DEPTS.append({"d": e["d"], "r": e["r"], "u": departments[e["d"]]["website"], "s": {k: e["s"][k] for k in _keys if e["s"][k]},
+                     "c": round(score, 1), "p": [[n, items] for n, items in e["p"].items()]})
+MA_DEPTS.sort(key=lambda e: (-e["c"], e["d"]))
+for d in sorted(MA_SET - set(_ma)):
+    warn(f"departments.csv: MA department “{d}” has no credited items")
+out["MA_DEPTS"] = MA_DEPTS
+values["ma_depts"] = len(MA_DEPTS)
+values["ma_people"] = sum(len(e["p"]) for e in MA_DEPTS)
 
 # ------------------------------------------------------------------ fill the template
 for k, v in settings.items():

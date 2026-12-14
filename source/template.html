@@ -675,6 +675,7 @@
     <span class="nav-group-label">Further Context</span>
     <button class="site-nav-btn" id="nav-gourmet" onclick="showMainSection('gourmet')" title="The combined picture compared with the Philosophical Gourmet Report">PGR</button>
     <button class="site-nav-btn" id="nav-apda" onclick="showMainSection('apda')" title="The combined picture compared with APDA placement data">APDA</button>
+    <button class="site-nav-btn" id="nav-ma" onclick="showMainSection('ma')" title="Departments whose highest philosophy degree is the MA">MA Programs</button>
     <button class="site-nav-btn" id="nav-why" onclick="showMainSection('why')" title="What this site is for">Why?</button>
     </span>
 </nav>
@@ -763,7 +764,7 @@
             <li><strong>Weightings:</strong> Under a given weighting, a department’s score is the weighted average of its six rescaled scores, and departments are ordered by score. The site considers every weighting in which each source counts ½, 1, or 2, which comes to <span id="rb-n"></span> distinct weightings once those that differ only in scale are set aside. No source ever counts more than four times as much as another.</li>
             <li><strong>Ranges and groups:</strong> A department’s range runs from its best to its worst position across those weightings. The groups collect departments by how they fare across all of them. Any single weighting would be contestable, so the site doesn’t pick one. The groups show what holds whichever is chosen.</li>
             <li><strong>Elsewhere on the site:</strong> Comparisons with the Gourmet and with APDA use each department’s median position across the weightings.</li>
-            <li><strong>Departments:</strong> PhD-granting philosophy departments with credit from at least one source.</li>
+            <li><strong>Departments:</strong> PhD-granting philosophy departments with credit from at least one source. Departments whose highest philosophy degree is the MA have <a class="journal-link" href="#ma-programs" onclick="showMainSection('ma'); return false;">their own page</a>.</li>
             <li><strong>Affiliations:</strong> Credit follows each person’s current post. A joint appointment in philosophy, or a formal membership in a university’s philosophy faculty, counts even when the person’s primary post lies elsewhere. Courtesy, affiliate, and visiting listings do not count.</li>
             <li><strong>Small numbers:</strong> Totals are small, so a single hire or departure can move a department several places. The groups are best read as a rough sketch rather than a fine-grained measurement.</li>
         </ul>
@@ -1395,6 +1396,45 @@
 
 </div><!-- end #section-sep -->
 
+<div id="section-ma" class="page-view">
+
+    <div class="top-section" style="margin-bottom: 2.5rem;">
+        <header>
+            <h1>Terminal MA Programs</h1>
+            <div class="description">
+                <p>The rankings elsewhere on the site cover departments that grant a PhD in philosophy. Many philosophers with recognized research teach in departments whose highest philosophy degree is the MA, and the site’s six sources record their work as well. This page credits that work to those departments under the same rules, so that MA programs can be compared with one another. These departments stay out of the overall rankings.</p>
+            </div>
+        </header>
+    </div>
+
+    <div class="stat-row" id="ma-stats"></div>
+
+    <div class="pa-toolbar">
+        <div>
+            <h2>Departments</h2>
+            <div class="pa-meta" id="ma-meta"></div>
+        </div>
+    </div>
+    <table class="pa-table">
+        <thead><tr><th class="pa-rank">#</th><th>Department</th><th class="pa-num">Combined</th><th class="pa-num">Cycles</th><th class="pa-num">Phil. Annual</th><th class="pa-num">Prizes</th><th class="pa-num">Books</th><th class="pa-num">Cited</th><th class="pa-num">SEP</th><th>Philosophers</th></tr></thead>
+        <tbody id="ma-tbody"></tbody>
+    </table>
+
+    <section class="criteria-section">
+        <h2>How the Tally Works</h2>
+        <ul style="margin: 0; padding-left: 1.2rem;">
+            <li><strong>Departments:</strong> Departments in the United States and Canada whose highest philosophy degree is the MA. Degree status comes from the <a class="journal-link" href="https://gradguide.apaonline.org/">APA Guide to Graduate Programs</a> or from the department’s own pages. A department that offers an MA alongside a PhD appears in the main rankings instead.</li>
+            <li><strong>Sources and points:</strong> The same six sources, windows, and points as the rest of the site. Credit follows each person’s current post under the same rules, so it goes only to active faculty in permanent research-track posts, and a joint appointment in philosophy counts.</li>
+            <li><strong>Combined score:</strong> Each source is rescaled so that the top MA department scores 100, and the combined score averages the six. A source in which no MA department has credit counts as zero for everyone.</li>
+            <li><strong>Coverage:</strong> Only departments with at least one credited item are listed. Faculty whose department’s degree status or own current post could not be confirmed earn no credit.</li>
+            <li><strong>Small numbers:</strong> Most departments here have a handful of items, so a single hire or departure can move a department many places.</li>
+        </ul>
+    </section>
+
+    <p class="pa-meta">Tally current as of {{as_of}}.</p>
+
+</div><!-- end #section-ma -->
+
 
 
 
@@ -1424,6 +1464,7 @@
         'books':       { section: 'section-books',       nav: 'nav-books',       hash: '#books' },
         'cites':       { section: 'section-cites',       nav: 'nav-cites',       hash: '#citations' },
         'sep':         { section: 'section-sep',         nav: 'nav-sep',         hash: '#encyclopedia' },
+        'ma':          { section: 'section-ma',          nav: 'nav-ma',          hash: '#ma-programs' },
         'why':         { section: 'section-why',         nav: 'nav-why',         hash: '#why' }
     };
     const PA_VIEWS = ['top23', 'volumes'];
@@ -1461,6 +1502,8 @@
             showMainSection('cites', false);
         } else if (h === 'encyclopedia') {
             showMainSection('sep', false);
+        } else if (h === 'ma-programs') {
+            showMainSection('ma', false);
         } else if (h === 'why') {
             showMainSection('why', false);
         } else {
@@ -2932,6 +2975,46 @@
         }
         q.addEventListener("input", drawEntries);
         drawEntries();
+    })();
+
+    (function renderMa() {
+        const MA = {{json:MA_DEPTS}};
+        const KEYS = ["cycle", "pa", "sanders", "books", "cites", "sep"];
+        const LAB = { cycle: "Cycle", pa: "Philosopher’s Annual", sanders: "Essay and article prize", books: "Book prize", cites: "Most-cited article", sep: "SEP entry" };
+        const fmt = v => v ? (Number.isInteger(v) ? v : v.toFixed(1)) : "–";
+        let prev = null, rank = 0;
+        MA.forEach((r, i) => { if (r.c !== prev) { rank = i + 1; prev = r.c; } r.rank = rank; });
+        const nItems = MA.reduce((s, r) => s + r.p.reduce((t, [, it]) => t + it.length, 0), 0);
+        document.getElementById("ma-stats").innerHTML = [
+            [MA.length, "Departments with credit"],
+            [MA.reduce((s, r) => s + r.p.length, 0), "Credited philosophers"],
+            [nItems, "Credited items"]
+        ].map(([n, l]) => `<div class="stat-card"><span class="stat-number">${n}</span><span class="stat-label">${l}</span></div>`).join("");
+        const names = r => r.p.map(([n]) => n).sort((a, b) => getSurname(a).localeCompare(getSurname(b))).map(getSurname).join(", ");
+        const drawer = r => `<div class="pa-drawer-grid">${r.p.slice().sort((a, b) => b[1].length - a[1].length || getSurname(a[0]).localeCompare(getSurname(b[0]))).map(([n, items]) => `
+            <div class="pa-faculty-card">
+                <div class="pa-faculty-top"><span>${n}</span><span class="pa-vol-tag">${items.length} ${items.length === 1 ? "item" : "items"}</span></div>
+                <ul class="sp-award-list">${items.map(([k, label, pts]) => `<li>${LAB[k]}: ${label}${pts !== 1 ? ` <span class="sp-rec-tag">${pts} pt</span>` : ""}</li>`).join("")}</ul>
+            </div>`).join("")}</div>`;
+        const open = new Set(), tbody = document.getElementById("ma-tbody");
+        function draw() {
+            tbody.innerHTML = MA.map(r => `
+            <tr class="pa-data-row${open.has(r.d) ? " expanded" : ""}" data-dept="${r.d}"><td class="pa-rank">${r.rank}</td><td class="pa-dept"><span class="pa-caret">▶</span> ${r.d}</td>
+            <td class="pa-num"><strong>${r.c.toFixed(1)}</strong></td>${KEYS.map(k => `<td class="pa-num">${fmt(r.s[k])}</td>`).join("")}
+            <td class="pa-surnames">${names(r)}</td></tr>` +
+            (open.has(r.d) ? `<tr class="pa-drawer"><td colspan="10">${drawer(r)}</td></tr>` : "")).join("");
+        }
+        tbody.addEventListener("click", ev => {
+            if (ev.target.closest("a")) return;
+            const tr = ev.target.closest("tr.pa-data-row");
+            if (!tr) return;
+            const d = tr.dataset.dept;
+            open.has(d) ? open.delete(d) : open.add(d);
+            draw();
+        });
+        draw();
+        document.getElementById("ma-meta").textContent =
+            `${MA.length} departments · combined score out of 100 · Click any row to see each philosopher’s items`;
     })();
 
     // Wrap every data table in a horizontal scroll box (phones).
