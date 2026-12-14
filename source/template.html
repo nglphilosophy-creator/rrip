@@ -73,6 +73,9 @@
         .p-name { font-size: 1.5rem; font-weight: 800; display: block; }
         .p-dept { color: #718096; font-size: 0.85rem; margin-bottom: 1.5rem; display: block; font-weight: 600; }
         
+        .vh-list { list-style: none; padding: 0; }
+        .vh-list li { margin: 0 0 0.6rem; }
+        .vh-date { font-weight: 600; margin-right: 0.4rem; }
         .cycle-old { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.75; }
         .cycle-label { font-size: 0.65rem; background: #2d3748; color: white; padding: 2px 8px; border-radius: 4px; font-weight: 800; margin-bottom: 1rem; display: inline-block; }
         .article { font-size: 0.85rem; margin-bottom: 0.5rem; display: flex; align-items: flex-start; }
@@ -767,7 +770,13 @@
         <p style="margin: 1rem 0 0;">For a comparison with the reputational rankings of the <em>Philosophical Gourmet Report</em>, see <a class="journal-link" href="#gourmet" onclick="showMainSection('gourmet'); return false;">Compared with the Gourmet</a>. For what the site is for and what it leaves out, see <a class="journal-link" href="#why" onclick="showMainSection('why'); return false;">Why?</a></p>
     </section>
 
-
+    <section class="criteria-section" id="version-history">
+        <h3>Version History</h3>
+        <p>Changes to what the site counts and how, newest first. Routine corrections to affiliations and data are not listed.</p>
+        <ul class="vh-list">
+{{changelog}}
+        </ul>
+    </section>
 
 </div><!-- end #section-home -->
 

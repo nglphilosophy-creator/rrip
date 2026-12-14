@@ -292,6 +292,14 @@ for r in read("cycle_papers.csv"):
 _tn = sum(_topic.values())
 _tmax = max(_topic.values()) if _topic else 1
 values["cycle_topic_n"] = _tn
+_months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+def _longdate(d):
+    y, m, dd = d.split("-")
+    return f"{_months[int(m) - 1]} {int(dd)}, {y}"
+values["changelog"] = "\n".join(
+    f'            <li><span class="vh-date">{_longdate(r["date"])}</span> {r["change"]}</li>'
+    for r in sorted(read("changelog.csv"), key=lambda r: r["date"], reverse=True))
+
 values["cycle_topics"] = "\n".join(
     f'''            <div class="topic-bar-row">
                 <span class="topic-bar-label">{html.escape(a)}</span>
