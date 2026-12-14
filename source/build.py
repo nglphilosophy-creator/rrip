@@ -137,7 +137,11 @@ values = {
 # ------------------------------------------------------------------ Sanders
 SP_POINTS = {"Winner", "Runner-up", "Honorable mention"}
 CREDITS, RECIP = [], OrderedDict()
+_sp_early = 0
 for r in read("sanders_prizes.csv"):
+    if year(r["year"], "sanders_prizes.csv") < FIRST:
+        _sp_early += 1
+        continue
     if r["result"] not in SP_POINTS:
         warn(f"sanders_prizes.csv: result “{r['result']}” for {r['recipient']} should be Winner, Runner-up, or Honorable mention")
     CREDITS.append({"p": r["recipient"], "z": r["prize"], "y": year(r["year"], "sanders_prizes.csv"), "r": r["result"]})
@@ -184,7 +188,7 @@ values["ct_last"] = max(max(c["l"]) for c in CITES)
 
 # ------------------------------------------------------------------ Stanford Encyclopedia of Philosophy
 SEP = []
-_sep_cut = settings.get("sep_cutoff", "1996-12-13")
+_sep_cut = f"{FIRST}-01-01"
 _sep_out = 0
 for r in read("sep_entries.csv"):
     _latest = max(r.get("first_published", ""), r.get("revised", ""))
@@ -201,12 +205,11 @@ for r in read("sep_entries.csv"):
 out["SEP_ENTRIES"] = SEP
 values["sep_entries"] = len(SEP)
 values["sep_excluded"] = _sep_out
-values["sep_window"] = settings.get("sep_window", "thirty years")
-values["sep_cutoff_text"] = settings.get("sep_cutoff_text", "December 1996")
+values["sep_cutoff_text"] = str(FIRST)
 if _sep_out == 0:
     values["sep_window_note"] = "Every current entry meets that test, since the Encyclopedia keeps its entries under revision."
 else:
-    values["sep_window_note"] = f"{_sep_out:,} {'entry falls' if _sep_out == 1 else 'entries fall'} outside the window and {'does' if _sep_out == 1 else 'do'} not count."
+    values["sep_window_note"] = f"This leaves out {_sep_out:,} of the Encyclopedia’s {len(SEP) + _sep_out:,} current {'entry' if len(SEP) + _sep_out == 1 else 'entries'}."
 values["sep_as_of"] = settings.get("sep_as_of", settings["as_of"])
 
 # ------------------------------------------------------------------ The Cycle
@@ -236,9 +239,10 @@ for c in cyclers:
             warn(f"cycle_papers.csv: {name}’s cycle {k} has {len(cy)} papers, not 5")
     if not cycles:
         warn(f"cyclers.csv: {name} has no papers in cycle_papers.csv")
-    if d and has_phd(d):
-        totals[d] += len(cycles)
-    CY.append({"p": name, "u": c["website"], "d": d, "cycles": cycles})
+    old = [all(isinstance(x["y"], int) for x in cy.values()) and max(x["y"] for x in cy.values()) < FIRST for cy in cycles]
+    if d and has_phd(d) and old.count(False):
+        totals[d] += old.count(False)
+    CY.append({"p": name, "u": c["website"], "d": d, "cycles": cycles, "old": old})
 out["CY_CYCLERS"] = CY
 out["CYCLE_TOTALS"] = dict(sorted(totals.items(), key=lambda kv: (-kv[1], kv[0])))
 out["CY_WOMEN"] = [c["cycler"] for c in cyclers if c["woman"].lower() == "yes"]

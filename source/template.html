@@ -837,6 +837,7 @@
     <h2>Department Cycle Criteria</h2>
     <ul style="margin: 0; padding-left: 1.2rem;">
         <li><strong>Active Faculty:</strong> Only cycles from full-time faculty members count toward a department's total.</li>
+        <li><strong>Window:</strong> A cycle counts toward a department’s total only if it was completed in {{first_year}} or later, as with the site’s other sources. Earlier cycles still appear in the history and statistics below.</li>
         <li><strong>Affiliations:</strong> A joint appointment in philosophy, or a formal membership in a university’s philosophy faculty, counts even when the cycler’s primary post lies elsewhere. Courtesy, affiliate, and visiting listings do not count.</li>
         <li><strong>Authorship:</strong> Single-authored and multi-authored articles qualify.</li>
         <li><strong>Article Type:</strong> Only original, refereed, stand-alone articles count.</li>
@@ -1390,7 +1391,7 @@
         <header>
             <h1>Stanford Encyclopedia of Philosophy</h1>
             <div class="description">
-                <p>The <a class="journal-link" href="https://plato.stanford.edu">Stanford Encyclopedia of Philosophy</a> asks recognized specialists to write and maintain its entries, and a subject editor reviews each entry before it appears. Being asked to write one reflects standing in a field, which the site’s other sources capture only indirectly. This page takes every entry in the Encyclopedia’s table of contents as of {{sep_as_of}} that was first published or substantively revised in the past {{sep_window}}, credits each author’s current department, and counts entries.</p>
+                <p>The <a class="journal-link" href="https://plato.stanford.edu">Stanford Encyclopedia of Philosophy</a> asks recognized specialists to write and maintain its entries, and a subject editor reviews each entry before it appears. Being asked to write one reflects standing in a field, which the site’s other sources capture only indirectly. This page takes every entry in the Encyclopedia’s table of contents as of {{sep_as_of}} that was first published or substantively revised in {{first_year}} or later, credits each author’s current department, and counts entries.</p>
             </div>
         </header>
     </div>
@@ -1423,7 +1424,7 @@
     <section class="criteria-section">
         <h2>How the Tally Works</h2>
         <ul style="margin: 0; padding-left: 1.2rem;">
-            <li><strong>Source:</strong> The author credits on every entry in the Encyclopedia’s table of contents as of {{sep_as_of}}. An entry counts if it first appeared, or last had a substantive revision, within the past {{sep_window}}, that is, since {{sep_cutoff_text}}, going by the dates at the foot of each entry. {{sep_window_note}} The Encyclopedia also replaces authors when it rewrites an entry. Credit follows the author line the Encyclopedia gives for each entry, including authors who have since handed an entry to a co-author or successor.</li>
+            <li><strong>Source:</strong> The author credits on every entry in the Encyclopedia’s table of contents as of {{sep_as_of}}. An entry counts if it first appeared, or last had a substantive revision, in {{first_year}} or later, going by the dates at the foot of each entry. {{sep_window_note}} The Encyclopedia also replaces authors when it rewrites an entry. Credit follows the author line the Encyclopedia gives for each entry, including authors who have since handed an entry to a co-author or successor.</li>
             <li><strong>Points:</strong> Each entry earns 1 point. Each co-author earns full credit, as with the prizes, and a philosopher who has written several entries earns a point for each.</li>
             <li><strong>Affiliations:</strong> Credit follows each author’s current post, under the same rule as the rest of the site. Authors earn credit only with a permanent research-track post, whether a tenure-track or tenured professorship or a permanent research post in a philosophy unit, in a department with a PhD program. Fixed-term and teaching-track posts earn none, as do authors who are emeritus, over 85, or whose current post could not be confirmed.</li>
             <li><strong>Joint appointments:</strong> As elsewhere on the site, a joint appointment in philosophy, or formal membership in a university’s philosophy faculty, counts even when the author’s main post lies in another department. Listing as affiliated faculty without an appointment does not count.</li>
@@ -2063,7 +2064,7 @@
         const list = (pairs, unit, fmt) => pairs.sort((a, b) => (b[1] - a[1]) || getSurname(a[0]).localeCompare(getSurname(b[0])))
             .map(([n, v]) => `${getSurname(n)} (${fmt ? fmt(v) : v} ${v === 1 || v === 0.5 ? unit : unit + "s"})`).join(", ");
         const out = {};
-        out.cycle = list(CY_CYCLERS.filter(c => c.d === dept).map(c => [c.p, c.cycles.length]), "cycle");
+        out.cycle = list(CY_CYCLERS.filter(c => c.d === dept && cyCount(c)).map(c => [c.p, cyCount(c)]), "cycle");
         out.pa = list(AUTHORS_DATA.filter(a => a.c && a.d === dept).map(a => [a.p, a.s]), "selection");
         const sp = SP_DEPARTMENTS.find(d => d.dept === dept);
         out.sanders = sp ? list(sp.faculty.map(f => [f.p, f.pts]), "pt", spFmt) : "";
@@ -2215,7 +2216,7 @@
         { key: "cites", section: "cites", unit: "articles",
           text: "Articles on Brian Weatherson’s yearly lists of the most-cited recent articles in philosophy journals, {{first_year}}–{{ct_last}}." },
         { key: "sep", section: "sep", unit: "entries",
-          text: "Authorship of the {{sep_entries}} current entries in the <em>Stanford Encyclopedia of Philosophy</em>, credited to each author’s department." }
+          text: "Authorship of the {{sep_entries}} entries in the <em>Stanford Encyclopedia of Philosophy</em> first published or substantively revised in {{first_year}} or later, credited to each author’s department." }
     ];
     document.getElementById("home-cards").innerHTML = HOME_CARDS.map(c => {
         const totals = AGG_SOURCES[c.key].totals;
@@ -2533,6 +2534,7 @@
     // =========================================================================
     const CY_JOURNALS = ["Phil Review", "Noûs", "Mind", "PPR", "J. Phil"];
     const CY_CYCLERS = {{json:CY_CYCLERS}};
+    function cyCount(c) { return c.old.filter(o => !o).length; }
 
     // ---- Fun with the Data, computed from CY_CYCLERS ----
     // Generated from data/cyclers.csv and data/departments.csv.
@@ -2737,17 +2739,17 @@
     (function renderCycle() {
         const sn = p => p.split(/\s+/).slice(-1)[0];
         const byDept = {};
-        CY_CYCLERS.forEach(c => { (byDept[c.d] = byDept[c.d] || []).push(c); });
+        CY_CYCLERS.filter(c => cyCount(c)).forEach(c => { (byDept[c.d] = byDept[c.d] || []).push(c); });
         const depts = Object.keys(byDept).map(d => {
-            const cs = byDept[d].slice().sort((a, b) => (b.cycles.length - a.cycles.length) || sn(a.p).localeCompare(sn(b.p)));
-            return { dept: d, cyclers: cs, cycles: cs.reduce((s, c) => s + c.cycles.length, 0) };
+            const cs = byDept[d].slice().sort((a, b) => (cyCount(b) - cyCount(a)) || sn(a.p).localeCompare(sn(b.p)));
+            return { dept: d, cyclers: cs, cycles: cs.reduce((s, c) => s + cyCount(c), 0) };
         }).sort((a, b) => (b.cycles - a.cycles) || (b.cyclers.length - a.cyclers.length) || a.dept.localeCompare(b.dept));
         let prev = null, rank = 0;
         depts.forEach((d, i) => { if (d.cycles !== prev) { rank = i + 1; prev = d.cycles; } d.rank = rank; });
 
         const total = depts.reduce((s, d) => s + d.cycles, 0);
         document.getElementById("cy-meta").textContent =
-            `${depts.length} departments · ${total} cycles by ${CY_CYCLERS.length} philosophers · Click any row to see the cycles`;
+            `${depts.length} departments · ${total} cycles by ${depts.reduce((s, d) => s + d.cyclers.length, 0)} philosophers since {{first_year}} · Click any row to see the cycles`;
 
         const done = cyc => CY_JOURNALS.some(j => typeof cyc[j].y !== "number") ? "forthcoming" : Math.max(...CY_JOURNALS.map(j => cyc[j].y));
         const drawer = d => `
@@ -2758,10 +2760,10 @@
             ${d.cyclers.map(c => `
                 <div class="cy-cycler">
                     <div class="cy-cycler-name">${c.u ? `<a class="journal-link" href="${c.u}">${c.p}</a>` : c.p}
-                        <span class="pa-vol-tag">${c.cycles.length} ${c.cycles.length > 1 ? "cycles" : "cycle"}</span></div>
+                        <span class="pa-vol-tag">${cyCount(c)} ${cyCount(c) > 1 ? "cycles" : "cycle"}</span></div>
                     <table class="cy-grid">
                         <thead><tr><th class="cy-lab"></th>${CY_JOURNALS.map(j => `<th>${j}</th>`).join("")}</tr></thead>
-                        <tbody>${c.cycles.map((cyc, i) => `
+                        <tbody>${c.cycles.map((cyc, i) => c.old[i] ? "" : `
                             <tr><td class="cy-lab">Cycle ${i + 1}<span>${done(cyc)}</span></td>
                             ${CY_JOURNALS.map(j => { const a = cyc[j]; return `<td data-j="${j}">${a.u ? `<a href="${a.u}">${a.t}</a>` : a.t} <span class="cy-year">${a.r}</span></td>`; }).join("")}
                             </tr>`).join("")}
@@ -2781,7 +2783,7 @@
                     <td class="pa-dept"><span class="pa-caret">▶</span> ${d.dept}</td>
                     <td class="pa-num">${d.cycles}</td>
                     <td class="pa-num">${d.cyclers.length}</td>
-                    <td class="pa-surnames">${d.cyclers.map(c => sn(c.p) + (c.cycles.length > 1 ? ` (${c.cycles.length})` : "")).join(", ")}</td>`;
+                    <td class="pa-surnames">${d.cyclers.map(c => sn(c.p) + (cyCount(c) > 1 ? ` (${cyCount(c)})` : "")).join(", ")}</td>`;
                 tr.addEventListener("click", e => {
                     if (e.target.tagName === "A") return;
                     open.has(d.dept) ? open.delete(d.dept) : open.add(d.dept);
