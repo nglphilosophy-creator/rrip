@@ -1,425 +1,2560 @@
 name,department,note,appears_in
-Alan Hájek,ANU,,philosophers_annual
-Daniel Muñoz,ANU,,philosophers_annual
+Alan Hájek,ANU,,philosophers_annual; sep_entries
+Christian Barry,ANU,,sep_entries
+Daniel Muñoz,ANU,,philosophers_annual; sep_entries
+Daniel Stoljar,ANU,,sep_entries
+Garrett Cullity,ANU,,sep_entries
+Gillian Russell,ANU,,sep_entries
+Katie Steele,ANU,,sep_entries
 Kim Sterelny,ANU,,philosophers_annual
+Philip Pettit,ANU,"Princeton Politics and Human Values; also Distinguished University Professor of Philosophy, ANU",citations
+Victoria McGeer,ANU,,philosophers_annual
+Maria Reicher,Aachen,,sep_entries
+Johanna Seibt,Aarhus,,sep_entries
+Somogy Varga,Aarhus,,sep_entries
+Michael Beaney,Aberdeen,,sep_entries
+Antony Eagle,Adelaide,,sep_entries
+Bradley Armour-Garb,Albany,,sep_entries
+Marcus P. Adams,Albany,,sep_entries
+Monika Piotrowska,Albany,,sep_entries
+Rachel Cohon,Albany,,sep_entries
+Amy M. Schmitter,Alberta,,sep_entries
+Cressida Heyes,Alberta,Joint appointment in philosophy,sep_entries
+Ingo Brigandt,Alberta,,sep_entries
+Jack Zupko,Alberta,,sep_entries
+Katalin Bimbó,Alberta,,sep_entries
+Neil Dalal,Alberta,,sep_entries
+Alexandru Baltag,Amsterdam,,sep_entries
+Arianna Betti,Amsterdam,,sep_entries
+Beate Roessler,Amsterdam,,sep_entries
+Floris Roelofsen,Amsterdam,,sep_entries
 Luca Incurvati,Amsterdam,,sanders_prizes
+Mari Mikkola,Amsterdam,,sep_entries
+Maria Aloni,Amsterdam,,sep_entries
+Monique Roelofs,Amsterdam,,sep_entries
+Robert van Rooij,Amsterdam,,sep_entries
+Sonja Smets,Amsterdam,,sep_entries
+Bence Nanay,Antwerp,,sep_entries
+Allen Buchanan,Arizona,,sep_entries
 Anthony Gillies,Arizona,,philosophers_annual
+Christopher Heath Wellman,Arizona,,sanders_prizes; sep_entries
 Jonathan Weinberg,Arizona,,citations
+Mark Timmons,Arizona,,sep_entries
+Michael McKenna,Arizona,,sep_entries
+Steven Wall,Arizona,,sep_entries
+Tom Christiano,Arizona,,sep_entries
+Ben Phillips,Arizona State,,sep_entries
 Ian Shane Peebles,Arizona State,,philosophers_annual
+Marcello Di Bello,Arizona State,,sep_entries
+Richard Amesbury,Arizona State,,sep_entries
 Shyam Nair,Arizona State,,philosophers_annual
+Stathis Psillos,Athens,,sep_entries
+Emily C. Parke,Auckland,,sep_entries
+Gillian Brock,Auckland,,sep_entries
 Patrick Girard,Auckland,,philosophers_annual
+Robert Wicks,Auckland,,sep_entries
+Tim Mulgan,Auckland,,sep_entries
 Caleb Perl,Australian Catholic,,sanders_prizes
-Carl Hoefer,Barcelona,,book_prizes
-Ryan Doran,Barcelona,,sanders_prizes
+Clayton Littlejohn,Australian Catholic,,sep_entries
+Carl Hoefer,Barcelona,,book_prizes; sep_entries
+Esa Diaz-Leon,Barcelona,,sep_entries
+Ramon Jansana,Barcelona,,sep_entries
+Ryan Doran,Barcelona,,sanders_prizes; sep_entries
 John Morrison,Barnard / Columbia,,sanders_prizes
+Kepa Korta,Basque Country (UPV/EHU),,sep_entries
+C. Stephen Evans,Baylor,,sep_entries
 Charity Anderson,Baylor,,sanders_prizes
 Yoaav Isaacs,Baylor,,philosophers_annual
-Olivier Roy,Bayreuth,,philosophers_annual
+Olivier Roy,Bayreuth,,philosophers_annual; sep_entries
+Rudolf Schuessler,Bayreuth,,sep_entries
+Slobodan Perovic,Belgrade,,sep_entries
+Julie Zahle,Bergen,,sep_entries
 Alva Noë,Berkeley,,book_prizes
 Ezra Rubenstein,Berkeley,,philosophers_annual; sanders_prizes
+Hannah Ginsborg,Berkeley,,sep_entries
 Johann Frick,Berkeley,,sanders_prizes
-John MacFarlane,Berkeley,,citations
-Niko Kolodny,Berkeley,,citations
+John MacFarlane,Berkeley,,citations; sep_entries
+Niko Kolodny,Berkeley,,citations; sep_entries
+Paolo Mancosu,Berkeley,,sep_entries
+R. Jay Wallace,Berkeley,,sep_entries
 Seth Yalcin,Berkeley,,philosophers_annual
 Shamik Dasgupta,Berkeley,,citations; philosophers_annual; sanders_prizes
 Snow Zhang,Berkeley,,philosophers_annual
 Verónica Gómez Sánchez,Berkeley,,philosophers_annual; sanders_prizes
+Claus Beisbart,Bern,,sep_entries
+Alkistis Elliott-Graves,Bielefeld,,sep_entries
+Annette Dufner,Bielefeld,,sep_entries
+Benjamin Kiesewetter,Bielefeld,,sep_entries
 István Aranyosi,Bilkent,,sanders_prizes
+Sandrine Berges,Bilkent,,sep_entries
 Austen McDougal,Binghamton,,sanders_prizes
-Nicole Hassoun,Binghamton,,book_prizes
+Charles Goodman,Binghamton,,sep_entries
+Jordan Pascoe,Binghamton,,sep_entries
+Linda Radzik,Binghamton,,sep_entries
+Mattias Iser,Binghamton,,sep_entries
+Nicole Hassoun,Binghamton,,book_prizes; sep_entries
+Florian Steinberger,Birkbeck,,sep_entries
 Alex Silk,Birmingham,,sanders_prizes
-Lisa Bortolotti,Birmingham,,book_prizes
+Lisa Bortolotti,Birmingham,,book_prizes; sep_entries
 Martin Pickup,Birmingham,,sanders_prizes
-Michael Forster,Bonn,,philosophers_annual
+Barbara Sattler,Bochum,,sep_entries
+Christian Strasser,Bochum,,sep_entries
+Dunja Šešelja,Bochum,,sep_entries
+Heinrich Wansing,Bochum,,sep_entries
+Jan Baedke,Bochum,,sep_entries
+Mauro Bonazzi,Bologna,,sep_entries
+Michael Forster,Bonn,,philosophers_annual; sep_entries
+Wouter Goris,Bonn,,sep_entries
+Thomas Blanchard,Bordeaux Montaigne,,sep_entries
+Daniel J. McKaughan,Boston College,,sep_entries
+Dermot Moran,Boston College,,sep_entries
+Eileen Sweeney,Boston College,,sep_entries
+Jacoby Adeshei Carter,Boston College,,sep_entries
 Jean-Luc Solère,Boston College,,philosophers_annual
+Marius Stan,Boston College,,sep_entries
+Aaron Garrett,Boston University,,sep_entries
+Alisa Bokulich,Boston University,,sep_entries
+Allen Speight,Boston University,,sep_entries
+Daniel Dahlstrom,Boston University,,sep_entries
+Daniel Munro,Boston University,,sep_entries
+Juliet Floyd,Boston University,,sep_entries
 Paul Katsafanas,Boston University,,philosophers_annual
+Susanne Sreedhar,Boston University,,sep_entries
+James Ladyman,Bristol,,sep_entries
 Jason Konek,Bristol,,sanders_prizes
+Naomi Thompson,Bristol,,sep_entries
 Rebecca Buxton,Bristol,,sanders_prizes
-Samir Okasha,Bristol,,book_prizes; philosophers_annual
+Samir Okasha,Bristol,,book_prizes; philosophers_annual; sep_entries
+Tuomas E. Tahko,Bristol,,sep_entries
 C. S. Jenkins,British Columbia,,citations
+Christopher Mole,British Columbia,,sep_entries
 Dominic McIver Lopes,British Columbia,,book_prizes
+Eric Margolis,British Columbia,,sep_entries
+Jonathan Ichikawa,British Columbia,,sep_entries
+Kimberley Brownlee,British Columbia,,sep_entries
+Margaret Schabas,British Columbia,,sep_entries
+Matthew S. Bedke,British Columbia,,sep_entries
+Murat Aydede,British Columbia,,sep_entries
+Paul Bartha,British Columbia,,sep_entries
+Roberta Ballarin,British Columbia,,sep_entries
+Scott Anderson,British Columbia,,sep_entries
+Sylvia Berryman,British Columbia,,sep_entries
 David Christensen,Brown,,citations
 James Dreier,Brown,,philosophers_annual
 Joshua Schechter,Brown,,philosophers_annual
+Mary-Louise Gill,Brown,,sep_entries
+Diana Ines Perez,Buenos Aires,,sep_entries
+Natalia Strok,Buenos Aires,,sep_entries
+Olimpia Lombardi,Buenos Aires,,sep_entries
+Barry Smith,Buffalo,,sep_entries
+Ryan Muldoon,Buffalo,,sep_entries
+Stewart Duncan,Buffalo,,sep_entries
+Tim Crane,CEU,,sep_entries
+Alberto Cordero,CUNY Graduate Center,,sep_entries
 Carol C. Gould,CUNY Graduate Center,,book_prizes
-Eric Mandelbaum,CUNY Graduate Center,,philosophers_annual
-Jonathan Gilmore,CUNY Graduate Center,,book_prizes
-David Liebesman,Calgary,,philosophers_annual
+Douglas Lackey,CUNY Graduate Center,,sep_entries
+Eric Mandelbaum,CUNY Graduate Center,,philosophers_annual; sep_entries
+Gary Ostertag,CUNY Graduate Center,,sep_entries
+Jeffrey Blustein,CUNY Graduate Center,,sep_entries
+Jonathan Gilmore,CUNY Graduate Center,,book_prizes; sep_entries
+Julie E. Maybee,CUNY Graduate Center,,sep_entries
+Kristin Andrews,CUNY Graduate Center,,sep_entries
+Linda Alcoff,CUNY Graduate Center,,sep_entries
+Michael Brownstein,CUNY Graduate Center,,sep_entries
+Nickolas Pappas,CUNY Graduate Center,,sep_entries
+Sandra Shapshay,CUNY Graduate Center,,sep_entries
+Serene Khader,CUNY Graduate Center,,sep_entries
+Sergei Artemov,CUNY Graduate Center,,sep_entries
+Claudio Calosi,Ca' Foscari Venice,,sep_entries
+Craig Martin,Ca' Foscari Venice,,sep_entries
+Agnes Tam,Calgary,,sep_entries
+Allen Habib,Calgary,,sep_entries
+David Liebesman,Calgary,,philosophers_annual; sep_entries
+Ken Waters,Calgary,,sep_entries
+Marc Ereshefsky,Calgary,,sep_entries
+Megan Delehanty,Calgary,,sep_entries
+Richard Zach,Calgary,,sep_entries
+Alexander Bird,Cambridge,,sep_entries
 Jessie Munton,Cambridge,,sanders_prizes
+Nikhil Krishnan,Cambridge,,sep_entries
+Rae Langton,Cambridge,,citations
 Anna Alexandrova,Cambridge (HPS),,book_prizes
+Hasok Chang,Cambridge (HPS),,sep_entries
+Marta Halina,Cambridge (HPS),,sep_entries
+Tim Lewens,Cambridge (HPS),,citations; sep_entries
+B. Jack Copeland,Canterbury (NZ),,sep_entries
+Ryan Nefdt,Cape Town,,sep_entries
 Francesca Zaffora Blando,Carnegie Mellon,,philosophers_annual
+Jeremy Avigad,Carnegie Mellon,,sep_entries
+Joel Smith,Carnegie Mellon,,sep_entries
+Wayne Wu,Carnegie Mellon,,sep_entries
+Wilfried Sieg,Carnegie Mellon,,sep_entries
 Marshall Bierson,Catholic University of America,,sanders_prizes
-Ray Briggs,Chicago,,philosophers_annual; sanders_prizes
+Michael Rohlf,Catholic University of America,,sep_entries
+Pawel Garbacz,Catholic University of Lublin,,sep_entries
+Ray Briggs,Chicago,,philosophers_annual; sanders_prizes; sep_entries
+Peter Langland-Hassan,Cincinnati,,sep_entries
+Andreas Hüttemann,Cologne,,sep_entries
+Christoph Helmig,Cologne,,sep_entries
+Claudia Bloeser,Cologne,,sep_entries
+Ajume Wingo,Colorado Boulder,,sep_entries
 Daniel Jacobson,Colorado Boulder,,philosophers_annual
 Julia Staffel,Colorado Boulder,,book_prizes
-Mi-Kyoung Lee,Colorado Boulder,,book_prizes
+Matthias Steup,Colorado Boulder,,sep_entries
+Mi-Kyoung Lee,Colorado Boulder,,book_prizes; sep_entries
 Michael Huemer,Colorado Boulder,,citations; cyclers
-Robert Pasnau,Colorado Boulder,,cyclers
+Robert Pasnau,Colorado Boulder,,cyclers; sep_entries
+Achille Varzi,Columbia,,sep_entries
+Allison Aitken,Columbia,,sep_entries
+Christopher Peacocke,Columbia,,citations
 Justin Clarke-Doane,Columbia,,philosophers_annual
+Karen S. Lewis,Columbia,,sep_entries
+Katja Vogt,Columbia,,sep_entries
 Melissa Fusco,Columbia,,philosophers_annual
+Dan Zahavi,Copenhagen,,sep_entries
+Nils Holtug,Copenhagen,,sep_entries
+Adam Loughnane,Cork,,sep_entries
+Alessandro Salice,Cork,,sep_entries
+Don Ross,Cork,,sep_entries
+Andrei Marmor,Cornell,,sep_entries
+Charles Brittain,Cornell,,sep_entries
 David Shoemaker,Cornell,,cyclers
-John M. Doris,Cornell,,book_prizes
+Derk Pereboom,Cornell,,sep_entries
+Emad Atiq,Cornell,,sep_entries
+John M. Doris,Cornell,,book_prizes; sep_entries
+Justin Steinberg,Cornell,,sep_entries
 Kate Manne,Cornell,,book_prizes
-Shaun Nichols,Cornell,,citations; philosophers_annual
+Nicholas Silins,Cornell,,sep_entries
+Nilanjan Das,Cornell,,sep_entries
+Rachana Kamtekar,Cornell,,sep_entries
+Shaun Nichols,Cornell,,citations; philosophers_annual; sep_entries
+Willow Starr,Cornell,,sep_entries
+Evangelia (Lina) Papadaki,Crete,,sep_entries
+Katerina Bantinaki,Crete,,sep_entries
+Laura Danón,Córdoba (Argentina),,sep_entries
+Letitia Meynell,Dalhousie,,sep_entries
+Cynthia Nielsen,Dallas,,sep_entries
+Frédéric Seyler,DePaul,,sep_entries
+Catherine Legg,Deakin,,sep_entries
+Jack Reynolds,Deakin,,sep_entries
+Joel Pust,Delaware,,sep_entries
+Neil Roughley,Duisburg-Essen,,sep_entries
+Raphael van Riel,Duisburg-Essen,,sep_entries
+Alexander Rosenberg,Duke,,sep_entries
+Andrew Janiak,Duke,,sep_entries
+David Wong,Duke,,sep_entries
+Gopal Sreenivasan,Duke,,sep_entries
+Henry Pickford,Duke,,sep_entries
+Jennifer Hawkins,Duke,,sep_entries
+Jorge Morales,Duke,,sep_entries
+Katherine Brading,Duke,,sep_entries
+Matthew Adler,Duke,,sep_entries
+Tamar Kushnir,Duke,,sep_entries
+Walter Sinnott-Armstrong,Duke,,sep_entries
+Ásta,Duke,,sep_entries
+L. Michael Harrington,Duquesne,,sep_entries
+Andy Hamilton,Durham,,sep_entries
+Emily A. E. Thomas,Durham,,sep_entries
+Philip Goff,Durham,,sep_entries
+Robin Hendry,Durham,,sep_entries
+Sara L. Uckelman,Durham,,sep_entries
+Sophie Gibb,Durham,,sep_entries
+Jerome Dokic,EHESS,,sep_entries
+Istvan Bodnar,ELTE Budapest,,sep_entries
+Frédérique de Vignemont,ENS Paris,,sep_entries
+Mark van Atten,ENS Paris,,sep_entries
+Paul Egré,ENS Paris,,sep_entries
+Roberto Casati,ENS Paris,,sep_entries
+Stéphanie Ruphy,ENS Paris,,sep_entries
 Raphaële Andrault,ENS de Lyon,,book_prizes
+Luca Moretti,Eastern Piedmont,,sep_entries
 Berislav Marušić,Edinburgh,,book_prizes; philosophers_annual; sanders_prizes
+Brian Rabern,Edinburgh,,sep_entries
+Fedor Benevich,Edinburgh,,sep_entries
 Mahrad Almotahari,Edinburgh,,sanders_prizes
 Mazviita Chirimuuta,Edinburgh,,book_prizes
-Michael Cholbi,Edinburgh,,sanders_prizes
+Michael B. Gill,Edinburgh,,sep_entries
+Michael Cholbi,Edinburgh,,sanders_prizes; sep_entries
+Michael Ridge,Edinburgh,,sep_entries
 Michela Massimi,Edinburgh,,book_prizes
+Shannon Vallor,Edinburgh,,sep_entries
 Suilin Lavelle,Edinburgh,,sanders_prizes
+Wolfgang Schwarz,Edinburgh,,sep_entries
+Cynthia Willett,Emory,,sep_entries
+Dilek Huseyinzadegan,Emory,,sep_entries
+Noëlle McAfee,Emory,,sep_entries
 Ada Bronowski,Erasmus Rotterdam,,book_prizes
-Cameron Buckner,Florida,,sanders_prizes
+Frederik Van De Putte,Erasmus Rotterdam,,sep_entries
+Carsten Held,Erfurt,,sep_entries
+John Dupré,Exeter,,sep_entries
+Stephan Guttinger,Exeter,,sep_entries
+Robin Celikates,FU Berlin,,sep_entries
+Stefan Gosepath,FU Berlin,,sep_entries
+Thomas Szanto,Flensburg,,sep_entries
+Ian Ravenscroft,Flinders,,sep_entries
+Elena Castellani,Florence,,sep_entries
+Riccardo Bruni,Florence,,sep_entries
+Bob Beddor,Florida,,sep_entries
+Cameron Buckner,Florida,,sanders_prizes; sep_entries
+John Palmer,Florida,,sep_entries
 Alfred Mele,Florida State,,book_prizes
+Andrea Westlund,Florida State,,sep_entries
+Courtney Fugate,Florida State,,sep_entries
 John Schwenkler,Florida State,,sanders_prizes
+Mark LeBar,Florida State,,sep_entries
+Randolph Clarke,Florida State,,sep_entries
+Chris Gowans,Fordham,,sep_entries
+Gyula Klima,Fordham,,sep_entries
+Jeffrey Flynn,Fordham,,sep_entries
+Nicholas Smyth,Fordham,,sep_entries
+Stephen Grimm,Fordham,,sep_entries
+Rainer Forst,Frankfurt,,sep_entries
+Nadja Germann,Freiburg,,sep_entries
 Ralf Bader,Fribourg,,sanders_prizes
+Rafal Urbaniak,Gdańsk,,sep_entries
+Christian Wüthrich,Geneva,,sep_entries
+Fabrice Correia,Geneva,,sep_entries
+Katerina Ierodiakonou,Geneva,,sep_entries
+Marcel Weber,Geneva,,sep_entries
+John Greco,Georgetown,,sep_entries
+Neil Lewis,Georgetown,,sep_entries
 Olúfémi O. Táíwò,Georgetown,,book_prizes; philosophers_annual
+Quill R Kukla,Georgetown,,sep_entries
+Sean Aas,Georgetown,,sep_entries
+Thomas D. Williams,Georgetown,,sep_entries
+Thomas Williams,Georgetown,,sep_entries
+Bryan Pickel,Glasgow,,sep_entries
 David Boylan,Glasgow,,cyclers
-J. Adam Carter,Glasgow,,philosophers_annual
+Gary Kemp,Glasgow,,sep_entries
+Glen Pettigrove,Glasgow,,sep_entries
+J. Adam Carter,Glasgow,,philosophers_annual; sep_entries
+Jack Lyons,Glasgow,,sep_entries
+Katharine Jenkins,Glasgow,,sep_entries
 Stephan Leuenberger,Glasgow,,sanders_prizes
+Anna-Sofia Maurin,Gothenburg,,sep_entries
+Daniel Giberman,Gothenburg,,sep_entries
+Graham E. Leigh,Gothenburg,,sep_entries
+Joakim Sandberg,Gothenburg,,sep_entries
+Kevin Reuter,Gothenburg,,sep_entries
+Ivar Hannikainen,Granada,,sep_entries
+María José Frápolli,Granada,,sep_entries
+Lukas Meyer,Graz,,sep_entries
+Marian David,Graz,,sep_entries
 Ursula Renz,Graz,,book_prizes
+Kourken Michaelian,Grenoble Alpes,,sep_entries
+Tengiz Iremadze,Grigol Robakidze,,sep_entries
+Andrea Sangiacomo,Groningen,,sep_entries
+Barteld Kooi,Groningen,,sep_entries
+Boudewijn de Bruin,Groningen,Joint appointment in philosophy,sep_entries
+Emar Maier,Groningen,,sep_entries
 Han Thomas Adriaenssen,Groningen,,book_prizes
-Lodi Nauta,Groningen,,book_prizes
+Jan-Willem Romeijn,Groningen,,sep_entries
+Leah Henderson,Groningen,,sep_entries
+Lisa Herzog,Groningen,,sep_entries
+Lodi Nauta,Groningen,,book_prizes; sep_entries
 Marc Pauly,Groningen,,philosophers_annual
-Ned Hall,Harvard,,book_prizes
+Markus I. Eronen,Groningen,,sep_entries
+Pauline Kleingeld,Groningen,,sep_entries
+Simon Friederich,Groningen,,sep_entries
+Titus Stahl,Groningen,,sep_entries
+John Hacker-Wright,Guelph,,sep_entries
+Patricia Sheridan,Guelph,,sep_entries
+Peter Eardley,Guelph,,sep_entries
+Stefan Linquist,Guelph,,sep_entries
+Gil Sagi,Haifa,,sep_entries
+Mathias Frisch,Hannover,,sep_entries
+Jeffrey K. McDonough,Harvard,,sep_entries
+Ned Hall,Harvard,,book_prizes; sep_entries
 P. Quinn White,Harvard,,philosophers_annual
+Peter Koellner,Harvard,,sep_entries
 Selim Berker,Harvard,,philosophers_annual
 Susanna Rinard,Harvard,,philosophers_annual
+Susanna Siegel,Harvard,,sep_entries
+Franklin Perkins,Hawaii,,sep_entries
 Aaron Segal,Hebrew University,,sanders_prizes
+Noa Shein,Hebrew University,,sep_entries
+Antti Kauppinen,Helsinki,,sep_entries
+José Filipe Silva,Helsinki,,sep_entries
 Maria Lasonen-Aarnio,Helsinki,,citations; sanders_prizes
+Herman Cappelen,Hong Kong,,sep_entries
+Joe Lau,Hong Kong,,sep_entries
+Justin Tiwald,Hong Kong,,sep_entries
+Max Deutsch,Hong Kong,,sep_entries
 Simon Goldstein,Hong Kong,,sanders_prizes
-Andrew Brenner,Hong Kong Baptist,,sanders_prizes
+Andrew Brenner,Hong Kong Baptist,,sanders_prizes; sep_entries
+Gustavo Cevolani,IMT Lucca,,sep_entries
+Silvia De Toffoli,IUSS Pavia,,sep_entries
+Colleen Murphy,Illinois,,sep_entries
+Luvell Anderson,Illinois,,sep_entries
 Shelley Weinberg,Illinois,,book_prizes
+Stephen Finlay,Illinois,,sep_entries
+Amit Hagar,Indiana,,sep_entries
+Gary Ebbs,Indiana,,sep_entries
+Jutta Schickore,Indiana,,sep_entries
+Katherine Meadows,Indiana,,sep_entries
+Timothy O’Connor,Indiana,,sep_entries
+Elisabeth Lloyd,Indiana (HPS),,sep_entries
+Jordi Cat,Indiana (HPS),,sep_entries
+Ali Hasan,Iowa,,sep_entries
 Carrie Figdor,Iowa,,book_prizes
+David Cunning,Iowa,,sep_entries
+Katarina Perovic,Iowa,,sep_entries
+Richard Fumerton,Iowa,,sep_entries
+Julian Reiss,JKU Linz,,sep_entries
 Ben Holguín,Johns Hopkins,,philosophers_annual
 Ian Phillips,Johns Hopkins,,philosophers_annual
+Jenann Ismael,Johns Hopkins,,sep_entries
 Jeremy Goodman,Johns Hopkins,,sanders_prizes
 Monique Wonderly,Johns Hopkins,,philosophers_annual
+Richard Bett,Johns Hopkins,,sep_entries
+Robert Rynasiewicz,Johns Hopkins,,sep_entries
+Yitzhak Y. Melamed,Johns Hopkins,,sep_entries
+Mikko Yrjönsuuri,Jyväskylä,,sep_entries
+Till Grüne-Yanoff,KTH,,sep_entries
+Andreas De Block,KU Leuven,,sep_entries
+Lorenz Demey,KU Leuven,,sep_entries
+Russell L. Friedman,KU Leuven,,sep_entries
+Armin Schulz,Kansas,,sep_entries
 Bradford Cokelet,Kansas,,philosophers_annual
 Eileen Nutting,Kansas,,sanders_prizes
+John Symons,Kansas,,sep_entries
+Anita Superson,Kentucky,,sep_entries
+Arnold Farr,Kentucky,,sep_entries
+Brandon C. Look,Kentucky,,sep_entries
 Tim Sundell,Kentucky,,citations
+Andrea Sangiovanni,King's College London,,sep_entries
+Clare Carlisle,King's College London,,sep_entries
+David Papineau,King's College London,,sep_entries
+Eliot Michaelson,King's College London,,sep_entries
 Elselijn Kingma,King's College London,,philosophers_annual
 Lucy McDonald,King's College London,,sanders_prizes
-Massimo Renzo,King's College London,,sanders_prizes
-Christian List,LMU Munich,,book_prizes; citations
-Hannes Leitgeb,LMU Munich,,philosophers_annual
+Maria Alvarez,King's College London,,sep_entries
+Mark Textor,King's College London,,sep_entries
+Massimo Renzo,King's College London,,sanders_prizes; sep_entries
+Raphael Woolf,King's College London,,sep_entries
+Peter Osborne,Kingston,,sep_entries
+Leon Horsten,Konstanz,,sep_entries
+Sungho Choi,Kyung Hee,,sep_entries
+Alexander Reutlinger,LMU Munich,,sep_entries
+Christian List,LMU Munich,,book_prizes; citations; sep_entries
+Christof Rapp,LMU Munich,,sep_entries
+Hannes Leitgeb,LMU Munich,,philosophers_annual; sep_entries
+Norbert Gratzl,LMU Munich,,sep_entries
+Peter Adamson,LMU Munich,,sep_entries
+Stephan Hartmann,LMU Munich,,sep_entries
 Alex Voorhoeve,LSE,,philosophers_annual
+Bryan W. Roberts,LSE,,sep_entries
 Campbell Brown,LSE,,philosophers_annual
+J. McKenzie Alexander,LSE,,sep_entries
+Jonathan Birch,LSE,,sep_entries
+Jonathan Parry,LSE,,sep_entries
 Liam Kofi Bright,LSE,,philosophers_annual
+Miklós Rédei,LSE,,sep_entries
 Remco Heesen,LSE,,philosophers_annual
 Richard Bradley,LSE,,philosophers_annual
+Roman Frigg,LSE,,sep_entries
+Jake Chandler,La Trobe,,sep_entries
 Alison Stone,Lancaster,,book_prizes
+Christopher Macleod,Lancaster,,sep_entries
+Garrath Williams,Lancaster,,sep_entries
+Stephen Wilkinson,Lancaster,,sep_entries
 Graham Bex-Priestley,Leeds,,sanders_prizes
+Helen Beebee,Leeds,,philosophers_annual; sep_entries
 J. Robert G. Williams,Leeds,,sanders_prizes
+Mikel Burley,Leeds,Joint appointment in philosophy,sep_entries
+Pekka Väyrynen,Leeds,,sep_entries
 Caspar Jacobs,Leiden,,philosophers_annual
+Liesbeth De Mol,Lille,,sep_entries
+Luca Gasparri,Lille,,sep_entries
+Zoe McConaughey,Lille,,sep_entries
+Ralph Weir,Lincoln,,sep_entries
+Dan Marshall,Lingnan,,sep_entries
+Barry Dainton,Liverpool,,sep_entries
+Richard Gaskin,Liverpool,,sep_entries
+Guy Dove,Louisville,,sep_entries
+Johanna Oksala,Loyola Chicago,,sep_entries
 Joshua Mendelsohn,Loyola Chicago,,philosophers_annual
+Seyed N. Mousavian,Loyola Chicago,,sep_entries
+Erik Olsson,Lund,,sep_entries
+Henrik Andersson,Lund,,sep_entries
+Robin Stenwall,Lund,,sep_entries
+Pierre-Jean Renaudie,Lyon 3,,sep_entries
 Agustín Rayo,MIT,,philosophers_annual
+Alex Byrne,MIT,,citations; sep_entries
+Brad Skow,MIT,,sep_entries
 Bradford Skow,MIT,,sanders_prizes
 Brian Hedden,MIT,,cyclers
+Kai von Fintel,MIT,MIT Department of Linguistics and Philosophy,philosophers_annual
 Kevin Dorst,MIT,,philosophers_annual
+Kieran Setiya,MIT,,sep_entries
 Roger White,MIT,,citations; philosophers_annual
-Sally Haslanger,MIT,,book_prizes; philosophers_annual
+Sally Haslanger,MIT,,book_prizes; philosophers_annual; sep_entries
 Sam Berstler,MIT,,philosophers_annual
-Mark Alfano,Macquarie University,,philosophers_annual
+Guido Giglioni,Macerata,,sep_entries
+Albert Atkin,Macquarie University,,sep_entries
+Jean-Philippe Deranty,Macquarie University,,sep_entries
+Mark Alfano,Macquarie University,,philosophers_annual; sep_entries
+Pierrick Bourrat,Macquarie University,,sep_entries
+Jean-Paul De Lucca,Malta,,sep_entries
+Christopher Daly,Manchester,,sep_entries
 Emily Caddick Bourne,Manchester,,sanders_prizes
+Fraser MacBride,Manchester,,sep_entries
+Michael Scott,Manchester,,sep_entries
+Mohammad Saleh Zarepour,Manchester,,sep_entries
+Michael Wreen,Marquette,,sep_entries
+Stephanie Rivera Berruz,Marquette,,sep_entries
 Alexander Williams,Maryland,,philosophers_annual
+Eric Pacuit,Maryland,,sep_entries
 Fabrizio Cariani,Maryland,,philosophers_annual
 Hallie Liberto,Maryland,,book_prizes
 Harjit Singh Bhogal,Maryland,,sanders_prizes
 John Horty,Maryland,,philosophers_annual
 Paolo Santorio,Maryland,,cyclers
+Peter Carruthers,Maryland,,sep_entries
+Samuel Kerstein,Maryland,,sep_entries
+Michael W. Dunne,Maynooth,,sep_entries
 Chris Howard,McGill,,sanders_prizes
+Christopher Howard,McGill,,sep_entries
+Eran Tal,McGill,,sep_entries
+Lisa Shapiro,McGill,,sep_entries
+Marguerite Deslauriers,McGill,,sep_entries
+Michael Hallett,McGill,,sep_entries
+Natalie Stoljar,McGill,,sep_entries
+Stefan Sciaraffa,McMaster,,sep_entries
+Fiona Fidler,Melbourne,,sep_entries
 Kyle Blumberg,Melbourne,,philosophers_annual
-Elizabeth Anderson,Michigan,,book_prizes; citations
+Laura Schroeter,Melbourne,,sep_entries
+Margaret Cameron,Melbourne,,sep_entries
+Remy Debes,Memphis,,sep_entries
+Shaun Gallagher,Memphis,,sep_entries
+Nicola Polloni,Messina,,sep_entries
+Alison Springle,Miami,,sep_entries
+Anjan Chakravartty,Miami,,sep_entries
+Berit Brogaard,Miami,,sep_entries
+Elijah Chudnoff,Miami,,sep_entries
+Mark Rowlands,Miami,,sep_entries
+Otávio Bueno,Miami,,sep_entries
+Brian Weatherson,Michigan,,sep_entries
+Chandra Sripada,Michigan,,sep_entries
+Elizabeth Anderson,Michigan,,book_prizes; citations; sep_entries
 Gordon Belot,Michigan,,book_prizes
+James Joyce,Michigan,,sep_entries
 Kristie Dotson,Michigan,,citations
 Laura Ruetsche,Michigan,,book_prizes
 Maegan Fairchild,Michigan,,philosophers_annual
 Renée Jorgensen,Michigan,,philosophers_annual
-Sarah Buss,Michigan,,philosophers_annual
+Sarah Buss,Michigan,,philosophers_annual; sep_entries
 Sarah Moss,Michigan,,book_prizes; philosophers_annual; sanders_prizes
+Tad Schmaltz,Michigan,,sep_entries
+Victor Caston,Michigan,,sep_entries
 Catherine Kendig,Michigan State,,sanders_prizes
+Frederick Rauscher,Michigan State,,sep_entries
 John Grey,Michigan State,,sanders_prizes
+Sean Valles,Michigan State,,sep_entries
 Francesco Guala,Milan,,book_prizes
+Giuseppe Primiero,Milan,,sep_entries
+Luca Guzzardi,Milan,,sep_entries
+Pasquale Porro,Milan,,sep_entries
+Alan Love,Minnesota,,sep_entries
+Brian Bix,Minnesota,,sep_entries
+Jessica Gordon-Roth,Minnesota,,sep_entries
+Roy Cook,Minnesota,,sep_entries
+Alexandru Radulescu,Missouri,,sep_entries
+André Ariew,Missouri,,citations
+Gualtiero Piccinini,Missouri,,sep_entries
+M. Folescu,Missouri,,sep_entries
+Philip Robbins,Missouri,,sep_entries
+Robert Johnson,Missouri,,sep_entries
+Ellie Ripley,Monash,,sep_entries
+Graham Oppy,Monash,,sep_entries
+Jacqueline Broad,Monash,,sep_entries
+Jennifer M. Windt,Monash,,sep_entries
+Bettina Bergo,Montréal,,sep_entries
+Frederic Bouchard,Montréal,,sep_entries
 Jonathan Simon,Montréal,,sanders_prizes
-Cian Dorr,NYU,,philosophers_annual
+Hsueh Qu,NUS,,sep_entries
+Cian Dorr,NYU,,philosophers_annual; sep_entries
 Daniel Viehoff,NYU,,sanders_prizes
 David Chalmers,NYU,,citations
 Harvey Lederman,NYU,,sanders_prizes
 Jane Friedman,NYU,,philosophers_annual
 Jessica Moss,NYU,,philosophers_annual
+Juliana Bidadanure,NYU,,sep_entries
 Kit Fine,NYU,,citations; philosophers_annual
 Marko Malink,NYU,,philosophers_annual
 Matthew Mandelkern,NYU,,cyclers; philosophers_annual
 Ned Block,NYU,,citations; philosophers_annual
 Paul Boghossian,NYU,,citations
 Robert Hopkins,NYU,,cyclers
-John Brunero,Nebraska–Lincoln,,sanders_prizes
+Sharon Street,NYU,,citations
+Tim Maudlin,NYU,,sep_entries
+Colin McLear,Nebraska–Lincoln,,sep_entries
+John Brunero,Nebraska–Lincoln,,sanders_prizes; sep_entries
+Mark van Roojen,Nebraska–Lincoln,,sep_entries
+Adrian Johnston,New Mexico,,sep_entries
+Iain Thomson,New Mexico,,sep_entries
+Mary Domski,New Mexico,,sep_entries
+Baron Reed,Northwestern,,sep_entries
 Claire Kirwin,Northwestern,,sanders_prizes
+Corey Barnes,Northwestern,,sep_entries
 Jennifer Lackey,Northwestern,,citations
 Mark Alznauer,Northwestern,,philosophers_annual
 Pascal Brixel,Northwestern,,sanders_prizes
 Rachel Zuckert,Northwestern,,book_prizes
+S. Sara Monoson,Northwestern,Joint appointment in philosophy,sep_entries
+Sanford Goldberg,Northwestern,,sep_entries
 Brian Cutter,Notre Dame,,sanders_prizes
+Curtis Franks,Notre Dame,,sep_entries
+Don A. Howard,Notre Dame,,sep_entries
+Douglas W. Portmore,Notre Dame,,sep_entries
+Edward Elliott,Notre Dame,,sep_entries
 Jason Turner,Notre Dame,,philosophers_annual; sanders_prizes
-Jc Beall,Notre Dame,,philosophers_annual
-Kris McDaniel,Notre Dame,,book_prizes
+Jc Beall,Notre Dame,,philosophers_annual; sep_entries
+Jeff Speaks,Notre Dame,,sep_entries
+Kris McDaniel,Notre Dame,,book_prizes; sep_entries
 Louis deRosset,Notre Dame,,philosophers_annual; sanders_prizes
+Meghan Sullivan,Notre Dame,,sep_entries
+Nicholas Teh,Notre Dame,,sep_entries
+Patricia Blanchette,Notre Dame,,sep_entries
+Richard Cross,Notre Dame,,sep_entries
 Robert Audi,Notre Dame,,cyclers
-Samuel Newlands,Notre Dame,,philosophers_annual
+Samuel Newlands,Notre Dame,,philosophers_annual; sep_entries
 Stephen Ogden,Notre Dame,,book_prizes
+Timothy Bays,Notre Dame,,sep_entries
 Zach Barnett,Notre Dame,,philosophers_annual
+Tony Street,Notre Dame Australia,,sep_entries
+Craig French,Nottingham,,sep_entries
+Harold Noonan,Nottingham,,sep_entries
+Jon Robson,Nottingham,,sep_entries
+Jonathan Tallant,Nottingham,,sep_entries
+Mark Jago,Nottingham,,sep_entries
+Matthew Duncombe,Nottingham,,sep_entries
 Neil Sinclair,Nottingham,,sanders_prizes
+Teresa Baron,Nottingham,,sep_entries
+Zachary Hoskins,Nottingham,,sep_entries
+Abraham Sesshu Roth,Ohio State,,sep_entries
+Christopher Pincock,Ohio State,,sep_entries
 Declan Smithies,Ohio State,,book_prizes
-Tristram McPherson,Ohio State,,sanders_prizes
-Øystein Linnebo,Oslo,,philosophers_annual
+Justin D’Arms,Ohio State,,sep_entries
+Lisa Downing,Ohio State,,sep_entries
+Lisa Shabel,Ohio State,,sep_entries
+Neil Tennant,Ohio State,,sep_entries
+Tristram McPherson,Ohio State,,sanders_prizes; sep_entries
+Adam Green,Oklahoma,,sep_entries
+Alex Barber,Open University,,sep_entries
+Sophie-Grace Chappell,Open University,,sep_entries
+Jacob Neal,Oregon,,sep_entries
+Ramon Alvarado,Oregon,,sep_entries
+Scott Pratt,Oregon,,sep_entries
+Bjørn Ramberg,Oslo,,sep_entries
+Michael Barnes,Oslo,,sep_entries
+Øystein Linnebo,Oslo,,philosophers_annual; sep_entries
+Alexander Miller,Otago,,sep_entries
+Charles Pigden,Otago,,sep_entries
+Michael LeBuffe,Otago,,sep_entries
+Zach Weber,Otago,,sep_entries
+Alexander Paseau,Oxford,,sep_entries
 Amia Srinivasan,Oxford,,philosophers_annual
+Anil Gomes,Oxford,,sep_entries
+Carlotta Pavese,Oxford,,sep_entries
 David Enoch,Oxford,,cyclers; philosophers_annual
+Gonzalo Rodriguez-Pereyra,Oxford,,sep_entries
+James Read,Oxford,,sep_entries
+Jan Christoph Westerhoff,Oxford,,sep_entries
+John Tasioulas,Oxford,,sep_entries
+Katrien Devolder,Oxford,,sep_entries
 Louise Hanson,Oxford,,philosophers_annual
+M. G. F. Martin,Oxford,,citations
+Marion Durand,Oxford,,sep_entries
+Mark Wrathall,Oxford,,sep_entries
+Mark Wynn,Oxford,,sep_entries
+Monima Chadha,Oxford,,sep_entries
 Nicholas Jones,Oxford,,sanders_prizes
+Ofra Magidor,Oxford,,sep_entries
+Oliver Pooley,Oxford,,sep_entries
 Rachel Fraser,Oxford,,sanders_prizes
-Richard Pettigrew,Oxford,,philosophers_annual
-Simon Shogry,Oxford,,philosophers_annual
+Raphaël Millière,Oxford,,sep_entries
+Richard Pettigrew,Oxford,,philosophers_annual; sep_entries
+Simon Shogry,Oxford,,philosophers_annual; sep_entries
 Thomas Sinclair,Oxford,,sanders_prizes
-Igor Douven,Paris 1,,cyclers
+Volker Halbach,Oxford,,sep_entries
+William Mander,Oxford,,sep_entries
+Mark Cain,Oxford Brookes,,sep_entries
+Giuseppe Spolaore,Padua,,sep_entries
+Luis Xavier López-Farjeat,Panamericana,,sep_entries
+Alberto Naibo,Paris 1,,sep_entries
+Francesca Poggiolesi,Paris 1,,sep_entries
+Igor Douven,Paris 1,,cyclers; sep_entries
+Lucie Laplane,Paris 1,,sep_entries
+Marianna Antonutti Marfori,Paris 1,,sep_entries
+Véronique Decaix,Paris 1,,sep_entries
+Aurélien Robert,Paris Cité,,sep_entries
+Andrea Staiti,Parma,,sep_entries
+Wolfgang Huemer,Parma,,sep_entries
+Tommaso Piazza,Pavia,,sep_entries
 Sebastian Sunday Grève,Peking,,sanders_prizes
+Yanjing Wang,Peking,,sep_entries
+Cristina Bicchieri,Penn,,sep_entries
+Daniel Singer,Penn,,sep_entries
 Daniel Wodak,Penn,,philosophers_annual; sanders_prizes
 Errol Lord,Penn,,sanders_prizes
 Jennifer Morton,Penn,,philosophers_annual
+Karen Detlefsen,Penn,,sep_entries
 Kimberly Kessler Ferzan,Penn,Penn Carey Law; also Professor of Philosophy,sanders_prizes
+Michael Weisberg,Penn,,sep_entries
+Amy Allen,Penn State,,sep_entries
+John Christman,Penn State,,sep_entries
+Leonard Lawlor,Penn State,,sep_entries
+Ted Toadvine,Penn State,,sep_entries
+Cristina D’Ancona,Pisa,,sep_entries
+Anil Gupta,Pittsburgh,,sep_entries
 David Wallace,Pittsburgh,,book_prizes
 Jacob Rosen,Pittsburgh,,philosophers_annual
-John D. Norton,Pittsburgh (HPS),,book_prizes
+Matthew Soteriou,Pittsburgh,,sep_entries
+Edouard Machery,Pittsburgh (HPS),,sep_entries
+John D. Norton,Pittsburgh (HPS),,book_prizes; sep_entries
+Michael Dietrich,Pittsburgh (HPS),,sep_entries
+Thaddeus Metz,Pretoria,,sep_entries
 Adam Elga,Princeton,,citations; philosophers_annual
-Andrew Chignell,Princeton,,philosophers_annual
+Andrew Chignell,Princeton,,philosophers_annual; sep_entries
+Benjamin Morison,Princeton,,sep_entries
+Boris Kment,Princeton,,sep_entries
 David Builes,Princeton,,sanders_prizes
+Elizabeth Harman,Princeton,,sep_entries
+Gideon Rosen,Princeton,,sep_entries
+Hans Halvorson,Princeton,,sep_entries
+Hendrik Lorenz,Princeton,,sep_entries
 Jacob Nebel,Princeton,,cyclers; philosophers_annual; sanders_prizes
-Lara Buchak,Princeton,,philosophers_annual
+Lara Buchak,Princeton,,philosophers_annual; sep_entries
 Mark Johnston,Princeton,,cyclers
+Sarah-Jane Leslie,Princeton,,sep_entries
+Thomas Kelly,Princeton,,sep_entries
 Una Stojnić,Princeton,,book_prizes; philosophers_annual
+Daniel Kelly,Purdue,,sep_entries
+Daniel Smith,Purdue,,sep_entries
+Evan Westra,Purdue,,sep_entries
+Jeffrey Brower,Purdue,,sep_entries
+Paul Draper,Purdue,,sep_entries
+Christine Sypnowich,Queen's (Canada),,sep_entries
+Elliot Samuel Paul,Queen's (Canada),,sep_entries
+Jon Miller,Queen's (Canada),,sep_entries
+Margaret Moore,Queen's (Canada),,sep_entries
+Julian Lamont,Queensland,,sep_entries
+Marguerite La Caze,Queensland,,sep_entries
+Graziana Ciola,Radboud,,sep_entries
 Henk W. de Regt,Radboud,,book_prizes
-Alexander Skiles,Rutgers,,citations
-Andy Egan,Rutgers,,citations
+John Preston,Reading,,sep_entries
+Charles Siewert,Rice,,sep_entries
+Tim Schroeder,Rice,,sep_entries
+Randall Curren,Rochester,,sep_entries
+William FitzPatrick,Rochester,,sep_entries
+Riccardo Chiaradonna,Roma Tre,,sep_entries
+Roberto Granieri,Roma Tre,,sep_entries
+Alec Walen,Rutgers,,sep_entries
+Alexander Skiles,Rutgers,,citations; sep_entries
+Andy Egan,Rutgers,,citations; sep_entries
+Brian Leftow,Rutgers,,sep_entries
+Brian McLaughlin,Rutgers,,sep_entries
+Ernest Lepore,Rutgers,,sep_entries
 Jake Quilty-Dunn,Rutgers,,philosophers_annual
-Jonathan Schaffer,Rutgers,,citations; cyclers; philosophers_annual; sanders_prizes
-Karen Bennett,Rutgers,,citations
+Jeffrey C. King,Rutgers,,sep_entries
+Jonathan Schaffer,Rutgers,,citations; cyclers; philosophers_annual; sanders_prizes; sep_entries
+Juan Comesaña,Rutgers,,sep_entries
+Karen Bennett,Rutgers,,citations; sep_entries
 Marc Lange,Rutgers,,cyclers; philosophers_annual
-Paul Pietroski,Rutgers,,philosophers_annual
+Martin Lin,Rutgers,,sep_entries
+Michael Glanzberg,Rutgers,,sep_entries
+Nir Eyal,Rutgers,,sep_entries
+Paul Pietroski,Rutgers,,philosophers_annual; sep_entries
 Susanna Schellenberg,Rutgers,,book_prizes
 Ted Sider,Rutgers,,cyclers
+Dan Haybron,Saint Louis,,sep_entries
+Elizabeth Jackson,Saint Louis,,sep_entries
+Joe Salerno,Saint Louis,,sep_entries
 Jonathan Jacobs,Saint Louis,,sanders_prizes
+Alexander Hieke,Salzburg,,sep_entries
+Charlotte Werndl,Salzburg,,sep_entries
+Patricia Palacios,Salzburg,,sep_entries
+Concha Martínez-Vidal,Santiago de Compostela,,sep_entries
+José L. Falguera,Santiago de Compostela,,sep_entries
+Francesco Verde,Sapienza,,sep_entries
 Han Sungil,Seoul National,,sanders_prizes
+Sukjae Lee,Seoul National,,sep_entries
+José Ferreirós,Seville,,sep_entries
 Chong-Ming Lim,Sheffield,,sanders_prizes
+Eric T. Olson,Sheffield,,sep_entries
+Luca Barlassina,Sheffield,,sep_entries
+Stephen Laurence,Sheffield,,sep_entries
 T. Ryan Byerly,Sheffield,,sanders_prizes
-Fiona Woollard,Southampton,,philosophers_annual
+Halla Kim,Sogang,,sep_entries
+Adrien Lecerf,Sorbonne Université,,sep_entries
+Philippe Hamou,Sorbonne Université,,sep_entries
+Tobias Hoffmann,Sorbonne Université,,sep_entries
+Eric Winsberg,South Florida,,sep_entries
+Richard Manning,South Florida,,sep_entries
+Roger Ariew,South Florida,,sep_entries
+Charlotte Unruh,Southampton,,sep_entries
+Fiona Woollard,Southampton,,philosophers_annual; sep_entries
+Jonathan Way,Southampton,,sep_entries
+Andrew Youpa,Southern Illinois Carbondale,,sep_entries
 Aaron Cotnoir,St Andrews,,sanders_prizes
-Greg Restall,St Andrews,,philosophers_annual
+Adam Etinson,St Andrews,,sep_entries
+Elizabeth Ashford,St Andrews,,sep_entries
+Francesco Berto,St Andrews,,sep_entries
+Greg Restall,St Andrews,,philosophers_annual; sep_entries
+Joseph Millum,St Andrews,,sep_entries
 Justin D’Ambrosio,St Andrews,,cyclers
 Mara van der Lugt,St Andrews,,book_prizes
+Rowan Cruft,St Andrews,,sep_entries
 Theron Pummer,St Andrews,,philosophers_annual
-Nadeem Hussain,Stanford,,philosophers_annual
-Wendy Salkin,Stanford,,sanders_prizes
-Helen Frowe,Stockholm,,sanders_prizes
+Domenic D’Ettore,St. Thomas (Houston),,sep_entries
+Antonia Peacocke,Stanford,,sep_entries
+Chris Bobonich,Stanford,,sep_entries
+Debra Satz,Stanford,,sep_entries
+Edward N. Zalta,Stanford,,sep_entries
+Johan van Benthem,Stanford,,philosophers_annual; sep_entries
+Leif Wenar,Stanford,,sep_entries
+Nadeem Hussain,Stanford,,philosophers_annual; sep_entries
+R. Lanier Anderson,Stanford,,sep_entries
+Rob Reich,Stanford,,sep_entries
+Wendy Salkin,Stanford,,sanders_prizes; sep_entries
+Gustaf Arrhenius,Stockholm,,sep_entries
+H. Orri Stefánsson,Stockholm,,sep_entries
+Helen Frowe,Stockholm,,sanders_prizes; sep_entries
+Henrik Lagerlund,Stockholm,,sep_entries
+James Nguyen,Stockholm,,sep_entries
+Kathrin Glüer,Stockholm,,sep_entries
+Valentin Goranko,Stockholm,,sep_entries
+Åsa Wikforss,Stockholm,,sep_entries
+Alan Kim,Stony Brook,,sep_entries
+Anthony Steinbock,Stony Brook,,sep_entries
+Jörg Löschke,Stuttgart,,sep_entries
+Caroline West,Sydney,,sep_entries
+Dalia Nassar,Sydney,,sep_entries
+Luke Russell,Sydney,,sep_entries
+Mark Colyvan,Sydney,,sep_entries
+Dean Rickles,Sydney (HPS),,sep_entries
+Dominic Murphy,Sydney (HPS),,sep_entries
+Maureen A. O’Malley,Sydney (HPS),,sep_entries
 Peter Godfrey-Smith,Sydney (HPS),,book_prizes
+Ben Bradley,Syracuse,,sep_entries
+Christopher P. Noble,Syracuse,,sep_entries
 Erica Shumener,Syracuse,,sanders_prizes
 Janice Dowell,Syracuse,,sanders_prizes
-Sabina Leonelli,TU Munich,,book_prizes
+Kara Richardson,Syracuse,,sep_entries
+Robert Van Gulick,Syracuse,,sep_entries
+Sabina Leonelli,TU Munich,,book_prizes; sep_entries
+Stefania Centrone,TU Munich,,sep_entries
+Panu Raatikainen,Tampere,,sep_entries
+Teemu Toppinen,Tampere,,sep_entries
+Dirk Baltzly,Tasmania,,sep_entries
+Sonam Thakchoe,Tasmania,,sep_entries
+Ehud Lamm,Tel Aviv,,sep_entries
+Kristin Gjesdal,Temple,,sep_entries
+Adam Cureton,Tennessee,,sep_entries
 Mariam Thalos,Tennessee,,sanders_prizes
-Christopher Menzel,Texas A&M,,philosophers_annual
+Christopher Menzel,Texas A&M,,philosophers_annual; sep_entries
+Ege Selin Islekel,Texas A&M,,sep_entries
 Jordan Lavender,Texas A&M,,sanders_prizes
+José Bermúdez,Texas A&M,,sep_entries
+Theodore George,Texas A&M,,sep_entries
+Amy Mullin,Toronto,,sep_entries
 Andrew Y. Lee,Toronto,,sanders_prizes
-Arthur Ripstein,Toronto,,book_prizes
+Arthur Ripstein,Toronto,,book_prizes; sep_entries
 Cheryl Misak,Toronto,,philosophers_annual
+Christian Tarsney,Toronto,,sep_entries
 David Barnett,Toronto,,sanders_prizes
+Denis Walsh,Toronto,,citations
 Donald Ainslie,Toronto,,book_prizes
+Franz Huber,Toronto,,sep_entries
 Gwen Bradford,Toronto,,book_prizes
-James Allen,Toronto,,philosophers_annual
+James Allen,Toronto,,philosophers_annual; sep_entries
 Jason Stanley,Toronto,,book_prizes; citations
 Jennifer Nagel,Toronto,,philosophers_annual
-Jessica Wilson,Toronto,,citations
-Jon McGinnis,Toronto,,philosophers_annual
+Jessica Wilson,Toronto,,citations; sep_entries
+Jon McGinnis,Toronto,,philosophers_annual; sep_entries
+Jonardon Ganeri,Toronto,,sep_entries
+Jonathan Weisberg,Toronto,,sep_entries
+Joseph Heath,Toronto,,sep_entries
 Michael Caie,Toronto,,philosophers_annual
+Nicholas F. Stang,Toronto,,sep_entries
 Owen Ware,Toronto,,philosophers_annual
-Stephen Menn,Toronto,,philosophers_annual
+Peter King,Toronto,,sep_entries
+Philip Kremer,Toronto,,sep_entries
+Rachel Barney,Toronto,,sep_entries
+Sergio Tenenbaum,Toronto,,sep_entries
+Stephen Menn,Toronto,,philosophers_annual; sep_entries
+Tarek R. Dika,Toronto,,sep_entries
+Willi Goetschel,Toronto,,sep_entries
+Joseph Berkovitz,Toronto (IHPST),,sep_entries
+Yiftach Fehige,Toronto (IHPST),,sep_entries
+Charles T. Wolfe,Toulouse Jean-Jaurès,,sep_entries
+Michael Morreau,Tromsø,,sep_entries
+Fenrong Liu,Tsinghua,,sep_entries
 Dilip Ninan,Tufts,,philosophers_annual
 Georgi Gardiner,Tulane,,sanders_prizes
-Cody Gilmore,UC Davis,,sanders_prizes
+Alberto Voltolini,Turin,,sep_entries
+Elvira Di Bona,Turin,,sep_entries
+Jan Sprenger,Turin,,sep_entries
+Marco Giovanelli,Turin,,sep_entries
+Vincenzo Crupi,Turin,,sep_entries
+Dina Babushkina,Twente,,sep_entries
+Klaus Corcilius,Tübingen,,sep_entries
+Adam Sennet,UC Davis,,sep_entries
+Cody Gilmore,UC Davis,,sanders_prizes; sep_entries
+Gabe Dupre,UC Davis,,sep_entries
+Hanti Lin,UC Davis,,sep_entries
+Zoe Drayson,UC Davis,,sep_entries
 Cailin O'Connor,UC Irvine,,philosophers_annual
-Duncan Pritchard,UC Irvine,,citations
-Jeffrey Barrett,UC Irvine,,philosophers_annual
-Kenny Easwaran,UC Irvine,,philosophers_annual
-Eric Schwitzgebel,UC Riverside,,citations
+Cailin O’Connor,UC Irvine,,sep_entries
+Duncan Pritchard,UC Irvine,,citations; sep_entries
+JB Manchak,UC Irvine,,sep_entries
+Jeffrey Barrett,UC Irvine,,philosophers_annual; sep_entries
+Jeremy Heis,UC Irvine,,sep_entries
+Kenny Easwaran,UC Irvine,,philosophers_annual; sep_entries
+Kyle Stanford,UC Irvine,,sep_entries
+Lauren Ross,UC Irvine,,sep_entries
+Agnieszka Jaworska,UC Riverside,,sep_entries
+Eric Schwitzgebel,UC Riverside,,citations; sep_entries
+Erich Reck,UC Riverside,,sep_entries
 John Martin Fischer,UC Riverside,,cyclers
+Michael Nelson,UC Riverside,,sep_entries
+Alex Kocurek,UC San Diego,,sep_entries
+Christopher Shields,UC San Diego,,sep_entries
 Clinton Tolley,UC San Diego,,philosophers_annual
-Craig Callender,UC San Diego,,book_prizes
-Dana Kay Nelkin,UC San Diego,,book_prizes
+Craig Callender,UC San Diego,,book_prizes; sep_entries
+Dana Kay Nelkin,UC San Diego,,book_prizes; sep_entries
+David Brink,UC San Diego,,sep_entries
 Eddy Keming Chen,UC San Diego,,philosophers_annual
+Eric Watkins,UC San Diego,,sep_entries
 Jonathan Cohen,UC San Diego,,book_prizes
-Manuel Vargas,UC San Diego,,book_prizes
+Manuel Vargas,UC San Diego,,book_prizes; sep_entries
+Matthew Fulkerson,UC San Diego,,sep_entries
 Saba Bazargan,UC San Diego,,philosophers_annual
-Daniel Z. Korman,UC Santa Barbara,,sanders_prizes
+Samuel Rickless,UC San Diego,,sep_entries
+Adina Roskies,UC Santa Barbara,,sep_entries
+Colin Allen,UC Santa Barbara,,sep_entries
+Daniel Z. Korman,UC Santa Barbara,,sanders_prizes; sep_entries
+Elinor Mason,UC Santa Barbara,,sep_entries
+Teresa Robertson Ishii,UC Santa Barbara,,sep_entries
 Thomas Holden,UC Santa Barbara,,book_prizes
+Voula Tsouna,UC Santa Barbara,,sep_entries
+Daniel Nolan,UC Santa Cruz,,sep_entries
+Emine Hande Tuna,UC Santa Cruz,,sep_entries
+Sara Bernstein,UC Santa Cruz,,sep_entries
 Colin Chamberlain,UCL,,philosophers_annual
 Fiona Leigh,UCL,,philosophers_annual
-Karolina Hübner,UCLA,,philosophers_annual
-Mark Greenberg,UCLA,UCLA School of Law; also Professor of Philosophy,sanders_prizes
-Paul C. Taylor,UCLA,,book_prizes
+John Hyman,UCL,,sep_entries
+David Blank,UCLA,Joint appointment in philosophy,sep_entries
+Kareem Khalifa,UCLA,,sep_entries
+Karolina Hübner,UCLA,,philosophers_annual; sep_entries
+Mark Greenberg,UCLA,UCLA School of Law; also Professor of Philosophy,sanders_prizes; sep_entries
+Michael Rescorla,UCLA,,sep_entries
+Paul C. Taylor,UCLA,,book_prizes; sep_entries
+Sam Cumming,UCLA,,sep_entries
+Sherrilyn Roush,UCLA,,sep_entries
 Vida Yao,UCLA,,philosophers_annual
+Axel Gosseries,UCLouvain,,sep_entries
+Charles H. Pence,UCLouvain,,sep_entries
+Pierre Destrée,UCLouvain,,sep_entries
 Julian J. Schlöder,UConn,,sanders_prizes
-A. W. Eaton,UIC,,sanders_prizes
-Samuel Fleischacker,UIC,,book_prizes
+Lionel Shapiro,UConn,,sep_entries
+Marcus Rossberg,UConn,,sep_entries
+Mitchell Green,UConn,,sep_entries
+Nicholas J.J. Smith,UConn,,sep_entries
+A. W. Eaton,UIC,,sanders_prizes; sep_entries
+David Hilbert,UIC,,sep_entries
+John Whipple,UIC,,sep_entries
+Nick Huggett,UIC,,sep_entries
+Samuel Fleischacker,UIC,,book_prizes; sep_entries
 Guillermo Del Pinal,UMass Amherst,,philosophers_annual
 Julia Jorati,UMass Amherst,,book_prizes; sanders_prizes
+Kevin Klement,UMass Amherst,,sep_entries
 Maya Eddon,UMass Amherst,,sanders_prizes
-Sophie Horowitz,UMass Amherst,,citations; sanders_prizes
+Ned Markosian,UMass Amherst,,sep_entries
+Sophie Horowitz,UMass Amherst,,citations; sanders_prizes; sep_entries
 Alessandro Torza,UNAM,,sanders_prizes
+Ana Rosa Pérez Ransanz,UNAM,,sep_entries
+Eduardo Garcia Ramirez,UNAM,,sep_entries
+Ernesto Priani,UNAM,,sep_entries
+Faviola Rivera,UNAM,,sep_entries
+Fernando Rudy-Hiller,UNAM,,sep_entries
+Guillermo Hurtado,UNAM,,sep_entries
+Gustavo Ortiz Millán,UNAM,,sep_entries
+Mario Gómez-Torrente,UNAM,,sep_entries
+Santiago Echeverri,UNAM,,sep_entries
+Alex Worsnip,UNC Chapel Hill,,sep_entries
+Geoff Sayre-McCord,UNC Chapel Hill,,sep_entries
+James Pryor,UNC Chapel Hill,,citations
 Luc Bovens,UNC Chapel Hill,,philosophers_annual
+Mariska Leunissen,UNC Chapel Hill,,sep_entries
 Matthew Kotzen,UNC Chapel Hill,,philosophers_annual
+Ram Neta,UNC Chapel Hill,,sep_entries
 Rosalind Chaplin,UNC Chapel Hill,,philosophers_annual
-Thomas Hofweber,UNC Chapel Hill,,philosophers_annual; sanders_prizes
+Sarah Stroud,UNC Chapel Hill,,sep_entries
+Thomas Hofweber,UNC Chapel Hill,,philosophers_annual; sanders_prizes; sep_entries
+Susana Monsó,UNED,,sep_entries
+Plínio Junqueira Smith,UNIFESP,,sep_entries
+Denis Fisette,UQAM,,sep_entries
+Mathieu Marion,UQAM,,sep_entries
 Andrew Bacon,USC,,philosophers_annual; sanders_prizes
-J. Dmitri Gallow,USC,,cyclers; philosophers_annual
+Gabriel Uzquiano,USC,,sep_entries
+J. Dmitri Gallow,USC,,cyclers; philosophers_annual; sep_entries
 Jacob Ross,USC,,citations; philosophers_annual
 Jeffrey Sanford Russell,USC,,cyclers; philosophers_annual; sanders_prizes
 John Hawthorne,USC,,citations; cyclers; philosophers_annual
-Mark Schroeder,USC,,citations; philosophers_annual; sanders_prizes
+Jonathan Quong,USC,,sep_entries
+Kadri Vihvelin,USC,,sep_entries
+Mark Schroeder,USC,,citations; philosophers_annual; sanders_prizes; sep_entries
+Sharon A. Lloyd,USC,,sep_entries
+Damiano Costa,USI Lugano,,sep_entries
 Anat Schechtman,UT Austin,,philosophers_annual
+Connie S. Rosati,UT Austin,,sep_entries
+Ian Proops,UT Austin,,sep_entries
 John Bengson,UT Austin,,philosophers_annual; sanders_prizes
 Jon Litland,UT Austin,,sanders_prizes
+Julia Driver,UT Austin,,sep_entries
 Kathleen Higgins,UT Austin,,book_prizes
-Michael Tye,UT Austin,,cyclers
+Michael Tye,UT Austin,,cyclers; sep_entries
 Miriam Schoenfield,UT Austin,,citations; cyclers; sanders_prizes
+Robert Koons,UT Austin,,sep_entries
+Roy Sorensen,UT Austin,,sep_entries
 Nils Franzén,Umeå,,sanders_prizes
+Peter Schulte,Umeå,,sep_entries
+Marcelo Esteban Coniglio,Unicamp,,sep_entries
+Walter Carnielli,Unicamp,,sep_entries
+Maria Baghramian,University College Dublin,,sep_entries
 Conor Mayo-Wilson,University of Washington,,philosophers_annual
+Michael Blake,University of Washington,,sep_entries
+Sara Goering,University of Washington,,sep_entries
+Elisabeth Schellekens,Uppsala,,sep_entries
+Folke Tersman,Uppsala,,sep_entries
+Matti Eklund,Uppsala,,sep_entries
+Sebastian Lutz,Uppsala,,sep_entries
 C. Thi Nguyen,Utah,,book_prizes; philosophers_annual; sanders_prizes
+Chrisoula Andreou,Utah,,sep_entries
+Dustin Stokes,Utah,,sep_entries
+Elijah Millgram,Utah,,sep_entries
+James Tabery,Utah,,sep_entries
+Joyce C. Havstad,Utah,,sep_entries
+Konstantin Genin,Utah,,sep_entries
+Leslie Francis,Utah,,sep_entries
+Lex Newman,Utah,,sep_entries
+Matt Haber,Utah,,sep_entries
+Melinda Bonnie Fagan,Utah,,sep_entries
+Stephen M. Downes,Utah,,sep_entries
+Daniel Cohnitz,Utrecht,,sep_entries
+Dominik Klein,Utrecht,,sep_entries
+Ingrid Robeyns,Utrecht,,sep_entries
 Jesse Mulder,Utrecht,,sanders_prizes
-Catarina Dutilh Novaes,VU Amsterdam,,book_prizes
+Johannes Korbmacher,Utrecht,,sep_entries
+Juri Viehoff,Utrecht,,sep_entries
+Katherina Kinzel,Utrecht,,sep_entries
+Rosalie Iemhoff,Utrecht,,sep_entries
+Guido Bacciagaluppi,Utrecht (HPS),,sep_entries
+Carlo Ierna,VU Amsterdam,,sep_entries
+Catarina Dutilh Novaes,VU Amsterdam,,book_prizes; sep_entries
+Marije Martijn,VU Amsterdam,,sep_entries
+Marc Artiga,Valencia,,sep_entries
+David Thorstad,Vanderbilt,,sep_entries
+Julian Wuerth,Vanderbilt,,sep_entries
 Karen Ng,Vanderbilt,,book_prizes
-James O. Young,Victoria (Canada),,sanders_prizes
+Robert Talisse,Vanderbilt,,sep_entries
+James O. Young,Victoria (Canada),,sanders_prizes; sep_entries
+Patrick Rysiew,Victoria (Canada),,sep_entries
+Edwin Mares,Victoria (Wellington),,sep_entries
+Justin Sytsma,Victoria (Wellington),,sep_entries
+Richard Joyce,Victoria (Wellington),,sep_entries
 Simon Keller,Victoria (Wellington),,book_prizes
+Georg Schiemer,Vienna,,sep_entries
+George Karamanolis,Vienna,,sep_entries
+Hans Bernhard Schmid,Vienna,,sep_entries
+Martin Kusch,Vienna,,sep_entries
 Paulina Sliwa,Vienna,,philosophers_annual; sanders_prizes
+Alexander Motchoulski,Virginia,,sep_entries
+Antonia LoLordo,Virginia,,sep_entries
+Brie Gertler,Virginia,,sep_entries
 Elizabeth Barnes,Virginia,,philosophers_annual; sanders_prizes
-Ross P. Cameron,Virginia,,sanders_prizes
+Justin Bernstein,Virginia,,sep_entries
+Ross P. Cameron,Virginia,,sanders_prizes; sep_entries
 Trenton Merricks,Virginia,,cyclers
+Rachel A. Ankeny,Wageningen,,sep_entries
+Jeremy Wyatt,Waikato,,sep_entries
+Mateusz Łełyk,Warsaw,,sep_entries
+Tomasz Bigaj,Warsaw,,sep_entries
+Benedict Eastaugh,Warwick,,sep_entries
+Benjamin Ferguson,Warwick,,sep_entries
+Fabienne Peter,Warwick,,sep_entries
+Guy Longworth,Warwick,,sep_entries
 Patrick Tomlin,Warwick,,sanders_prizes
-Anya Plutynski,Washington University in St. Louis,,book_prizes
-Casey O’Callaghan,Washington University in St. Louis,,book_prizes
-Christopher Heath Wellman,Washington University in St. Louis,,sanders_prizes
-Matthew McGrath,Washington University in St. Louis,,sanders_prizes
-Ron Mallon,Washington University in St. Louis,,book_prizes
-Wayne Myrvold,Western,,philosophers_annual
+Richard Moore,Warwick,,sep_entries
+Sameer Bajaj,Warwick,,sep_entries
+Stephen Houlgate,Warwick,,sep_entries
+Timothy Stoll,Warwick,,sep_entries
+Walter Dean,Warwick,,sep_entries
+Anya Plutynski,Washington University in St. Louis,,book_prizes; sep_entries
+Carl Craver,Washington University in St. Louis,,citations; sep_entries
+Casey O’Callaghan,Washington University in St. Louis,,book_prizes; sep_entries
+Eric Brown,Washington University in St. Louis,,sep_entries
+Frank Lovett,Washington University in St. Louis,,sep_entries
+Lori Watson,Washington University in St. Louis,,sep_entries
+Marina DiMarco,Washington University in St. Louis,,sep_entries
+Matthew McGrath,Washington University in St. Louis,,sanders_prizes; sep_entries
+Rebecca Copenhaver,Washington University in St. Louis,,sep_entries
+Ron Mallon,Washington University in St. Louis,,book_prizes; sep_entries
+Carla Fehr,Waterloo,,sep_entries
+Jennifer Saul,Waterloo,,sep_entries
+John Turri,Waterloo,,sep_entries
+Steven Weinstein,Waterloo,,sep_entries
+Susan Vineberg,Wayne State,,sep_entries
+Angela Mendelovici,Western,,sep_entries
+Anthony Skelton,Western,,sep_entries
+Carolyn McLeod,Western,,sep_entries
+Christopher Smeenk,Western,,sep_entries
+Corey Dyck,Western,,sep_entries
+David Bourget,Western,,sep_entries
+Robert DiSalle,Western,,sep_entries
+Wayne Myrvold,Western,,philosophers_annual; sep_entries
+Robert A. Wilson,Western Australia,,sep_entries
 Alexander Meehan,Wisconsin–Madison,,philosophers_annual
 Alexander Roberts,Wisconsin–Madison,,sanders_prizes
-Elizabeth Brake,Wisconsin–Madison,,book_prizes
+Elizabeth Brake,Wisconsin–Madison,,book_prizes; sep_entries
+Farid Masrour,Wisconsin–Madison,,sep_entries
 James Messina,Wisconsin–Madison,,philosophers_annual
-Lawrence Shapiro,Wisconsin–Madison,,book_prizes
-Michael Titelbaum,Wisconsin–Madison,,book_prizes; philosophers_annual; sanders_prizes
-Matthew Lutz,Wuhan,,sanders_prizes
+Michael Titelbaum,Wisconsin–Madison,,book_prizes; philosophers_annual; sanders_prizes; sep_entries
+Paula Gottlieb,Wisconsin–Madison,,sep_entries
+Robert Streiffer,Wisconsin–Madison,,sep_entries
+Steven Nadler,Wisconsin–Madison,,sep_entries
+Daniel Hutto,Wollongong,,sep_entries
+Matthew Lutz,Wuhan,,sanders_prizes; sep_entries
+Dag Nikolaus Hasse,Würzburg,,sep_entries
 Daniel Greco,Yale,,cyclers
-Gideon Yaffe,Yale,Yale Law School; also Professor of Philosophy,sanders_prizes
+Gideon Yaffe,Yale,,sanders_prizes; sep_entries
 Joshua Knobe,Yale,,citations; philosophers_annual
+Keith DeRose,Yale,,citations
 L. A. Paul,Yale,,book_prizes
-Tamar Gendler,Yale,,citations; philosophers_annual
+Robert Gooding-Williams,Yale,,sep_entries
+Sun-Joo Shin,Yale,,sep_entries
+Tamar Gendler,Yale,,citations; philosophers_annual; sep_entries
 Thomas Pogge,Yale,,sanders_prizes
+Zoltán Gendler Szabó,Yale,,citations; sep_entries
+Henry Jackman,York (Canada),,sep_entries
 Matthew Leisinger,York (Canada),,sanders_prizes
+David Ingram,York (UK),,sep_entries
+Martin O’Neill,York (UK),,sep_entries
+Owen Hulatt,York (UK),,sep_entries
+A. Rebecca Rozelle-Stone,,No PhD program,sep_entries
+Aaron Hughes,,Main appointment outside philosophy,sep_entries
+Aaron Schultz,,Current post not found,sep_entries
+Aaron Smuts,,No PhD program,sep_entries
+Abner Shimony,,Deceased,sep_entries
+Adam Burgos,,No PhD program,sep_entries
 Adam Hosein,,Northeastern (no PhD program),sanders_prizes
-Adam Kern,,University of San Diego (no PhD program),sanders_prizes
+Adam Kern,,University of San Diego (no PhD program),sanders_prizes; sep_entries
+Adam Lerner,,Fixed-term research post,sep_entries
+Adam Moore,,Main appointment outside philosophy,sep_entries
+Adam Omelianchuk,,Main appointment outside philosophy,sep_entries
+Adam Pease,,Main appointment outside philosophy,sep_entries
+Adam Pelser,,No PhD program,sep_entries
+Adam Přenosil,,Main appointment outside philosophy,sep_entries
+Adrian Brasoveanu,,Main appointment outside philosophy,sep_entries
+Adrian Guiu,,No PhD program,sep_entries
+Adrienne Asch,,Deceased,sep_entries
 Adrienne Martin,,Claremont McKenna (no PhD program),book_prizes
+Adrienne Prettyman,,No PhD program,sep_entries
+Ahmed Alwishah,,No PhD program,sep_entries
+Aili Bresnahan,,No PhD program,sep_entries
+Alan Baker,,No PhD program,sep_entries
+Alan Chalmers,,Over 85,sep_entries
+Alan Chan,,Full-time administrator,sep_entries
+Alan Musgrave,,Deceased,sep_entries
+Alan Nelson,,Emeritus,sep_entries
+Alan Weir,,Emeritus,sep_entries
+Alan Wertheimer,,Deceased,sep_entries
+Albert Visser,,Emeritus,sep_entries
+Alberto Giubilini,,Fixed-term or non-professorial post,sep_entries
+Alberto Zanardo,,Main appointment outside philosophy,sep_entries
+Alessandro Conti,,No PhD program,sep_entries
+Alessandro Giovannelli,,No PhD program,sep_entries
+Alessandro Mulieri,,Fixed-term research post,sep_entries
+Alessandro Sontuoso,,Main appointment outside philosophy,sep_entries
+Alex Tuckness,,Main appointment outside philosophy,sep_entries
 Alex Zakaras,,"Political Science, University of Vermont",sanders_prizes
-Allen Carlson,,Emeritus,book_prizes
-Amie Thomasson,,Dartmouth (no PhD program),book_prizes
+Alexander Broadie,,Emeritus,sep_entries
+Alexander Sarch,,Main appointment outside philosophy,sep_entries
+Alexander Wilce,,Main appointment outside philosophy,sep_entries
+Alexandra Plakias,,No PhD program,sep_entries
+Alexus McLeod,,Main appointment outside philosophy,sep_entries
+Alfred I. Tauber,,Emeritus,sep_entries
+Alfred Ivry,,Deceased,sep_entries
+Alice Sowaal,,No PhD program,sep_entries
+Alison McIntyre,,No PhD program,sep_entries
+Alison Walsh,,Current post not found,sep_entries
+Allan Franklin,,Over 85,sep_entries
+Allan Silverman,,Emeritus,sep_entries
+Allen Carlson,,Emeritus,book_prizes; sep_entries
+Allen Hazen,,Main appointment outside philosophy,sep_entries
+Allen Janis,,Deceased,sep_entries
+Alvin Goldman,,Emeritus,sep_entries
+Amber L. Griffioen,,Teaching-track post,sep_entries
+Amie Thomasson,,Dartmouth (no PhD program),book_prizes; sep_entries
+Amira Eran,,Current post not found,sep_entries
+Amita Chatterjee,,Emeritus,sep_entries
+Amos Bertolacci,,Fixed-term or non-professorial post,sep_entries
+Amy R. Baehr,,No PhD program,sep_entries
+Ana María Mora-Márquez,,Fixed-term or non-professorial post,sep_entries
+Anand Vaidya,,Deceased,sep_entries
+Anat Biletzki,,No PhD program,sep_entries
+Anat Matar,,Emeritus,sep_entries
+Anca Gheaus,,Main appointment outside philosophy,sep_entries
+Anders Kraal,,Teaching-track post,sep_entries
+Andre Gallois,,Deceased,sep_entries
+Andrea Cantini,,Emeritus,sep_entries
+Andrea Falcon,,Emeritus,sep_entries
+Andrea Scarantino,,No PhD program,sep_entries
+Andreas Blank,,Fixed-term or non-professorial post,sep_entries
+Andreas Follesdal,,Main appointment outside philosophy,sep_entries
+Andrew Arlig,,No PhD program,sep_entries
+Andrew Bollhagen,,Current post not found,sep_entries
+Andrew Bowie,,Emeritus,sep_entries
+Andrew Brennan,,Current post not found,sep_entries
+Andrew Brook,,Emeritus,sep_entries
+Andrew Buskell,,Main appointment outside philosophy,sep_entries
+Andrew David Irvine,,No PhD program,sep_entries
+Andrew Fiala,,No PhD program,sep_entries
+Andrew Hodges,,Emeritus,sep_entries
+Andrew Kania,,No PhD program,sep_entries
+Andrew M. Bailey,,Fixed-term or non-professorial post,sep_entries
+Andrew Moore,,Current post not found,sep_entries
+Andrew Siegel,,Main appointment outside philosophy,sep_entries
+Andrew Williams,,Main appointment outside philosophy,sep_entries
+András Kraft,,Fixed-term research post,sep_entries
+André Carus,,Visiting appointment,sep_entries
+Angelika Kratzer,,Emeritus,sep_entries
+Angelo Bassi,,Main appointment outside philosophy,sep_entries
+Anita Avramides,,Emeritus,sep_entries
+Anita Silvers,,Deceased,sep_entries
+Ann Cudd,,Current post not confirmed,sep_entries
+Ann Ferguson,,Emeritus,sep_entries
+Ann Garry,,Emeritus,sep_entries
 Anna-Sara Malmgren,,Inland Norway University of Applied Sciences (no PhD program),sanders_prizes
+Anne Newman,,Full-time administrator,sep_entries
+Anthony Celano,,No PhD program,sep_entries
+Anthony Landreth,,Current post not found,sep_entries
+Anthony Price,,Emeritus,sep_entries
+Anthony Sangiuliano,,Main appointment outside philosophy,sep_entries
+Antis Loizides,,Current post not found,sep_entries
+Antje Rumberg,,Fixed-term research post,sep_entries
+Antoine Côté,,Current post not found,sep_entries
+Antonella Mallozzi,,No PhD program,sep_entries
+Antony Duff,,Emeritus,sep_entries
+Arianna Falbo,,Fixed-term or non-professorial post,sep_entries
+Arnon Cahen,,Fixed-term or non-professorial post,sep_entries
+Arthur Fine,,Emeritus,sep_entries
+Arthur Schipper,,No PhD program,sep_entries
+Arvind-Pal S. Mandair,,Main appointment outside philosophy,sep_entries
+B. Tamsin Kimoto,,Main appointment outside philosophy,sep_entries
+Bakinaz Abdalla,,No PhD program,sep_entries
+Barbara C. Scholz,,Deceased,sep_entries
+Barry Maund,,Main appointment outside philosophy,sep_entries
+Bart Geurts,,Main appointment outside philosophy,sep_entries
+Bartlomiej Swiatczak,,Main appointment outside philosophy,sep_entries
+Barton Schultz,,Current post not confirmed,sep_entries
+Bas van der Vossen,,No PhD program,sep_entries
+Behnam Zolghadr,,Current post not confirmed,sep_entries
+Ben Curtis,,Current post not found,sep_entries
+Benjamin P. Davis,,Main appointment outside philosophy,sep_entries
+Benjamin Pollock,,Main appointment outside philosophy,sep_entries
+Bennett Helm,,No PhD program,sep_entries
+Bernard Boxill,,Over 85,sep_entries
+Bernard Dauenhauer,,Emeritus,sep_entries
+Bernard Gert,,Deceased,sep_entries
+Bernard Linsky,,Emeritus,sep_entries
+Bert Mosselmans,,No PhD program,sep_entries
+Beth Preston,,Emeritus,sep_entries
+Billy Christmas,,Main appointment outside philosophy,sep_entries
+Boaz Faraday Schuman,,Fixed-term or non-professorial post,sep_entries
+Bongrae Seok,,No PhD program,sep_entries
+Brad Hooker,,Emeritus,sep_entries
 Brad Saad,,"Research post, not a faculty appointment",sanders_prizes
-Brian Epstein,,Tufts (no PhD program),book_prizes
+Bradley Monton,,No current academic post found,sep_entries
+Bradley Rettler,,No PhD program,sep_entries
+Brandon Warmke,,Main appointment outside philosophy,sep_entries
+Brendan Gillon,,Main appointment outside philosophy,sep_entries
+Brendan Sweetman,,No PhD program,sep_entries
+Brent Kious,,Current post not confirmed,sep_entries
+Brent Pickett,,Main appointment outside philosophy,sep_entries
+Bret W. Davis,,No PhD program,sep_entries
+Brian Copenhaver,,Emeritus,sep_entries
+Brian Epstein,,Tufts (no PhD program),book_prizes; sep_entries
+Brian Glenney,,No PhD program,sep_entries
+Brian Hepburn,,No PhD program,sep_entries
+Brian Leiter,,Main appointment outside philosophy,sep_entries
+Brian Skyrms,,Over 85; emeritus at Stanford,philosophers_annual
+Brian Treanor,,No PhD program,sep_entries
+Brigitte Sassen,,Current post not found,sep_entries
+Brook Ziporyn,,Main appointment outside philosophy,sep_entries
+Bruce Hunter,,Emeritus,sep_entries
+Bruce Reichenbach,,Emeritus,sep_entries
+Bruce Russell,,Emeritus,sep_entries
+Bruno Tremblay,,Fixed-term or non-professorial post,sep_entries
+Bryan Frances,,No current academic post found,sep_entries
+Bryan Renne,,Current post not found,sep_entries
+Bryan Van Norden,,Main appointment outside philosophy,sep_entries
+Börje Bydén,,Current post not found,sep_entries
+C. D. C. Reeve,,Emeritus,sep_entries
+C.A.J. Coady,,Over 85,sep_entries
+C.C.W. Taylor,,Over 85,sep_entries
+Candice Delmas,,No PhD program,sep_entries
 Cara Nine,,"UNC Chapel Hill, Political Science",book_prizes
+Carl Huffman,,Emeritus,sep_entries
+Carl Knight,,Main appointment outside philosophy,sep_entries
+Carl Sachs,,No PhD program,sep_entries
+Carla Bagnoli,,No PhD program,sep_entries
 Carla Merino-Rajme,,University of Delaware (no PhD program),sanders_prizes
+Carles Noguera,,Main appointment outside philosophy,sep_entries
+Carlo Rovelli,,Main appointment outside philosophy,sep_entries
+Carlos Lévy,,Main appointment outside philosophy,sep_entries
+Carlos Mariscal,,No PhD program,sep_entries
+Carlos Steel,,Emeritus,sep_entries
+Carlos Sánchez,,No PhD program,sep_entries
+Carmela Baffioni,,Main appointment outside philosophy,sep_entries
 Carol Hay,,UMass Lowell (no PhD program),sanders_prizes
+Carolyn Korsmeyer,,Emeritus,sep_entries
+Cary Nederman,,Main appointment outside philosophy,sep_entries
+Catalin Partenie,,Current post not found,sep_entries
+Catherine Driscoll,,Emeritus,sep_entries
+Catherine E. Hundleby,,Deceased,sep_entries
+Catherine Lu,,Main appointment outside philosophy,sep_entries
+Catherine Wilson,,Emeritus,sep_entries
+Cecilia Martini Bonadeo,,Main appointment outside philosophy,sep_entries
+Chad Hansen,,Emeritus,sep_entries
+Chad Mohler,,No PhD program,sep_entries
+Chandra Chiara Ehm,,Current post not found,sep_entries
+Charles Bolyard,,No PhD program,sep_entries
+Charles Cross,,Emeritus,sep_entries
+Charles Girard,,Fixed-term research post,sep_entries
+Charles Guignon,,Deceased,sep_entries
+Charles L. Griswold,,Emeritus,sep_entries
+Charles Manekin,,Emeritus,sep_entries
+Charles Taliaferro,,Emeritus,sep_entries
+Charlotte Witt,,No PhD program,sep_entries
+Chris Eberle,,No PhD program,sep_entries
+Chris Fraser,,Current post not confirmed,sep_entries
+Chris Mortensen,,Emeritus,sep_entries
+Chris Thornhill,,Current post not confirmed,sep_entries
+Chris Tucker,,No PhD program,sep_entries
+Christi Favor,,Teaching-track post,sep_entries
+Christian B. Miller,,No PhD program,sep_entries
+Christian Coseru,,No PhD program,sep_entries
+Christian G. Fermüller,,Main appointment outside philosophy,sep_entries
+Christian Henkel,,Fixed-term research post,sep_entries
+Christian Tornau,,Main appointment outside philosophy,sep_entries
+Christian Wildberg,,Main appointment outside philosophy,sep_entries
+Christina Van Dyke,,Current post not confirmed,sep_entries
+Christoph Benzmüller,,Current post not confirmed,sep_entries
+Christopher Bertram,,Emeritus,sep_entries
+Christopher Blake-Turner,,No PhD program,sep_entries
+Christopher Fowles,,"Warwick teaching fellowship, not a research-track post",philosophers_annual
+Christopher Franklin,,No PhD program,sep_entries
+Christopher Hitchcock,,No PhD program,sep_entries
+Christopher Hookway,,Deceased,sep_entries
 Christopher Joseph An,,Current post not found,sanders_prizes
+Christopher S. Celenza,,Full-time administrator,sep_entries
+Christopher Schabel,,Main appointment outside philosophy,sep_entries
 Christy Mag Uidhir,,"Resigned from Houston, 2026",book_prizes
+Chungyoung Lee,,POSTECH (no PhD program),philosophers_annual
+Clara Fischer,,Current post not confirmed,sep_entries
+Claude Panaccio,,Emeritus,sep_entries
+Claudia Leeb,,Main appointment outside philosophy,sep_entries
+Clyde Lee Miller,,Over 85,sep_entries
+Colleen McCluskey,,Emeritus,sep_entries
+Cory Wright,,No PhD program,sep_entries
 Craig Bourne,,Hertfordshire; outside the departments the site tracks,sanders_prizes
-Daniel Hausman,,Emeritus,book_prizes
+Craig Smith,,Main appointment outside philosophy,sep_entries
+Creagh McLean Cole,,Current post not found,sep_entries
+Crispin Sartwell,,Emeritus,sep_entries
+Curtis Brown,,No PhD program,sep_entries
+D. Justin Coates,,No PhD program,sep_entries
+Dafydd Huw Rees,,Current post not found,sep_entries
+Dag Westerståhl,,Emeritus,sep_entries
+Dale Dorsey,,Deceased,sep_entries
+Dale E. Miller,,No PhD program,sep_entries
+Dale Miller,,Main appointment outside philosophy,sep_entries
+Dale Tuggy,,No current academic post found,sep_entries
+Damian Cox,,Current post not confirmed,sep_entries
+Dan Breazeale,,Emeritus,sep_entries
+Dan Dombrowski,,No PhD program,sep_entries
+Daniel A. Di Liscia,,Fixed-term research post,sep_entries
+Daniel Arnold,,Main appointment outside philosophy,sep_entries
+Daniel Bell,,Main appointment outside philosophy,sep_entries
+Daniel Boisvert,,Teaching-track post,sep_entries
+Daniel Gregory,,Research post outside a philosophy unit,sep_entries
+Daniel Hausman,,Emeritus,book_prizes; sep_entries
+Daniel Howard-Snyder,,No PhD program,sep_entries
+Daniel Howe,,Emeritus,sep_entries
+Daniel M. Johnson,,No PhD program,sep_entries
+Daniel Markovits,,Main appointment outside philosophy,sep_entries
+Daniel Moseley,,Current post not confirmed,sep_entries
+Daniel P. Faith,,No current academic post found,sep_entries
+Daniel Philpott,,Main appointment outside philosophy,sep_entries
+Daniel Putnam,,Current post not found,sep_entries
+Daniel Rynhold,,Full-time administrator,sep_entries
+Daniel Schwartz,,Main appointment outside philosophy,sep_entries
 Daniel Smyth,,Wesleyan (no PhD program),book_prizes
+Daniel Stephen Brooks,,Current post not found,sep_entries
+Daniel W. Graham,,Emeritus,sep_entries
+Daniel Weidner,,Main appointment outside philosophy,sep_entries
+Daniela Voss,,Fixed-term research post,sep_entries
+Danielle Lake,,Main appointment outside philosophy,sep_entries
 David A. Reidy,,Emeritus,sanders_prizes
+David Axelsen,,Main appointment outside philosophy,sep_entries
+David Baggett,,No PhD program,sep_entries
+David Basinger,,Full-time administrator,sep_entries
+David Braun,,Emeritus,sep_entries
+David Cole,,No PhD program,sep_entries
+David Copp,,Emeritus,sep_entries
+David Crossley,,Current post not found,sep_entries
+David DeGrazia,,No PhD program,sep_entries
+David Dowe,,Main appointment outside philosophy,sep_entries
+David Elstein,,No PhD program,sep_entries
+David Heyd,,Emeritus,sep_entries
+David Hildebrand,,No PhD program,sep_entries
+David Hills,,Main appointment outside philosophy,sep_entries
+David Hitchcock,,Emeritus,sep_entries
+David Hunt,,No PhD program,sep_entries
+David I. Beaver,,Main appointment outside philosophy,sep_entries
+David Jenkins,,No current academic post found,sep_entries
+David Konstan,,Main appointment outside philosophy,sep_entries
+David Lefkowitz,,No PhD program,sep_entries
+David Leopold,,Main appointment outside philosophy,sep_entries
+David Lines,,Main appointment outside philosophy,sep_entries
 David Livingstone Smith,,University of New England (no PhD program),book_prizes
+David Ludwig,,Main appointment outside philosophy,sep_entries
 David Malament,,Emeritus,book_prizes
+David Marshall Miller,,Main appointment outside philosophy,sep_entries
+David McNaughton,,Emeritus,sep_entries
+David Meißner,,Current post not found,sep_entries
+David Miller,,Main appointment outside philosophy,sep_entries
+David Nicolas,,Current post not confirmed,sep_entries
+David P. Schweikard,,Visiting appointment,sep_entries
+David Pellauer,,Emeritus,sep_entries
 David Plunkett,,Dartmouth (no PhD program),citations
-Deborah Hellman,,University of Virginia School of Law,sanders_prizes
-Dennis Whitcomb,,Western Washington University (no PhD program),sanders_prizes
-Diana Raffman,,Emerita,book_prizes
+David Robb,,No PhD program,sep_entries
+David Runia,,Main appointment outside philosophy,sep_entries
+David Sanson,,No PhD program,sep_entries
+David Schmidtz,,Main appointment outside philosophy,sep_entries
+David Sidorsky,,Deceased,sep_entries
+David Stump,,Emeritus,sep_entries
+David Sullivan,,Current post not found,sep_entries
+David Vander Laan,,No PhD program,sep_entries
+David Wasserman,,Main appointment outside philosophy,sep_entries
+David Weinstein,,No PhD program,sep_entries
+David Wendler,,No current academic post found,sep_entries
+David William Archard,,Emeritus,sep_entries
+David Woodruff Smith,,Emeritus,sep_entries
+Deborah Hellman,,University of Virginia School of Law,sanders_prizes; sep_entries
+Debra Bergoffen,,Emeritus,sep_entries
+Debra Nails,,Emeritus,sep_entries
+Del Ratzsch,,No PhD program,sep_entries
+Denis Cleary,,Current post not found,sep_entries
+Denis Kambouchner,,Emeritus,sep_entries
+Dennis Dieks,,Emeritus,sep_entries
+Dennis Hirota,,Main appointment outside philosophy,sep_entries
+Dennis Whitcomb,,Western Washington University (no PhD program),sanders_prizes; sep_entries
+Derek Turner,,No PhD program,sep_entries
+Desmond Clarke,,Emeritus,sep_entries
+Devin Frank,,No PhD program,sep_entries
+Diana Meyers,,Emeritus,sep_entries
+Diana Raffman,,Emerita,book_prizes; sep_entries
+Diane Jeske,,Emeritus,sep_entries
+Diego Machuca,,Research post outside a philosophy unit,sep_entries
+Diego Marconi,,Emeritus,sep_entries
+Dilwyn Knox,,Main appointment outside philosophy,sep_entries
+Dimitri Gutas,,Main appointment outside philosophy,sep_entries
+Dimitrios Kyritsis,,Main appointment outside philosophy,sep_entries
+Dismas Masolo,,Emeritus,sep_entries
+Dominic Hyde,,Emeritus,sep_entries
+Dominique Leydet,,Current post not found,sep_entries
+Don Loeb,,No PhD program,sep_entries
+Donald Viney,,Emeritus,sep_entries
+Donald Zeyl,,Emeritus,sep_entries
+Donnchadh O Conaill,,Current post not found,sep_entries
+Donovan Wishon,,No PhD program,sep_entries
+Dorothea Frede,,Emeritus,sep_entries
+Dorothy Edgington,,Emeritus,sep_entries
+Douglas Bridges,,Emeritus,sep_entries
+Douglas Duckworth,,Main appointment outside philosophy,sep_entries
 Douglas Edwards,,Utica (no PhD program),book_prizes
+Douglas Ehring,,No PhD program,sep_entries
+Douglas Kellner,,Main appointment outside philosophy,sep_entries
+Douglas MacKay,,Main appointment outside philosophy,sep_entries
+Douglas Moggach,,Emeritus,sep_entries
+Drew Khlentzos,,Current post not found,sep_entries
+Dror Ehrlich,,Current post not found,sep_entries
 Dustin Locke,,Claremont McKenna College (no PhD program),sanders_prizes
+E. Jennifer Ashworth,,Emeritus,sep_entries
+E. Jonathan Lowe,,Deceased,sep_entries
+Edgar Morscher,,Emeritus,sep_entries
+Edi Pavlović,,Fixed-term research post,sep_entries
+Edoardo Rivello,,Main appointment outside philosophy,sep_entries
+Eduardo Mendieta,,Deceased,sep_entries
+Eduardo Rivera López,,No PhD program,sep_entries
 Edward Lamb,,Current post not found,sanders_prizes
+Edward Slowik,,No PhD program,sep_entries
+Edward Wierenga,,Emeritus,sep_entries
+Ehud Krinis,,Current post not found,sep_entries
+Elisabeth Widmer,,Fixed-term research post,sep_entries
+Elizabeth A. Buchanan,,No current academic post found,sep_entries
+Elizabeth Levinson,,Graduate student,sep_entries
+Elizabeth S. Radcliffe,,No PhD program,sep_entries
+Ellie Anderson,,No PhD program,sep_entries
 Elliott Sober,,Emeritus,book_prizes; philosophers_annual
+Elmar Kremer,,Emeritus,sep_entries
+Elzbieta Jung,,Current post not confirmed,sep_entries
+Elzė Sigutė Mikalonytė,,Fixed-term research post,sep_entries
+Emiliano Ferrari,,Current post not found,sep_entries
+Emily Zakin,,No PhD program,sep_entries
+Emma Saunders-Hastings,,Main appointment outside philosophy,sep_entries
+Emma Tobin,,Main appointment outside philosophy,sep_entries
+Eric Christian Barnes,,No PhD program,sep_entries
+Eric Entrican Wilson,,No PhD program,sep_entries
+Eric Juengst,,Main appointment outside philosophy,sep_entries
+Eric MacPhail,,Main appointment outside philosophy,sep_entries
+Eric Mack,,Emeritus,sep_entries
 Eric Marcus,,Auburn University (no PhD program),sanders_prizes
+Eric Oberheim,,Main appointment outside philosophy,sep_entries
+Eric Schliesser,,Main appointment outside philosophy,sep_entries
+Eric Wiland,,No PhD program,sep_entries
+Erich Hatala Matthes,,No PhD program,sep_entries
+Erik Curiel,,Fixed-term or non-professorial post,sep_entries
+Erik Palmgren,,Deceased,sep_entries
+Erik-Jan Bos,,Current post not confirmed,sep_entries
+Erika Brown,,Teaching-track post,sep_entries
+Erika Rummel,,Main appointment outside philosophy,sep_entries
+Erin McCarthy,,No PhD program,sep_entries
+Erin Tarver,,No PhD program,sep_entries
+Erland Sellberg,,Emeritus,sep_entries
+Ernest Sosa,,Over 85,sep_entries
+Eva Del Soldato,,Current post not confirmed,sep_entries
+Evan Behrle,,"Research fellowship, not a faculty appointment",philosophers_annual
+Eyjólfur Emilsson,,Emeritus,sep_entries
+Ezio Vailati,,No PhD program,sep_entries
+Fabian Pregel,,Current post not found,sep_entries
 Fabian Wendt,,"Smith Institute, Chapman University (not a philosophy department)",sanders_prizes
-Frederick C. Beiser,,Emeritus,book_prizes
+Fabienne Pironet,,Current post not found,sep_entries
+Fabio Malfara,,Current post not found,sep_entries
+Fabrizio Pregadio,,Main appointment outside philosophy,sep_entries
+Felice Cardone,,Main appointment outside philosophy,sep_entries
+Fernando Velázquez-Quesada,,Main appointment outside philosophy,sep_entries
+Filippo Casati,,No PhD program,sep_entries
+Filippo Santoni de Sio,,Main appointment outside philosophy,sep_entries
+Florencia Luna,,Research post outside a philosophy unit,sep_entries
+Fouad Ben Ahmed,,Current post not found,sep_entries
+Frances Howard-Snyder,,No PhD program,sep_entries
+Francesco Molinarolo,,Current post not found,sep_entries
+Francesco Orilia,,Current post not confirmed,sep_entries
+Francis Jeffry Pelletier,,Emeritus,sep_entries
+Francisco Fernflores,,Current post not found,sep_entries
+Francisco Javier Lopez Frias,,Main appointment outside philosophy,sep_entries
+Frank Arntzenius,,Emeritus,sep_entries
+Frank Griffel,,Main appointment outside philosophy,sep_entries
+Frank Y. C. Chong,,Teaching-track post,sep_entries
+Franz Dietrich,,Main appointment outside philosophy,sep_entries
+Fred Ablondi,,No PhD program,sep_entries
+Fred Adams,,Emeritus,sep_entries
+Fred D’Agostino,,Emeritus,sep_entries
+Fred Feldman,,Emeritus,sep_entries
+Fred Kronz,,Current post not found,sep_entries
+Fred Kroon,,Emeritus,sep_entries
+Fred Miller,,Emeritus,sep_entries
+Fred Purnell,,Current post not found,sep_entries
+Frederic Portoraro,,Current post not found,sep_entries
+Frederick C. Beiser,,Emeritus,book_prizes; sep_entries
+Frederick Eberhardt,,No PhD program,sep_entries
+Frederick Neuhouser,,Emeritus,philosophers_annual
+Friederike Moltmann,,Current post not confirmed,sep_entries
+Friedrich Hamm,,Main appointment outside philosophy,sep_entries
+Friedrich Stadler,,Emeritus,sep_entries
+G. Aldo Antonelli,,Deceased,sep_entries
 Gabriel Watts,,Current post not found,sanders_prizes
-Gerald Gaus,,Died 2020,sanders_prizes
-Glenn Parsons,,Toronto Metropolitan (no PhD program),book_prizes
-Graeme A. Forbes,,No current academic post found; left Kent in 2022,sanders_prizes
-Gregg D. Caruso,,SUNY Corning (no PhD program),book_prizes
+Gabriele Ferretti,,Fixed-term or non-professorial post,sep_entries
+Gabriele Schimmenti,,Current post not found,sep_entries
+Gabriella Pigozzi,,Main appointment outside philosophy,sep_entries
+Gareth Matthews,,Deceased,sep_entries
+Gareth Sparham,,Current post not found,sep_entries
+Garry Hagberg,,No PhD program,sep_entries
+Gary Aylesworth,,Emeritus,sep_entries
+Gary Gutting,,Deceased,sep_entries
+Gary Hatfield,,Emeritus,sep_entries
+Gary Rosenkrantz,,No PhD program,sep_entries
+Geoffrey K. Pullum,,Emeritus,sep_entries
+George Ellis,,Over 85,sep_entries
+George Gale,,Emeritus,sep_entries
+George Graham,,Deceased,sep_entries
+George Smith,,No PhD program,sep_entries
+George Wrisley,,Current post not found,sep_entries
+George di Giovanni,,Emeritus,sep_entries
+Georges Rey,,Emeritus,sep_entries
+Georgia Warnke,,Main appointment outside philosophy,sep_entries
+Gerald Dworkin,,Emeritus,sep_entries
+Gerald Gaus,,Died 2020,sanders_prizes; sep_entries
+Gerard B. Wegemer,,Emeritus,sep_entries
+Gerhard Heinzmann,,Emeritus,sep_entries
+Gerhard Schurz,,Emeritus,sep_entries
+Gerhard Zecha,,Emeritus,sep_entries
+Germana Ernst,,Deceased,sep_entries
+Gert-Jan Lokhorst,,Emeritus,sep_entries
+Giacomo Fornasieri,,Current post not found,sep_entries
+Giacomo Sillari,,Main appointment outside philosophy,sep_entries
+Giancarlo Ghirardi,,Deceased,sep_entries
+Gideon Elford,,Current post not found,sep_entries
+Gideon Fujiwara,,Current post not confirmed,sep_entries
+Giovanni Grandi,,No PhD program,sep_entries
+Giulia De Cesaris,,Fixed-term or non-professorial post,sep_entries
+Giulia Palazzolo,,Fixed-term or non-professorial post,sep_entries
+Giuseppina D’Oro,,Emeritus,sep_entries
+Glen Van Brummelen,,Current post not confirmed,sep_entries
+Glenn Parsons,,Toronto Metropolitan (no PhD program),book_prizes; sep_entries
+Gloria Frost,,No PhD program,sep_entries
+Gordon Graham,,No PhD program,sep_entries
+Graciela De Pierris,,Retired or moved since 2024,sep_entries
+Graeme A. Forbes,,No current academic post found; left Kent in 2022,sanders_prizes; sep_entries
+Graham Macdonald,,Emeritus,sep_entries
+Graham Oddie,,Emeritus,sep_entries
+Graham Parkes,,Emeritus,sep_entries
+Graham Priest,,Retired or moved since 2024,sep_entries
+Graham White,,Main appointment outside philosophy,sep_entries
+Grant Lamond,,Main appointment outside philosophy,sep_entries
+Greg Fitch,,Deceased,sep_entries
+Gregg D. Caruso,,SUNY Corning (no PhD program),book_prizes; sep_entries
+Gregory Currie,,Emeritus,sep_entries
+Gregory W. Dawes,,Emeritus,sep_entries
+Gregory Wheeler,,No PhD program,sep_entries
+Guglielmo Verdirame,,Main appointment outside philosophy,sep_entries
+Guilherme Almeida,,Main appointment outside philosophy,sep_entries
+Gwen Griffith-Dickson,,No current academic post found,sep_entries
+Gyongyi Hegedus,,Current post not found,sep_entries
+Hajime Ishihara,,Current post not confirmed,sep_entries
+Hamid Taieb,,Fixed-term research post,sep_entries
+Hannah Kasher,,Emeritus,sep_entries
+Hanne Andersen,,Main appointment outside philosophy,sep_entries
 Hanneke Grootenboer,,"Oxford, History of Art",book_prizes
-James Woodward,,Emeritus,citations
-Jan A. Aertsen,,Died 2016,book_prizes
-Jeffrey Howard,,"UCL Political Science (affiliated with, not appointed in, philosophy)",sanders_prizes
+Hans Hansen,,Current post not found,sep_entries
+Hans Maes,,Fixed-term or non-professorial post,sep_entries
+Hans Rott,,Emeritus,sep_entries
+Hans Thijssen,,Emeritus,sep_entries
+Harald Atmanspacher,,Emeritus,sep_entries
+Harald Thorsrud,,No PhD program,sep_entries
+Harry Deutsch,,Deceased,sep_entries
+Heidi Grasswick,,No PhD program,sep_entries
+Heikki Mikkeli,,Current post not found,sep_entries
+Heine Hansen,,Main appointment outside philosophy,sep_entries
+Heinz-Juergen Schmidt,,Emeritus,sep_entries
+Helen De Cruz,,Deceased,sep_entries
+Helen Longino,,Emeritus,sep_entries
+Helge Kragh,,Emeritus,sep_entries
+Henrique Gomes,,Fixed-term or non-professorial post,sep_entries
+Henry Hardy,,Current post not confirmed,sep_entries
+Henry Mendell,,Emeritus,sep_entries
+Henry Rosemont Jr.,,Deceased,sep_entries
+Henry S. Richardson,,Emeritus,sep_entries
+Herbert Korté,,Emeritus,sep_entries
+Herman Saatkamp,,Emeritus,sep_entries
+Herman Tavani,,Emeritus,sep_entries
+Hester Gelber,,Emeritus,sep_entries
+Hilary Bok,,Emeritus,sep_entries
+Hock Lai Ho,,Main appointment outside philosophy,sep_entries
+Holger Andreas,,No PhD program,sep_entries
+Howard Robinson,,Current post not confirmed,sep_entries
+Hugh J. McCann,,Emeritus,sep_entries
+Hugh Rice,,Deceased,sep_entries
+Huw Price,,Emeritus,philosophers_annual
+Hylarie Kochiras,,Current post not found,sep_entries
+Hynek Janousek,,Current post not confirmed,sep_entries
+Iacopo Costa,,Research post outside a philosophy unit,sep_entries
+Ian Carter,,Main appointment outside philosophy,sep_entries
+Ian Deweese-Boyd,,No PhD program,sep_entries
+Ian Harris,,Main appointment outside philosophy,sep_entries
+Ibo van de Poel,,Main appointment outside philosophy,sep_entries
+Idris Samawi Hamid,,No PhD program,sep_entries
+Igor Primoratz,,Emeritus,sep_entries
+Ilkin Huseynli,,Current post not found,sep_entries
+Ilkka Niiniluoto,,Emeritus,sep_entries
+Ingo Farin,,Current post not found,sep_entries
+Inmaculada de Melo-Martin,,Main appointment outside philosophy,sep_entries
+Irem Kurtsal,,No PhD program,sep_entries
+Ivan Boldyrev,,Main appointment outside philosophy,sep_entries
+Ivan Jaksic,,Main appointment outside philosophy,sep_entries
+Ivor Grattan-Guinness,,Deceased,sep_entries
+J. Angelo Corlett,,No PhD program,sep_entries
+J. Donald Monk,,Emeritus,sep_entries
+J. J. C. Smart,,Deceased,sep_entries
+J. L. Schellenberg,,No PhD program,sep_entries
+J.B. Shank,,Main appointment outside philosophy,sep_entries
+J.C. Berendzen,,No PhD program,sep_entries
+Jaap Mansfeld,,Emeritus,sep_entries
+Jack Crittenden,,No PhD program,sep_entries
+Jackie Leach Scully,,Main appointment outside philosophy,sep_entries
+Jacob T. Levy,,Main appointment outside philosophy,sep_entries
+Jacopo Tagliabue,,Current post not found,sep_entries
+Jacques Morizot,,Emeritus,sep_entries
+Jameliah Inga Shorter-Bourhanou,,No PhD program,sep_entries
+James Apple,,Main appointment outside philosophy,sep_entries
+James Blumenthal,,Deceased,sep_entries
+James Bogen,,Deceased,sep_entries
+James Connelly,,Main appointment outside philosophy,sep_entries
+James DuBois,,Main appointment outside philosophy,sep_entries
+James E. Crimmins,,Emeritus,sep_entries
+James Edwards,,Main appointment outside philosophy,sep_entries
+James Edwin Mahon,,Current post not confirmed,sep_entries
+James Fetzer,,Emeritus,sep_entries
+James Franklin,,Emeritus,sep_entries
+James Garson,,Emeritus,sep_entries
+James Gordon Finlayson,,Emeritus,sep_entries
+James Hawthorne,,Emeritus,sep_entries
+James Lennox,,Emeritus,sep_entries
+James Lesher,,Deceased,sep_entries
+James Martin,,Main appointment outside philosophy,sep_entries
+James Nickel,,Emeritus,sep_entries
+James Penner,,Main appointment outside philosophy,sep_entries
+James R. Hamilton,,Emeritus,sep_entries
+James Robert Brown,,Emeritus,sep_entries
+James Shelley,,No PhD program,sep_entries
+James T. Robinson,,Main appointment outside philosophy,sep_entries
+James Woodbridge,,No PhD program,sep_entries
+James Woodward,,Emeritus,citations; sep_entries
+Jan A. Aertsen,,Died 2016,book_prizes; sep_entries
+Jan Faye,,Emeritus,sep_entries
+Jan Hilgevoord,,Emeritus,sep_entries
+Jan Olof Bengtsson,,Current post not found,sep_entries
+Jan Papy,,Main appointment outside philosophy,sep_entries
+Jan Woleński,,Over 85,sep_entries
+Jan van Eijck,,Emeritus,sep_entries
+Jan von Plato,,Emeritus,sep_entries
+Jan Šebestik,,Deceased,sep_entries
+Jan-Erik Jones,,No PhD program,sep_entries
+Jana McAuliffe,,No PhD program,sep_entries
+Jana Rošker,,Main appointment outside philosophy,sep_entries
+Jane Maienschein,,Current post not confirmed,sep_entries
+Janet Levin,,Emeritus,sep_entries
+Jason Aleksander,,No PhD program,sep_entries
+Jason Brennan,,Main appointment outside philosophy,sep_entries
+Jason Marsh,,No PhD program,sep_entries
+Javier Legris,,Main appointment outside philosophy,sep_entries
+Jay Odenbaugh,,No PhD program,sep_entries
+Jean De Groot,,Emeritus,sep_entries
+Jean Paul Van Bendegem,,Emeritus,sep_entries
+Jean-Pierre Marquis,,Current post not found,sep_entries
+Jeanine Diller,,No PhD program,sep_entries
+Jeff Jordan,,Deceased,sep_entries
+Jeff Malpas,,Emeritus,sep_entries
+Jeffrey Bub,,Emeritus,sep_entries
+Jeffrey C. Witt,,No PhD program,sep_entries
+Jeffrey Howard,,"UCL Political Science (affiliated with, not appointed in, philosophy)",sanders_prizes; sep_entries
+Jeffrey Koperski,,No PhD program,sep_entries
+Jeffrey Moriarty,,No PhD program,sep_entries
+Jeffrey Paris,,Main appointment outside philosophy,sep_entries
+Jennifer Flynn,,Main appointment outside philosophy,sep_entries
+Jennifer Herdt,,Main appointment outside philosophy,sep_entries
+Jennifer Radden,,Emeritus,sep_entries
+Jennifer Tsien,,Main appointment outside philosophy,sep_entries
+Jenny Pelletier,,Current post not found,sep_entries
 Jeppe von Platz,,University of Richmond (no PhD program),sanders_prizes
+Jeremiah Hackett,,Emeritus,sep_entries
+Jeremy Gray,,Emeritus,sep_entries
+Jeremy Kuhn,,Main appointment outside philosophy,sep_entries
+Jeremy Waldron,,Main appointment outside philosophy,sep_entries
+Jeroen van den Hoven,,Main appointment outside philosophy,sep_entries
+Jerome Bickenbach,,Emeritus,sep_entries
+Jerome Gellman,,Emeritus,sep_entries
+Jerry Samet,,No PhD program,sep_entries
+Jesper Ryberg,,No PhD program,sep_entries
+Jesse Alama,,No current academic post found,sep_entries
+Jessica Begon,,Main appointment outside philosophy,sep_entries
+Jill Buroker,,No PhD program,sep_entries
+Joan Bagaria,,Main appointment outside philosophy,sep_entries
+Joan Landes,,Emeritus,sep_entries
+Joan Moschovakis,,Emeritus,sep_entries
+Joel Velasco,,No PhD program,sep_entries
+Joerg Tuske,,Salisbury University (no PhD program),sep_entries
+Johann Marek,,Current post not found,sep_entries
+Johannes L. Brandl,,Emeritus,sep_entries
+John Bickle,,No PhD program,sep_entries
+John Bishop,,Emeritus,sep_entries
+John C. Maraldo,,Current post not found,sep_entries
+John Capps,,No PhD program,sep_entries
+John Conley,,No PhD program,sep_entries
+John Corcoran,,Deceased,sep_entries
+John Culp,,Emeritus,sep_entries
+John Dougherty,,Fixed-term or non-professorial post,sep_entries
+John Drabinski,,Main appointment outside philosophy,sep_entries
+John Drummond,,Emeritus,sep_entries
 John Dyck,,Mississippi State University (no PhD program),sanders_prizes
+John Earman,,Emeritus,sep_entries
+John Finnis,,Emeritus,sep_entries
+John Hare,,Main appointment outside philosophy,sep_entries
+John Heil,,Retired or moved since 2024,sep_entries
+John Henry,,Main appointment outside philosophy,sep_entries
 John Keller,,Niagara University (no PhD program),sanders_prizes
+John Kleinig,,Emeritus,sep_entries
+John Krummel,,Main appointment outside philosophy,sep_entries
+John L. Bell,,Emeritus,sep_entries
+John Lippitt,,Main appointment outside philosophy,sep_entries
+John Longeway,,Emeritus,sep_entries
+John Maier,,No PhD program,sep_entries
+John Marenbon,,Emeritus,sep_entries
+John Morreall,,No PhD program,sep_entries
+John Mumma,,No PhD program,sep_entries
+John Nolt,,Emeritus,sep_entries
 John Oberdiek,,Rutgers Law School (associate graduate faculty in philosophy only),sanders_prizes
+John P. Pittman,,No PhD program,sep_entries
+John Perry,,Emeritus,sep_entries
+John Protevi,,Main appointment outside philosophy,sep_entries
+John S. Wilkins,,No current academic post found,sep_entries
+John Sisko,,Full-time administrator,sep_entries
+John Stanton-Ife,,Main appointment outside philosophy,sep_entries
+John Sullins,,No PhD program,sep_entries
+John Sutton,,Current post not confirmed,sep_entries
+John T. Slotemaker,,No PhD program,sep_entries
+John Thrasher,,No PhD program,sep_entries
+John Tucker,,Main appointment outside philosophy,sep_entries
+John W. Carroll,,Emeritus,sep_entries
+John Walsh,,Fixed-term research post,sep_entries
+John Wilcox,,No current academic post found,sep_entries
+John William Devine,,Main appointment outside philosophy,sep_entries
+John Wippel,,Deceased,sep_entries
+John-Jules Meyer,,Deceased,sep_entries
+Joke Spruyt,,No PhD program,sep_entries
+Jon Hoover,,Main appointment outside philosophy,sep_entries
 Jonas Faria Costa,,Current post not found,sanders_prizes
+Jonathan Barker,,Teaching-track post,sep_entries
+Jonathan C. Gold,,Main appointment outside philosophy,sep_entries
+Jonathan Craig Walmsley,,Current post not found,sep_entries
+Jonathan Dancy,,Emeritus,sep_entries
+Jonathan Kuyper,,Main appointment outside philosophy,sep_entries
+Jonathan Lamberton,,Current post not found,sep_entries
+Jonathan Matheson,,No PhD program,sep_entries
+Jonathan Phillips,,Main appointment outside philosophy,sep_entries
+Jonathan Regier,,Current post not found,sep_entries
+Jonathan Wolff,,Main appointment outside philosophy,sep_entries
+Jonathan Y. Tsou,,No PhD program,sep_entries
+Jorge Gracia,,Deceased,sep_entries
+Jos Uffink,,Emeritus,sep_entries
 Josef Stern,,Emeritus,book_prizes
+Josep Puig Montada,,Emeritus,sep_entries
+Joseph A. Stramondo,,No PhD program,sep_entries
+Joseph Burke,,Teaching-track post,sep_entries
+Joseph LaPorte,,No PhD program,sep_entries
+Joseph Schmid,,Graduate student,sep_entries
+Josh Snyder,,Current post not found,philosophers_annual
 Joshua Alexander,,Siena College (no PhD program),citations
+Joshua Benson,,Main appointment outside philosophy,sep_entries
+Joshua C. Thurow,,No PhD program,sep_entries
 Joshua DiPaolo,,Cal State Fullerton (no PhD program),sanders_prizes
+Joshua Gert,,No PhD program,sep_entries
+Joshua Hoffman,,Emeritus,sep_entries
+Joshua L. Cherniss,,Main appointment outside philosophy,sep_entries
+Joshua Rasmussen,,No PhD program,sep_entries
+Joshua Sack,,Main appointment outside philosophy,sep_entries
 Joshua Spencer,,UW–Milwaukee (no PhD program),sanders_prizes
 José Gusmão Rodrigues,,Graduate student,sanders_prizes
+José Manuel García Valverde,,Current post not confirmed,sep_entries
+Jouko Väänänen,,Main appointment outside philosophy,sep_entries
+Jouni-Matti Kuukkanen,,Current post not found,sep_entries
+João Marcos,,Main appointment outside philosophy,sep_entries
+Joél Biard,,Emeritus,sep_entries
+Juan S. Piñeros Glasscock,,No PhD program,sep_entries
+Judith DeCew,,Deceased,sep_entries
+Judy Whipps,,No PhD program,sep_entries
+Juhana Toivanen,,Full-time administrator,sep_entries
+Julia Tanney,,Current post not confirmed,sep_entries
+Julie Brumberg-Chaumont,,Research post outside a philosophy unit,sep_entries
+Julie Dickson,,Main appointment outside philosophy,sep_entries
+Julie Tannenbaum,,No PhD program,sep_entries
+Juliette Kennedy,,Main appointment outside philosophy,sep_entries
+Juliusz Doboszewski,,Fixed-term research post,sep_entries
+June Yang,,No PhD program,sep_entries
+Justin Capes,,No PhD program,sep_entries
+Justin Morton,,Teaching-track post,sep_entries
+Justin Winzenrieth,,Graduate student,sep_entries
+K. Scarlett Kingsley,,Main appointment outside philosophy,sep_entries
+Kai Spiekermann,,Main appointment outside philosophy,sep_entries
+Kalle Puolakka,,Fixed-term research post,sep_entries
+Karen Bollermann,,Current post not found,sep_entries
+Karen Green,,Emeritus,sep_entries
+Karen J. Warren,,Deceased,sep_entries
+Karen Neander,,Deceased,sep_entries
+Karolina Prochownik,,Main appointment outside philosophy,sep_entries
+Karsten Stueber,,No PhD program,sep_entries
+Kasper Lippert-Rasmussen,,Main appointment outside philosophy,sep_entries
+Katarzyna M. Jaszczolt,,Main appointment outside philosophy,sep_entries
+Katherine Hawley,,Deceased,sep_entries
+Katherine Thomson-Jones,,No PhD program,sep_entries
+Katherine Wayne,,Current post not found,sep_entries
+Kathleen Lennon,,Emeritus,sep_entries
+Kathryn Norlock,,No PhD program,sep_entries
+Kathryn Sophia Belle,,No current academic post found,sep_entries
+Katia D. Hay,,Main appointment outside philosophy,sep_entries
+Katie B. Howard,,No PhD program,sep_entries
+Katie Tullmann,,Current post not found,sep_entries
+Katrin Fischer,,Current post not found,sep_entries
+Kavita Reddy,,Graduate student,sep_entries
+Keith Allen Korcz,,No PhD program,sep_entries
+Keith Campbell,,Deceased,sep_entries
+Keith Hankins,,Main appointment outside philosophy,sep_entries
 Keith Hyams,,"Politics and International Studies, University of Warwick",sanders_prizes
+Keith Peterson,,No PhD program,sep_entries
+Kelly A. Parker,,No PhD program,sep_entries
+Kelly Trogdon,,No PhD program,sep_entries
+Ken Aizawa,,No PhD program,sep_entries
+Ken Himma,,Teaching-track post,sep_entries
 Kenneth L. Pearce,,James Madison University (no PhD program),sanders_prizes
+Kenneth Seeskin,,Main appointment outside philosophy,sep_entries
 Kenneth Walden,,Dartmouth College (no PhD program),philosophers_annual; sanders_prizes
-Keren Gorodeisky,,Auburn University (no PhD program),sanders_prizes
-Kevin Vallier,,University of Toledo (no PhD program),sanders_prizes
+Kent Gustavsson,,Current post not found,sep_entries
+Keren Gorodeisky,,Auburn University (no PhD program),sanders_prizes; sep_entries
+Kevin Aho,,No PhD program,sep_entries
+Kevin Connolly,,Current post not found,sep_entries
+Kevin Corrigan,,Main appointment outside philosophy,sep_entries
+Kevin Guilfoy,,No PhD program,sep_entries
+Kevin Lower,,Graduate student,sep_entries
+Kevin Mulligan,,Emeritus,sep_entries
+Kevin N. Cawley,,Current post not confirmed,sep_entries
+Kevin Schilbrack,,Main appointment outside philosophy,sep_entries
+Kevin Timpe,,No PhD program,sep_entries
+Kevin Tobia,,Main appointment outside philosophy,sep_entries
+Kevin Vallier,,University of Toledo (no PhD program),sanders_prizes; sep_entries
+Kirill Thompson,,Current post not found,sep_entries
+Klaas Kraay,,No PhD program,sep_entries
+Klodian Coko,,Fixed-term research post,sep_entries
+Koji Tanaka,,Current post not confirmed,sep_entries
+Kristen Rundle,,Current post not confirmed,sep_entries
+Krister Segerberg,,Deceased,sep_entries
+Kristie Denlinger,,Current post not found,sep_entries
+Kurt Mueller-Vollmer,,Emeritus,sep_entries
+Kurt Smith,,No PhD program,sep_entries
+Kwame Gyekye,,Deceased,sep_entries
+Lachlan Walmsley,,Current post not found,sep_entries
+Lambert Zuidervaart,,Emeritus,sep_entries
+Lara Denis,,No PhD program,sep_entries
+Larisa Svirsky,,Current post not found,sep_entries
+Larry Alexander,,Main appointment outside philosophy,sep_entries
+Larry M. Jorgensen,,No PhD program,sep_entries
+Lars Vinx,,Main appointment outside philosophy,sep_entries
+Laura Crosilla,,Fixed-term research post,sep_entries
+Laura J. Snyder,,No current academic post found,sep_entries
+Laura W. Ekstrom,,No PhD program,sep_entries
+Laurence Carlin,,No PhD program,sep_entries
+Laurence R. Horn,,Main appointment outside philosophy,sep_entries
+Lawrence Blum,,Emeritus,sep_entries
+Lawrence Nolan,,No PhD program,sep_entries
+Lawrence Pasternack,,No PhD program,sep_entries
+Lawrence S. Moss,,Main appointment outside philosophy,sep_entries
+Lawrence Shapiro,,Emeritus,book_prizes; sep_entries
+Lenhart Schubert,,Main appointment outside philosophy,sep_entries
+Leo Groarke,,Full-time administrator,sep_entries
+Leon van der Torre,,Main appointment outside philosophy,sep_entries
+Leonard D. Katz,,Visiting appointment,sep_entries
+Leonard Levin,,Main appointment outside philosophy,sep_entries
+Leopold Stubenberg,,Emeritus,sep_entries
+Leora Batnitzky,,Main appointment outside philosophy,sep_entries
+Leora Dahan-Katz,,Main appointment outside philosophy,sep_entries
+Leslie Green,,Main appointment outside philosophy,sep_entries
+Lev Vaidman,,Emeritus,sep_entries
+Lewis Kornhauser,,Main appointment outside philosophy,sep_entries
+Li-Hsiang Rosenlee,,No PhD program,sep_entries
+Liam Shields,,Main appointment outside philosophy,sep_entries
+Linda Zagzebski,,Emeritus,sep_entries
 Lindsay Brainard,,University of Alabama at Birmingham (no PhD program),sanders_prizes
+Lisa Gannett,,No PhD program,sep_entries
+Lisa Raphals,,Main appointment outside philosophy,sep_entries
+Lloyd Humberstone,,Emeritus,sep_entries
+Lloyd Newton,,Current post not found,sep_entries
+Lorenzo Casini,,No PhD program,sep_entries
+Lorenzo Rossi,,Fixed-term or non-professorial post,sep_entries
+Lori Gruen,,No PhD program,sep_entries
+Lorne Falkenstein,,Emeritus,sep_entries
+Louis C. Charland,,Deceased,sep_entries
+Louis Rouquayrol,,Research post outside a philosophy unit,sep_entries
+Luca Oliva,,Main appointment outside philosophy,sep_entries
+Lucas Introna,,Main appointment outside philosophy,sep_entries
+Lucas Matthews,,No current academic post found,sep_entries
+Luciano Floridi,,Main appointment outside philosophy,sep_entries
+Lucius T. Outlaw Jr.,,Emeritus,sep_entries
+Lucy Hyekyung Jee,,Current post not found,sep_entries
+Lydia L. Moland,,No PhD program,sep_entries
+Lydia Patton,,No PhD program,sep_entries
+M. A. Roberts,,No PhD program,sep_entries
+M. Andrew Holowchak,,Emeritus,sep_entries
+M. Randall Holmes,,Emeritus,sep_entries
+Maarten Franssen,,Emeritus,sep_entries
+Maarten Hoenen,,Emeritus,sep_entries
+Madhav Deshpande,,Emeritus,sep_entries
+Malcolm Keating,,No PhD program,sep_entries
+Manuel Fasko,,Fixed-term research post,sep_entries
+Manus Visser,,Main appointment outside philosophy,sep_entries
+Marc Alspector-Kelly,,No PhD program,sep_entries
+Marc Bobro,,No PhD program,sep_entries
+Marc Foglia,,Current post not found,sep_entries
+Marcel Jackson,,Main appointment outside philosophy,sep_entries
+Marcia Homiak,,No PhD program,sep_entries
+Marcia Robinson,,Main appointment outside philosophy,sep_entries
+Marcin Lewiński,,Main appointment outside philosophy,sep_entries
+Marco Genovese,,Main appointment outside philosophy,sep_entries
+Marcus Giaquinto,,Emeritus,sep_entries
+Marcus Kracht,,Main appointment outside philosophy,sep_entries
+Margaret Bowman,,Teaching-track post,sep_entries
+Margaret Graver,,Main appointment outside philosophy,sep_entries
+Margaret Kohn,,Main appointment outside philosophy,sep_entries
+Margaret Meek Lange,,Current post not found,sep_entries
+Maria Carla Galavotti,,Emeritus,sep_entries
+Marianna Ganapini,,No PhD program,sep_entries
+Maricarmen Martinez,,Main appointment outside philosophy,sep_entries
+Marie Draz,,Main appointment outside philosophy,sep_entries
+Marie-Hélène Gorisse,,Main appointment outside philosophy,sep_entries
+Mario Guenther,,Fixed-term or non-professorial post,sep_entries
+Mario Turchetti,,Emeritus,sep_entries
+Marion Smiley,,No PhD program,sep_entries
+Marjolein Degenaar,,Current post not found,sep_entries
+Mark Balaguer,,No PhD program,sep_entries
+Mark Boespflug,,No PhD program,sep_entries
+Mark Csikszentmihalyi,,Main appointment outside philosophy,sep_entries
+Mark J. Edwards,,Main appointment outside philosophy,sep_entries
+Mark Kulstad,,Emeritus,sep_entries
+Mark Murphy,,Emeritus,sep_entries
+Mark Philp,,Main appointment outside philosophy,sep_entries
+Mark Siderits,,Emeritus,sep_entries
+Mark Steen,,No PhD program,sep_entries
+Mark Webb,,No PhD program,sep_entries
+Markku Peltonen,,Main appointment outside philosophy,sep_entries
+Markus Führer,,Current post not found,sep_entries
+Markus Messling,,Main appointment outside philosophy,sep_entries
+Markus Schlosser,,Current post not found,sep_entries
+Marshall D. Willman,,Current post not found,sep_entries
+Martha Bolton,,Deceased,sep_entries
+Martijn Blaauw,,Current post not confirmed,sep_entries
+Martijn Warnier,,Main appointment outside philosophy,sep_entries
+Martin Coleman,,Current post not confirmed,sep_entries
+Martin Peterson,,Retired or moved since 2024,sep_entries
 Martin Pleitz,,Current post not found,sanders_prizes
+Martin Schönfeld,,Current post not found,sep_entries
+Martin Wilkinson,,Main appointment outside philosophy,sep_entries
+Martina Reuter,,Main appointment outside philosophy,sep_entries
+Martine Nida-Rümelin,,Emeritus,sep_entries
+Mary-Jane Rubenstein,,Main appointment outside philosophy,sep_entries
+María Manzano,,Current post not confirmed,sep_entries
 Mathieu Rees,,Current post not found,sanders_prizes
+Mats Wahlberg,,Main appointment outside philosophy,sep_entries
+Matt Duncan,,No PhD program,sep_entries
+Matt Hettche,,Teaching-track post,sep_entries
+Matt Shafer,,Main appointment outside philosophy,sep_entries
+Matt Zwolinski,,No PhD program,sep_entries
+Matteo Ravasio,,Main appointment outside philosophy,sep_entries
+Matthew Charles,,Main appointment outside philosophy,sep_entries
+Matthew Cull,,Fixed-term research post,sep_entries
+Matthew Davidson,,No PhD program,sep_entries
+Matthew Festenstein,,Main appointment outside philosophy,sep_entries
+Matthew Frise,,No PhD program,sep_entries
+Matthew J. Barker,,No PhD program,sep_entries
+Matthew McKeever,,Current post not found,sep_entries
+Matthew Talbert,,No PhD program,sep_entries
+Matthew X. Etchemendy,,No current academic post found,sep_entries
+Matthias Jenny,,Current post not found,philosophers_annual
+Matthias Kaufmann,,Current post not confirmed,sep_entries
+Matthias Neuber,,Fixed-term or non-professorial post,sep_entries
+Maurice Hamington,,No PhD program,sep_entries
+Maurizio Passerin d’Entreves,,Current post not found,sep_entries
+Mauro Zonta,,Deceased,sep_entries
+Max A. Freund,,Current post not confirmed,sep_entries
+Mechthild Nagel,,No PhD program,sep_entries
+Megan Burke,,No PhD program,sep_entries
 Meghan Page,,Loyola University Maryland (no PhD program),sanders_prizes
-Melissa Lane,,Princeton Politics; associated faculty in Philosophy,book_prizes
+Mehdi Aminrazavi,,No PhD program,sep_entries
+Meinard Kuhlmann,,Fixed-term or non-professorial post,sep_entries
+Melinda C. Hall,,No PhD program,sep_entries
+Melissa Lane,,Princeton Politics; associated faculty in Philosophy,book_prizes; sep_entries
+Melvin Fitting,,Emeritus,sep_entries
+Merel Noorman,,No PhD program,sep_entries
 Mica Rapstine,,"Postdoctoral post, not a faculty appointment",sanders_prizes
-Michael Fara,,No current academic post found,citations
+Michael Barber,,Emeritus,sep_entries
+Michael Bradie,,Emeritus,sep_entries
+Michael Cuffaro,,Fixed-term research post,sep_entries
+Michael Engel,,Current post not found,sep_entries
+Michael Fara,,No current academic post found,citations; sep_entries
+Michael Franke,,Main appointment outside philosophy,sep_entries
+Michael Friedman,,Retired or moved since 2024,sep_entries
+Michael Hickson,,No PhD program,sep_entries
+Michael J. Zimmerman,,Emeritus,sep_entries
+Michael James,,Main appointment outside philosophy,sep_entries
+Michael Klenk,,Main appointment outside philosophy,sep_entries
+Michael Levine,,Emeritus,sep_entries
+Michael Moore,,Main appointment outside philosophy,sep_entries
+Michael Moortgat,,Emeritus,sep_entries
 Michael Moriarty,,Emeritus in French studies,book_prizes
 Michael Newall,,"Kent, History of Art",book_prizes
+Michael Pritchard,,Emeritus,sep_entries
+Michael Rathjen,,Main appointment outside philosophy,sep_entries
+Michael Ruse,,Emeritus,sep_entries
+Michael Seidler,,No PhD program,sep_entries
+Michael Thompson,,Main appointment outside philosophy,sep_entries
+Michael Tooley,,Emeritus,sep_entries
+Michael Trestman,,Current post not found,sep_entries
+Michael Wade,,Main appointment outside philosophy,sep_entries
+Michael Wallner,,Fixed-term research post,sep_entries
+Michael Zank,,Main appointment outside philosophy,sep_entries
+Michael Zimmer,,Main appointment outside philosophy,sep_entries
+Michaela Boenke,,Fixed-term or non-professorial post,sep_entries
+Michel Bourdeau,,Emeritus,sep_entries
 Michel-Antoine Xhignesse,,Capilano University (no PhD program),sanders_prizes
 Michele Odisseas Impagnatiello,,Current post not found,sanders_prizes
+Michele Paolini Paoletti,,Current post not confirmed,sep_entries
+Michelle Grier,,No PhD program,sep_entries
+Mikko Tolonen,,Main appointment outside philosophy,sep_entries
+Milo Crimi,,Current post not found,sep_entries
+Miroslav Hanke,,No current academic post found,sep_entries
+Mitchell Aboulafia,,Emeritus,sep_entries
+Mohammed Rustom,,No PhD program,sep_entries
+Morten Fibieger Byskov,,Current post not found,sep_entries
+Moshe Kahan,,Main appointment outside philosophy,sep_entries
+Muhammad U. Faruque,,Main appointment outside philosophy,sep_entries
+Murray Shanahan,,Main appointment outside philosophy,sep_entries
+Nabeel Hamid,,No PhD program,sep_entries
+Naftali Weinberger,,Fixed-term research post,sep_entries
+Nancy Frankenberry,,Emeritus,sep_entries
+Natalja Deng,,Main appointment outside philosophy,sep_entries
+Nathan Gabriel,,Visiting appointment at Emory,philosophers_annual
+Naveen Sundar Govindarajulu,,No current academic post found,sep_entries
+Neal Tognazzini,,No PhD program,sep_entries
+Nedah Nemati,,Fixed-term research post,sep_entries
+Neera K. Badhwar,,Emeritus,sep_entries
+Neil Immerman,,Emeritus,sep_entries
+Neri Marsili,,Fixed-term research post,sep_entries
+Niall Keane,,No PhD program,sep_entries
+Nicholaos Jones,,No PhD program,sep_entries
+Nicholas Davey,,Deceased,sep_entries
+Nicholas DiBella,,No current academic post found,philosophers_annual
 Nicholas Shea,,"Institute of Philosophy, London (no philosophy PhD program)",book_prizes
 Nick Kroll,,Franklin & Marshall College (no PhD program),sanders_prizes
+Nick Leonard,,No PhD program,sep_entries
 Nick Riggle,,University of San Diego (no PhD program),philosophers_annual; sanders_prizes
+Nick Zangwill,,Emeritus,sep_entries
+Nicola Angius,,Current post not confirmed,sep_entries
+Nicola Williams,,Fixed-term or non-professorial post,sep_entries
+Nicolas Bommarito,,No PhD program,sep_entries
+Nicolas Clerbout,,Current post not found,sep_entries
+Nicolas Porot,,Mohammed VI Polytechnic University (no PhD program),philosophers_annual
+Nicolas Troquard,,Main appointment outside philosophy,sep_entries
+Nicos Stavropoulos,,Main appointment outside philosophy,sep_entries
+Nien-hê Hsieh,,Current post not confirmed,sep_entries
 Nikhil Venkatesh,,"Research fellowship, not a faculty appointment",sanders_prizes
+Nikolaj Jang Lee Linding Pedersen,,Current post not found,sep_entries
+Nils-Hennes Stear,,Fixed-term research post,sep_entries
+Nina Emery,,Main appointment outside philosophy,sep_entries
+Nir Eisikovits,,No PhD program,sep_entries
+Noa Ronkin,,Current post not found,sep_entries
+Nora Mills Boyd,,No PhD program,sep_entries
+Norman Daniels,,Emeritus,sep_entries
+Norva Y. S. Lo,,Current post not found,sep_entries
+Olga Lizzini,,Main appointment outside philosophy,sep_entries
+Oliver Bott,,Main appointment outside philosophy,sep_entries
+Oliver Holmes,,No PhD program,sep_entries
+Oliver Lemon,,Main appointment outside philosophy,sep_entries
+Oliver Marshall,,Current post not confirmed,sep_entries
+Oliver Schulte,,Main appointment outside philosophy,sep_entries
+Olivia Sultanescu,,No PhD program,sep_entries
+On-cho Ng,,Main appointment outside philosophy,sep_entries
+Ori Herstein,,Main appointment outside philosophy,sep_entries
+Owen Maroney,,Teaching-track post,sep_entries
+P. N. Singer,,Main appointment outside philosophy,sep_entries
+Pablo Gilabert,,No PhD program,sep_entries
+Pablo Lorenzano,,No PhD program,sep_entries
+Paisley Livingston,,Visiting appointment,sep_entries
+Paolo Livieri,,Current post not found,sep_entries
+Paolo Turrini,,Main appointment outside philosophy,sep_entries
+Partha Dasgupta,,Emeritus,sep_entries
+Pascale Hugon,,Main appointment outside philosophy,sep_entries
+Pascale Willemsen,,Fixed-term or non-professorial post,sep_entries
+Patricia Curd,,Emeritus,sep_entries
+Patricia Easton,,Current post not confirmed,sep_entries
+Patrick Forber,,No PhD program,sep_entries
+Patrick Frierson,,No PhD program,sep_entries
+Patrick Grim,,Emeritus,sep_entries
+Patrick McAllister,,Main appointment outside philosophy,sep_entries
+Patrick Taylor Smith,,No current academic post found,sep_entries
+Patti Tamara Lenard,,Main appointment outside philosophy,sep_entries
 Paul Audi,,Union College (no PhD program),citations
-Paul Guyer,,Emeritus,book_prizes
-Paul Russell,,Emeritus,book_prizes
+Paul Griffiths,,Emeritus,sep_entries
+Paul Guyer,,Emeritus,book_prizes; sep_entries
+Paul Hoyningen-Huene,,Emeritus,sep_entries
+Paul Kalligas,,Deceased,sep_entries
+Paul McNamara,,No PhD program,sep_entries
+Paul Needham,,Emeritus,sep_entries
+Paul R. Goldin,,Current post not confirmed,sep_entries
+Paul Raymont,,Teaching-track post,sep_entries
+Paul Redding,,Emeritus,sep_entries
+Paul Rusnock,,Current post not found,sep_entries
+Paul Russell,,Emeritus,book_prizes; sep_entries
+Paul Snowdon,,Emeritus,sep_entries
+Paul Streveler,,Emeritus,sep_entries
+Paul Studtmann,,No PhD program,sep_entries
+Paul Thagard,,Emeritus,sep_entries
+Paul Vincent Spade,,Emeritus,sep_entries
+Paul Weirich,,Emeritus,sep_entries
+Paul Woodruff,,Deceased,sep_entries
+Pedro Pricladnitzky,,Fixed-term research post,sep_entries
+Peg Brand Weiser,,Main appointment outside philosophy,sep_entries
+Penelope Mackie,,Deceased,sep_entries
+Per Hasle,,Current post not confirmed,sep_entries
+Perry Zurn,,No PhD program,sep_entries
+Peter Andrews,,Emeritus,sep_entries
+Peter Boettke,,Main appointment outside philosophy,sep_entries
+Peter Bokulich,,Current post not confirmed,sep_entries
+Peter Dybjer,,Emeritus,sep_entries
+Peter Forrest,,Emeritus,sep_entries
+Peter Gildenhuys,,No PhD program,sep_entries
+Peter Gratton,,Current post not found,sep_entries
+Peter Hershock,,No current academic post found,sep_entries
+Peter Hylton,,Emeritus,sep_entries
+Peter Jones,,Emeritus,sep_entries
 Peter Kivy,,Died 2017,book_prizes
+Peter Klein,,Emeritus,sep_entries
 Peter Lamarque,,Emeritus,book_prizes
-Peter R. Anstey,,"Australian Catholic, Western Civilisation Program",book_prizes
-Philip Swenson,,William & Mary (no PhD program),sanders_prizes
+Peter Levine,,No PhD program,sep_entries
+Peter Ludlow,,No current academic post found,sep_entries
+Peter Mandik,,No PhD program,sep_entries
+Peter Markie,,Emeritus,sep_entries
+Peter Menzies,,Deceased,sep_entries
+Peter Nosco,,Emeritus,sep_entries
+Peter Osorio,,Main appointment outside philosophy,sep_entries
+Peter Pagin,,Emeritus,sep_entries
+Peter R. Anstey,,"Australian Catholic, Western Civilisation Program",book_prizes; sep_entries
+Peter Schroeder-Heister,,Emeritus,sep_entries
+Peter Simons,,Emeritus,sep_entries
+Peter Thielke,,No PhD program,sep_entries
+Peter W. Evans,,Fixed-term research post,sep_entries
+Peter West,,No PhD program,sep_entries
+Peter van Inwagen,,Emeritus,sep_entries
+Peter Øhrstrøm,,Emeritus,sep_entries
+Petr Cintula,,Main appointment outside philosophy,sep_entries
+Philip Atkins,,Teaching-track post,sep_entries
+Philip Swenson,,William & Mary (no PhD program),sanders_prizes; sep_entries
+Philippe Balbiani,,Main appointment outside philosophy,sep_entries
+Phillip Bricker,,Emeritus,sep_entries
+Phillip Sloan,,Emeritus,sep_entries
+Phyllis Illari,,Main appointment outside philosophy,sep_entries
+Pierfrancesco Basile,,No current academic post found,sep_entries
+Pierluigi Minari,,Current post not confirmed,sep_entries
+Pierre Jacob,,Emeritus,sep_entries
+Pieter Adriaans,,Emeritus,sep_entries
+Pietro Galliani,,Main appointment outside philosophy,sep_entries
+Pietro Gori,,Research post outside a philosophy unit,sep_entries
+Piotr Balcerowicz,,Main appointment outside philosophy,sep_entries
+R. David Walker,,Current post not found,sep_entries
+R. E. Houser,,Emeritus,sep_entries
+Racheli Haliva,,Main appointment outside philosophy,sep_entries
+Rahim Acar,,Main appointment outside philosophy,sep_entries
+Raja Halwani,,No PhD program,sep_entries
+Raquel Bouso,,Main appointment outside philosophy,sep_entries
+Rasmus Grønfeldt Winther,,Fixed-term or non-professorial post,sep_entries
+Rasmus Rendsvig,,Main appointment outside philosophy,sep_entries
+Raymond Turner,,Main appointment outside philosophy,sep_entries
+Rebecca Chan,,No PhD program,sep_entries
+Rebecca Wallbank,,Fixed-term research post,sep_entries
+Rebecca Whisnant,,No PhD program,sep_entries
+Renee Conroy,,Emeritus,sep_entries
 Renee Rushing,,Graduate student,sanders_prizes
-Richard Healey,,Emeritus,book_prizes
+Resianne Fontaine,,Current post not found,sep_entries
+Reuven Brandt,,Main appointment outside philosophy,sep_entries
+Riccardo Strobino,,No PhD program,sep_entries
+Richard Allen,,No current academic post found,sep_entries
+Richard Bellamy,,Main appointment outside philosophy,sep_entries
+Richard C. McCammon,,No PhD program,sep_entries
+Richard Creath,,Main appointment outside philosophy,sep_entries
+Richard Dagger,,No PhD program,sep_entries
+Richard E. Grandy,,Emeritus,sep_entries
+Richard Feldman,,Emeritus,sep_entries
+Richard Hayes,,Emeritus,sep_entries
+Richard Healey,,Emeritus,book_prizes; sep_entries
+Richard J. Oosterhoff,,Main appointment outside philosophy,sep_entries
+Richard Jones,,No current academic post found,sep_entries
+Richard Kraut,,Emeritus,sep_entries
+Richard Parry,,Emeritus,sep_entries
 Richard T. W. Arthur,,Emeritus,book_prizes
+Richard Warner,,Main appointment outside philosophy,sep_entries
+Richmond Campbell,,Emeritus,sep_entries
+Richmond Thomason,,Emeritus,sep_entries
+Rick Anthony Furtak,,No PhD program,sep_entries
+Rick Grush,,Emeritus,sep_entries
+Rick Nouwen,,Main appointment outside philosophy,sep_entries
+Ricki Bliss,,No PhD program,sep_entries
+Rineke (L.C.) Verbrugge,,Current post not confirmed,sep_entries
+Robert B. Griffiths,,Over 85,sep_entries
+Robert Bishop,,No PhD program,sep_entries
+Robert Briscoe,,No PhD program,sep_entries
+Robert Burch,,Emeritus,sep_entries
+Robert Carter,,Emeritus,sep_entries
+Robert Eli Sanchez,,No PhD program,sep_entries
+Robert Fullinwider,,Emeritus,sep_entries
+Robert Hanna,,No current academic post found,sep_entries
+Robert Kirk,,Emeritus,sep_entries
+Robert Larmer,,No PhD program,sep_entries
+Robert M. Gordon,,Emeritus,sep_entries
+Robert Meunier,,Fixed-term research post,sep_entries
+Robert Noggle,,No PhD program,sep_entries
+Robert Roberts,,Emeritus,sep_entries
+Robert Shaver,,No PhD program,sep_entries
+Robert Stalnaker,,Emeritus,citations
+Robert Stern,,Deceased,sep_entries
 Robert Sugden,,"East Anglia, Economics",book_prizes
+Robert Young,,Emeritus,sep_entries
+Roberta L. Millstein,,Emeritus,sep_entries
+Roberto Di Cosmo,,Main appointment outside philosophy,sep_entries
+Roberto Lambertini,,Main appointment outside philosophy,sep_entries
+Roberto Poli,,Main appointment outside philosophy,sep_entries
+Roberto Torretti,,Deceased,sep_entries
+Robin Douglass,,Main appointment outside philosophy,sep_entries
+Robin L. West,,Main appointment outside philosophy,sep_entries
+Robin Rollinger,,Visiting appointment,sep_entries
+Robin S. Dillon,,Emeritus,sep_entries
+Robin Smith,,Emeritus,sep_entries
+Rocco Gennaro,,No PhD program,sep_entries
+Roderick T. Long,,No PhD program,sep_entries
+Roger Crisp,,Emeritus,sep_entries
+Rolando Pérez,,Emeritus,sep_entries
+Rolf-Peter Horstmann,,Emeritus,sep_entries
+Ronald Aronson,,Emeritus,sep_entries
+Ronald Desmet,,No current academic post found,sep_entries
+Ronald Sundstrom,,No PhD program,sep_entries
+Ronald de Sousa,,Emeritus,sep_entries
+Rondo Keele,,No PhD program,sep_entries
+Ronny Miron,,Main appointment outside philosophy,sep_entries
+Rosalind Hursthouse,,Emeritus,sep_entries
+Rosemary Hennessy,,Main appointment outside philosophy,sep_entries
 Ross D. Inman,,Southeastern Baptist Theological Seminary (no PhD program),sanders_prizes
+Roxanne Marcotte,,Main appointment outside philosophy,sep_entries
+Rudolf Makkreel,,Emeritus,sep_entries
+Russell Dancy,,Emeritus,sep_entries
+Russell Goodman,,Emeritus,sep_entries
+Ruth Faden,,Main appointment outside philosophy,sep_entries
+Ryan Conlon,,Current post not found,sep_entries
+Ryan Nichols,,No PhD program,sep_entries
 Ryan Preston-Roedder,,Occidental College (no PhD program),sanders_prizes
+Ryan Wasserman,,No PhD program,sep_entries
+S. Marc Cohen,,Emeritus,sep_entries
+Saja Parvizian,,Current post not found,sep_entries
+Sajjad Rizvi,,Main appointment outside philosophy,sep_entries
+Sam Cowling,,No PhD program,sep_entries
+Samia Hesni,,Main appointment outside philosophy,sep_entries
+Samuel Freeman,,Emeritus,sep_entries
 Sanford Shieh,,Wesleyan (no PhD program),book_prizes
+Sara Green,,Main appointment outside philosophy,sep_entries
 Sara Protasi,,Puget Sound (no PhD program),book_prizes
 Sarah Elizabeth Lewis,,"Harvard, History of Art and Architecture",sanders_prizes
+Sarah Hutton,,Emeritus,sep_entries
+Sarah Pessin,,No PhD program,sep_entries
+Sarah Song,,Main appointment outside philosophy,sep_entries
+Saul Fisher,,No PhD program,sep_entries
+Scott A. Davison,,No PhD program,sep_entries
+Scott Davidson,,No PhD program,sep_entries
 Scott Dixon,,Lawrence University (no PhD program),sanders_prizes
+Scott Edgar,,No PhD program,sep_entries
+Scott F. Gilbert,,Emeritus,sep_entries
+Scott Taylor,,Graduate student,sep_entries
+Seamus Bradley,,Current post not confirmed,sep_entries
+Sean Allen-Hermanson,,No PhD program,sep_entries
+Sean McKeever,,No PhD program,sep_entries
+Sebastian Sequoiah-Grayson,,Main appointment outside philosophy,sep_entries
+Seena Eftekhari,,No PhD program,sep_entries
+Selmer Bringsjord,,Main appointment outside philosophy,sep_entries
+Serena Parekh,,No PhD program,sep_entries
+Sergius Kodera,,Fixed-term or non-professorial post,sep_entries
+Seth Lazar,,Retired or moved since 2024,sep_entries
+Seumas Miller,,Main appointment outside philosophy,sep_entries
+Shalom Sadik,,Current post not confirmed,sep_entries
+Shane D. Courtland,,Full-time administrator,sep_entries
+Shane Ryan,,No PhD program,sep_entries
+Shannon Spaulding,,No PhD program,sep_entries
+Shannon Sullivan,,No PhD program,sep_entries
+Sharon Crasnow,,Emeritus,sep_entries
+Sharon Ryan,,No PhD program,sep_entries
+Sheila Rabin,,Emeritus,sep_entries
+Shelby Moser,,Teaching-track post,sep_entries
+Sheldon Goldstein,,Current post not confirmed,sep_entries
+Shelley Wilcox,,No PhD program,sep_entries
+Shen-yi Liao,,No PhD program,sep_entries
+Shigenori Nagatomo,,Main appointment outside philosophy,sep_entries
+Shira Weiss,,Main appointment outside philosophy,sep_entries
+Siegfried Jaag,,Fixed-term research post,sep_entries
+Simo Knuuttila,,Emeritus,sep_entries
+Simon Caney,,Main appointment outside philosophy,sep_entries
+Simon Fitzpatrick,,No PhD program,sep_entries
+Simon Trépanier,,Main appointment outside philosophy,sep_entries
 Sina Talachian,,Graduate student,sanders_prizes
+Siobhan Chapman,,Main appointment outside philosophy,sep_entries
+Sirine Shebaya,,No current academic post found,sep_entries
+Sonia Di Loreto,,Main appointment outside philosophy,sep_entries
+Sophie Kikkert,,Fixed-term or non-professorial post,sep_entries
+Souleymane Bachir Diagne,,Main appointment outside philosophy,sep_entries
 Stacey Swain,,No current academic post found,citations
+Stanley Burris,,Emeritus,sep_entries
+Stefan Kirschner,,Main appointment outside philosophy,sep_entries
 Stefan Rinner,,"Duisburg-Essen research post, not a faculty appointment",sanders_prizes
-Stephen Stich,,Emeritus,book_prizes
+Sten Ebbesen,,Emeritus,sep_entries
+Stephan Blatti,,Main appointment outside philosophy,sep_entries
+Stephan Meier-Oeser,,Fixed-term or non-professorial post,sep_entries
+Stephen C. Angle,,No PhD program,sep_entries
+Stephen J. White,,Died 2021,philosophers_annual
+Stephen M. Campbell,,No PhD program,sep_entries
+Stephen Mackereth,,Fixed-term research post,sep_entries
+Stephen Phillips,,Emeritus,sep_entries
+Stephen Read,,Emeritus,sep_entries
+Stephen Setman,,No PhD program,sep_entries
+Stephen Stich,,Emeritus,book_prizes; sep_entries
+Stephen Thompson,,Current post not found,sep_entries
+Stephen Thornton,,Current post not found,sep_entries
+Steve Harvey,,Emeritus,sep_entries
+Steven French,,Emeritus,sep_entries
+Steven Hecht Orzack,,No PhD program,sep_entries
+Steven Kuhn,,Emeritus,sep_entries
+Steven Luper,,No PhD program,sep_entries
+Steven Savitt,,Emeritus,sep_entries
+Steven Yalowitz,,No PhD program,sep_entries
+Stewart Candlish,,Emeritus,sep_entries
+Stuart White,,Current post not confirmed,sep_entries
+Sung Ho Kim,,Main appointment outside philosophy,sep_entries
+Susan Dieleman,,No PhD program,sep_entries
+Susana Nuccetelli,,No PhD program,sep_entries
+Susanne Bobzien,,Emeritus,philosophers_annual; sep_entries
+Suzanne Dovi,,Main appointment outside philosophy,sep_entries
+Suzanne Sumner,,Current post not confirmed,sep_entries
+Sven Ove Hansson,,Emeritus,sep_entries
+Sylvain Roudaut,,Fixed-term research post,sep_entries
+Sylvana Tomaselli,,Main appointment outside philosophy,sep_entries
+Szilvia Szanyi,,Current post not found,sep_entries
+T. Parent,,No PhD program,sep_entries
+Takashi Yagisawa,,Emeritus,sep_entries
+Talia Bettcher,,No PhD program,sep_entries
+Tamar Rudavsky,,Emeritus,sep_entries
+Tamás Demeter,,No current academic post found,sep_entries
+Tatjana Tömmel,,Current post not found,sep_entries
+Tawrin Baker,,Visiting appointment,sep_entries
 Ted Poston,,University of South Alabama (no PhD program),sanders_prizes
-Terence Cuneo,,Vermont (no PhD program),book_prizes
+Terence Ball,,Emeritus,sep_entries
+Terence Cuneo,,Vermont (no PhD program),book_prizes; sep_entries
 Terence Irwin,,Emeritus,book_prizes
-Theodore Gracyk,,Minnesota State Moorhead (no PhD program),book_prizes
+Terence Parsons,,Emeritus,sep_entries
+Teresa Kouri Kissel,,No PhD program,sep_entries
+Tero Tulenheimo,,Current post not found,sep_entries
+Terrance McConnell,,Emeritus,sep_entries
+Terry Nardin,,Emeritus,sep_entries
+Teruji Thomas,,Main appointment outside philosophy,sep_entries
+Theo M. V. Janssen,,Deceased,sep_entries
+Theodore Gracyk,,Minnesota State Moorhead (no PhD program),book_prizes; sep_entries
+Theodore M. Lechterman,,No PhD program,sep_entries
+Therese-Anne Druart,,Emeritus,sep_entries
+Thierry Coquand,,Main appointment outside philosophy,sep_entries
+Thom Brooks,,Main appointment outside philosophy,sep_entries
+Thomas A. Ryckman,,Emeritus,sep_entries
+Thomas Adajian,,Emeritus,sep_entries
+Thomas Adams,,Main appointment outside philosophy,sep_entries
+Thomas Ainsworth,,Teaching-track post,sep_entries
+Thomas Bolander,,Main appointment outside philosophy,sep_entries
+Thomas Ede Zimmermann,,Main appointment outside philosophy,sep_entries
+Thomas Feeney,,No PhD program,sep_entries
+Thomas Izbicki,,Current post not found,sep_entries
+Thomas Kasulis,,Emeritus,sep_entries
+Thomas Mulligan,,Main appointment outside philosophy,sep_entries
+Thomas Nickles,,Emeritus,sep_entries
+Thomas Oberdan,,Current post not found,sep_entries
 Thomas Pradeu,,"CNRS immunology lab, University of Bordeaux (no philosophy PhD program)",book_prizes
 Thomas Raleigh,,Luxembourg; outside the departments the site tracks,sanders_prizes
+Thomas Raysmith,,Current post not found,sep_entries
+Thomas Scanlon,,Main appointment outside philosophy,sep_entries
+Thomas Studer,,Main appointment outside philosophy,sep_entries
+Thomas Talbott,,Emeritus,sep_entries
+Thomas Uebel,,Emeritus,sep_entries
+Thomas Wartenberg,,Main appointment outside philosophy,sep_entries
+Thomas Ågotnes,,Main appointment outside philosophy,sep_entries
+Tim Noone,,Deceased,sep_entries
+Tim O’Keefe,,No PhD program,sep_entries
+Timothy Costelloe,,No PhD program,sep_entries
+Timothy Endicott,,Current post not confirmed,sep_entries
+Timothy McGrew,,No PhD program,sep_entries
+Timothy Perrine,,Fixed-term research post,sep_entries
+Timothy Williamson,,Visiting appointment at Yale; emeritus at Oxford,citations; philosophers_annual
+Timothy Yenter,,No PhD program,sep_entries
+Tobias Flattery,,Teaching-track post,sep_entries
+Todd Calder,,No PhD program,sep_entries
+Todd Gooch,,No PhD program,sep_entries
+Toivo J. Holopainen,,Current post not found,sep_entries
+Tom Baldwin,,Emeritus,sep_entries
+Tom Beauchamp,,Emeritus,sep_entries
+Tom Leddy,,No PhD program,sep_entries
+Tom Parr,,Main appointment outside philosophy,sep_entries
+Tom Tillemans,,Emeritus,sep_entries
+Tommaso De Robertis,,Fixed-term research post,sep_entries
+Toni Rønnow-Rasmussen,,Emeritus,citations
+Tony Cheng,,Main appointment outside philosophy,sep_entries
+Tony Manela,,No PhD program,sep_entries
+Torben Braüner,,Main appointment outside philosophy,sep_entries
+Torbjörn Tännsjö,,Emeritus,sep_entries
+Torin Alter,,No PhD program,sep_entries
+Tracy Lupher,,No PhD program,sep_entries
+Travis Timmerman,,No PhD program,sep_entries
 Troy Cross,,Reed College (no PhD program),sanders_prizes
+Troy Jollimore,,No PhD program,sep_entries
+Tudor Baetu,,No PhD program,sep_entries
+Tyler Doggett,,No PhD program,sep_entries
+Tze-Ki Hon,,Main appointment outside philosophy,sep_entries
+Tzvi Langermann,,Main appointment outside philosophy,sep_entries
+Valentine Moulard-Leonard,,Current post not found,sep_entries
+Vaughan Pratt,,Emeritus,sep_entries
+Victor Rodych,,No PhD program,sep_entries
+Vincent C. Müller,,Main appointment outside philosophy,sep_entries
+Vittoria Perrone Compagni,,Emeritus,sep_entries
+Volker Leppin,,Main appointment outside philosophy,sep_entries
+Volker Peckhaus,,Emeritus,sep_entries
+Víctor Aranda,,Current post not confirmed,sep_entries
+W. Julian Korab-Karpowicz,,Main appointment outside philosophy,sep_entries
+Waheed Hussain,,Died 2021,philosophers_annual; sep_entries
+Wayne Cristaudo,,Emeritus,sep_entries
+Wayne Davis,,Emeritus,sep_entries
+Wendy Parker,,No PhD program,sep_entries
 Whitney Davis,,"Berkeley, History of Art",book_prizes
+Wil Waluchow,,Current post not found,sep_entries
+Wilfrid Hodges,,Emeritus,sep_entries
+Willem deVries,,No PhD program,sep_entries
+William Bechtel,,Emeritus,sep_entries
+William Bristow,,No PhD program,sep_entries
+William Chittick,,Main appointment outside philosophy,sep_entries
+William Clare Roberts,,Current post not confirmed,sep_entries
+William Ewald,,Main appointment outside philosophy,sep_entries
+William F. Vallicella,,Emeritus,sep_entries
+William Harms,,No PhD program,sep_entries
+William Hasker,,Over 85,sep_entries
+William Lewis,,No PhD program,sep_entries
+William Lycan,,Current post not confirmed,sep_entries
+William MacAskill,,Current post not confirmed,sep_entries
+William Ramsey,,No PhD program,sep_entries
+William Robinson,,Emeritus,sep_entries
+William Scheuerman,,Current post not confirmed,sep_entries
+William Seager,,Emeritus,sep_entries
+William Sweet,,No PhD program,sep_entries
+William Uzgalis,,No PhD program,sep_entries
+William Wainwright,,Emeritus,sep_entries
+William Wood,,Main appointment outside philosophy,sep_entries
+Winthrop Wetherbee,,Emeritus,sep_entries
+Wojciech Sady,,Current post not confirmed,sep_entries
 Wolfgang Spohn,,Emeritus,book_prizes
-Yuriko Saito,,Rhode Island School of Design,book_prizes
+Wolter Pieters,,Main appointment outside philosophy,sep_entries
+Yael Friedman,,Current post not found,sep_entries
+Yaroslav Shramko,,Current post not confirmed,sep_entries
+Yishai Cohen,,No PhD program,sep_entries
+Yolaine Escande,,Main appointment outside philosophy,sep_entries
+Yoshinari Yoshida,,Fixed-term research post,sep_entries
+Yuri Pines,,Current post not confirmed,sep_entries
+Yuriko Saito,,Rhode Island School of Design,book_prizes; sep_entries
+Zachary Braiterman,,Main appointment outside philosophy,sep_entries
+Zachary Davis,,No PhD program,sep_entries
+Ádám Tamás Tuboly,,No current academic post found,sep_entries

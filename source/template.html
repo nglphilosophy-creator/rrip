@@ -664,6 +664,7 @@
     <button class="site-nav-btn" id="nav-sanders" onclick="showMainSection('sanders')">Essay and Article Prizes</button>
     <button class="site-nav-btn" id="nav-books" onclick="showMainSection('books')">Book Prizes</button>
     <button class="site-nav-btn" id="nav-cites" onclick="showMainSection('cites')">Citations</button>
+    <button class="site-nav-btn" id="nav-sep" onclick="showMainSection('sep')">SEP</button>
     </span>
     <span class="nav-divider" aria-hidden="true"></span>
     <span class="nav-group nav-group-context">
@@ -683,7 +684,7 @@
         <header>
             <h1>Recognized Research in Philosophy</h1>
             <div class="description">
-                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks five public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, essay and article prizes from the Marc Sanders Foundation, the APA, and the Royal Institute of Philosophy, six major book prizes, and places on yearly lists of the most-cited recent articles. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
+                <p>Recognized Research in Philosophy (RRIP) is a guide to where recognized research is being done among PhD-granting philosophy departments. It tracks six public markers of standout published work, namely, complete cycles of articles in the five leading generalist journals, selections in <em>The Philosopher’s Annual</em>, essay and article prizes from the Marc Sanders Foundation, the APA, and the Royal Institute of Philosophy, six major book prizes, places on yearly lists of the most-cited recent articles, and authorship of entries in the <em>Stanford Encyclopedia of Philosophy</em>. Each record credits a department by where its faculty work now, so credit moves with people when they change jobs. There’s no single right way to weigh these sources against one another, so rather than settle on one, the site reports what holds across many reasonable weightings. For a sense of scale, there are roughly {{field_size}} philosophy PhD programs in the English-speaking world. The <a class="journal-link" href="{{apda_url}}">most recent update</a> from the Academic Placement Data and Analysis project, which aims to cover every primarily English-language program, includes {{apda_programs}} of them. A department in the top 25 under every weighting is therefore in roughly the top {{top25_share}} of the field.</p>
             </div>
         </header>
     </div>
@@ -708,6 +709,7 @@
                 <th class="pa-num">Essay Pts</th>
                 <th class="pa-num">Book Pts</th>
                 <th class="pa-num">Cited Articles</th>
+                <th class="pa-num">SEP Entries</th>
             </tr>
         </thead>
         <tbody id="rb-tbody"></tbody>
@@ -728,6 +730,7 @@
         <label class="agg-control">Essays <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="sanders"><output id="agg-w-sanders">1</output></label>
         <label class="agg-control">Books <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="books"><output id="agg-w-books">1</output></label>
         <label class="agg-control">Citations <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="cites"><output id="agg-w-cites">1</output></label>
+        <label class="agg-control">SEP <input type="range" min="0" max="3" step="0.5" value="1" data-agg-weight="sep"><output id="agg-w-sep">1</output></label>
         <button class="pa-btn" id="agg-reset">Clear</button>
     </div>
 
@@ -743,6 +746,7 @@
                 <th class="pa-num">Essay Pts</th>
                 <th class="pa-num">Book Pts</th>
                 <th class="pa-num">Cited Articles</th>
+                <th class="pa-num">SEP Entries</th>
             </tr>
         </thead>
         <tbody id="agg-tbody"></tbody>
@@ -752,7 +756,7 @@
         <h2>How the Combined Picture Works</h2>
         <ul style="margin: 0; padding-left: 1.2rem;">
             <li><strong>Common scale:</strong> Each source is rescaled by dividing a department’s total by the largest department total on that source, so the department with the most credit on a source scores 100 and a department with none scores 0.</li>
-            <li><strong>Weightings:</strong> Under a given weighting, a department’s score is the weighted average of its five rescaled scores, and departments are ordered by score. The site considers every weighting in which each source counts ½, 1, or 2, which comes to <span id="rb-n"></span> distinct weightings once those that differ only in scale are set aside. No source ever counts more than four times as much as another.</li>
+            <li><strong>Weightings:</strong> Under a given weighting, a department’s score is the weighted average of its six rescaled scores, and departments are ordered by score. The site considers every weighting in which each source counts ½, 1, or 2, which comes to <span id="rb-n"></span> distinct weightings once those that differ only in scale are set aside. No source ever counts more than four times as much as another.</li>
             <li><strong>Ranges and groups:</strong> A department’s range runs from its best to its worst position across those weightings. The groups collect departments by how they fare across all of them. Any single weighting would be contestable, so the site doesn’t pick one. The groups show what holds whichever is chosen.</li>
             <li><strong>Elsewhere on the site:</strong> Comparisons with the Gourmet and with APDA use each department’s median position across the weightings.</li>
             <li><strong>Departments:</strong> PhD-granting philosophy departments with credit from at least one source.</li>
@@ -1140,7 +1144,7 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank, English-Speaking World</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Essays · Books · Cited</th></tr></thead>
+        <thead><tr><th>Department</th><th class="pa-num">Gourmet Rank, English-Speaking World</th><th class="pa-num">Combined Range</th><th class="pa-num">Difference</th><th>Cycles · PA · Essays · Books · Cited · SEP</th></tr></thead>
         <tbody id="g-gaps"></tbody>
     </table>
 
@@ -1199,7 +1203,7 @@
         </div>
     </div>
     <table class="pa-table">
-        <thead><tr><th>Department</th><th class="pa-num">Combined Range</th><th class="pa-num">APDA Order</th><th class="pa-num">APDA Rate</th><th>Cycles · PA · Essays · Books · Cited</th></tr></thead>
+        <thead><tr><th>Department</th><th class="pa-num">Combined Range</th><th class="pa-num">APDA Order</th><th class="pa-num">APDA Rate</th><th>Cycles · PA · Essays · Books · Cited · SEP</th></tr></thead>
         <tbody id="a-diffs"></tbody>
     </table>
 
@@ -1273,7 +1277,7 @@
         <header>
             <h1>Book Prizes</h1>
             <div class="description">
-                <p>The other four sources all track articles. But much of the field’s most valued work appears in books, so this page tallies six peer-judged book prizes awarded from {{first_year}} to {{bk_last}}. Each recipient’s current department earns the credit, scored just as on the Essay and Article Prizes page, and the tally counts as one of the site’s five sources.</p>
+                <p>Most of the other sources track articles. But much of the field’s most valued work appears in books, so this page tallies six peer-judged book prizes awarded from {{first_year}} to {{bk_last}}. Each recipient’s current department earns the credit, scored just as on the Essay and Article Prizes page, and the tally counts as one of the site’s five sources.</p>
             </div>
         </header>
     </div>
@@ -1380,6 +1384,56 @@
 
 </div><!-- end #section-cites -->
 
+<div id="section-sep" class="page-view">
+
+    <div class="top-section" style="margin-bottom: 2.5rem;">
+        <header>
+            <h1>Stanford Encyclopedia of Philosophy</h1>
+            <div class="description">
+                <p>The <a class="journal-link" href="https://plato.stanford.edu">Stanford Encyclopedia of Philosophy</a> asks recognized specialists to write and maintain its entries, and a subject editor reviews each entry before it appears. Being asked to write one reflects standing in a field, which the site’s other sources capture only indirectly. This page takes every entry in the Encyclopedia’s table of contents as of {{sep_as_of}} that was first published or substantively revised in the past {{sep_window}}, credits each author’s current department, and counts entries.</p>
+            </div>
+        </header>
+    </div>
+
+    <div class="stat-row" id="sep-stats"></div>
+
+    <div class="pa-toolbar">
+        <div>
+            <h2>Departments</h2>
+            <div class="pa-meta" id="sep-meta"></div>
+        </div>
+    </div>
+    <table class="pa-table">
+        <thead><tr><th class="pa-rank">#</th><th>Department</th><th class="pa-num">Entries</th><th>Authors</th><th class="pa-num">Combined Range</th></tr></thead>
+        <tbody id="sep-tbody"></tbody>
+    </table>
+
+    <div class="pa-toolbar" style="margin-top: 2rem;">
+        <div>
+            <h2>Entries</h2>
+            <div class="pa-meta" id="sep-emeta"></div>
+        </div>
+        <input type="search" id="sep-search" class="pa-input" placeholder="Filter by entry, author, or department...">
+    </div>
+    <table class="pa-table">
+        <thead><tr><th>Entry</th><th>Authors and Credit</th></tr></thead>
+        <tbody id="sep-etbody"></tbody>
+    </table>
+
+    <section class="criteria-section">
+        <h2>How the Tally Works</h2>
+        <ul style="margin: 0; padding-left: 1.2rem;">
+            <li><strong>Source:</strong> The author credits on every entry in the Encyclopedia’s table of contents as of {{sep_as_of}}. An entry counts if it first appeared, or last had a substantive revision, within the past {{sep_window}}, that is, since {{sep_cutoff_text}}, going by the dates at the foot of each entry. {{sep_window_note}} The Encyclopedia also replaces authors when it rewrites an entry. Credit follows the author line the Encyclopedia gives for each entry, including authors who have since handed an entry to a co-author or successor.</li>
+            <li><strong>Points:</strong> Each entry earns 1 point. Each co-author earns full credit, as with the prizes, and a philosopher who has written several entries earns a point for each.</li>
+            <li><strong>Affiliations:</strong> Credit follows each author’s current post, under the same rule as the rest of the site. Authors earn credit only with a permanent research-track post, whether a tenure-track or tenured professorship or a permanent research post in a philosophy unit, in a department with a PhD program. Fixed-term and teaching-track posts earn none, as do authors who are emeritus, over 85, or whose current post could not be confirmed.</li>
+            <li><strong>Joint appointments:</strong> As elsewhere on the site, a joint appointment in philosophy, or formal membership in a university’s philosophy faculty, counts even when the author’s main post lies in another department. Listing as affiliated faculty without an appointment does not count.</li>
+        </ul>
+    </section>
+
+    <p class="pa-meta">Tally current as of {{as_of}}.</p>
+
+</div><!-- end #section-sep -->
+
 
 
 
@@ -1408,6 +1462,7 @@
         'apda':        { section: 'section-apda',        nav: 'nav-apda',        hash: '#apda' },
         'books':       { section: 'section-books',       nav: 'nav-books',       hash: '#books' },
         'cites':       { section: 'section-cites',       nav: 'nav-cites',       hash: '#citations' },
+        'sep':         { section: 'section-sep',         nav: 'nav-sep',         hash: '#encyclopedia' },
         'why':         { section: 'section-why',         nav: 'nav-why',         hash: '#why' }
     };
     const PA_VIEWS = ['top23', 'volumes'];
@@ -1443,6 +1498,8 @@
             showMainSection('books', false);
         } else if (h === 'citations') {
             showMainSection('cites', false);
+        } else if (h === 'encyclopedia') {
+            showMainSection('sep', false);
         } else if (h === 'why') {
             showMainSection('why', false);
         } else {
@@ -1920,21 +1977,27 @@
     const CITE_TOTALS = {};
     CITE_ARTICLES.forEach(a => { if (a.y >= CITE_FROM) a.a.forEach(([n, d]) => { if (d) CITE_TOTALS[d] = (CITE_TOTALS[d] || 0) + 1; }); });
 
+    // Stanford Encyclopedia: every current entry, 1 point per entry per credited author.
+    const SEP_ENTRIES = {{json:SEP_ENTRIES}};
+    const SEP_TOTALS = {};
+    SEP_ENTRIES.forEach(e => e.a.forEach(([n, d]) => { if (d) SEP_TOTALS[d] = (SEP_TOTALS[d] || 0) + 1; }));
+
     const AGG_SOURCES = {
         cycle:   { totals: CYCLE_TOTALS, label: "The Cycle" },
         pa:      { totals: PA_TOTALS,    label: "Philosopher’s Annual" },
         sanders: { totals: SP_TOTALS,    label: "Essay and Article Prizes" },
         books:   { totals: BOOK_TOTALS,  label: "Book Prizes" },
-        cites:   { totals: CITE_TOTALS,  label: "Citations" }
+        cites:   { totals: CITE_TOTALS,  label: "Citations" },
+        sep:     { totals: SEP_TOTALS,   label: "SEP Entries" }
     };
     const AGG_MAX = {};
     Object.entries(AGG_SOURCES).forEach(([k, s]) => { AGG_MAX[k] = Math.max(...Object.values(s.totals)); });
 
     const AGG_DEPTS = Array.from(new Set([
-        ...Object.keys(CYCLE_TOTALS), ...Object.keys(PA_TOTALS), ...Object.keys(SP_TOTALS), ...Object.keys(BOOK_TOTALS), ...Object.keys(CITE_TOTALS)
+        ...Object.keys(CYCLE_TOTALS), ...Object.keys(PA_TOTALS), ...Object.keys(SP_TOTALS), ...Object.keys(BOOK_TOTALS), ...Object.keys(CITE_TOTALS), ...Object.keys(SEP_TOTALS)
     ])).filter(d => !AGG_NON_PHD.has(d));
 
-    const aggWeights = { cycle: 1, pa: 1, sanders: 1, books: 1, cites: 1 };
+    const aggWeights = { cycle: 1, pa: 1, sanders: 1, books: 1, cites: 1, sep: 1 };
 
     function aggCompute(weights = aggWeights) {
         const wSum = Object.values(weights).reduce((a, b) => a + b, 0) || 1;
@@ -1993,9 +2056,9 @@
     }
 
     // ---- Front-page drawers: who earns each source's credit, and what moves the range.
-    const RB_LINK = { cycle: "cycle", pa: "phil-annual", sanders: "sanders", books: "books", cites: "cites" };
+    const RB_LINK = { cycle: "cycle", pa: "phil-annual", sanders: "sanders", books: "books", cites: "cites", sep: "sep" };
     const ordN = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
-    const RB_PROSE = { cycle: "the Cycle", pa: "<em>The Philosopher’s Annual</em>", sanders: "the essay and article prizes", books: "the book prizes", cites: "citations" };
+    const RB_PROSE = { cycle: "the Cycle", pa: "<em>The Philosopher’s Annual</em>", sanders: "the essay and article prizes", books: "the book prizes", cites: "citations", sep: "the SEP entries" };
     function rbPeople(dept) {
         const list = (pairs, unit, fmt) => pairs.sort((a, b) => (b[1] - a[1]) || getSurname(a[0]).localeCompare(getSurname(b[0])))
             .map(([n, v]) => `${getSurname(n)} (${fmt ? fmt(v) : v} ${v === 1 || v === 0.5 ? unit : unit + "s"})`).join(", ");
@@ -2010,6 +2073,9 @@
         const ct = {};
         CITE_ARTICLES.filter(a => a.y >= CITE_FROM).forEach(a => a.a.forEach(([n, d]) => { if (d === dept) ct[n] = (ct[n] || 0) + 1; }));
         out.cites = list(Object.entries(ct), "article");
+        const se = {};
+        SEP_ENTRIES.forEach(e => e.a.forEach(([n, d]) => { if (d === dept) se[n] = (se[n] || 0) + 1; }));
+        out.sep = list(Object.entries(se), "entry");
         return out;
     }
     function rbRangeText(r) {
@@ -2026,7 +2092,7 @@
         const down = eff.filter(e => e.d <= -1).sort((a, b) => a.d - b.d).slice(0, 2).map(e => RB_PROSE[e.k]);
         const and = a => a.join(" and ");
         let t = `Its position runs from ${ordN(r.best)} to ${ordN(r.worst)} across the weightings.`;
-        const verb = (a, keys) => (a.length > 1 || keys.some(k => k === "sanders" || k === "books" || k === "cites")) ? "count" : "counts";
+        const verb = (a, keys) => (a.length > 1 || keys.some(k => k === "sanders" || k === "books" || k === "cites" || k === "sep")) ? "count" : "counts";
         if (up.length) t += ` It places higher when ${and(up)} ${verb(up, upK)} for more`;
         if (down.length) t += `${up.length ? ", and lower" : " It places lower"} when ${and(down)} ${verb(down, downK)} for more`;
         return t + (up.length || down.length ? "." : "");
@@ -2046,7 +2112,7 @@
             rows.forEach(r => placed.add(r.dept));
             if (!rows.length) return "";
             const cls = b.more ? ' class="rb-more" hidden' : "";
-            return `<tr class="rb-band${b.more ? " rb-more" : ""}"${b.more ? " hidden" : ""}><td colspan="7">${b.label} <span>(${rows.length})</span></td></tr>` + rows.map(r => `
+            return `<tr class="rb-band${b.more ? " rb-more" : ""}"${b.more ? " hidden" : ""}><td colspan="8">${b.label} <span>(${rows.length})</span></td></tr>` + rows.map(r => `
             <tr${cls.replace('class="rb-more"', 'class="rb-more pa-data-row"') || ' class="pa-data-row"'} data-dept="${r.dept}">
                 <td class="pa-dept"><span class="pa-caret">▶</span> ${r.dept}</td>
                 <td class="pa-num rb-range">${rangeStr(r)}</td>
@@ -2055,6 +2121,7 @@
                 <td class="pa-num">${aggCell(r.raw.sanders, spFmt)}</td>
                 <td class="pa-num">${aggCell(r.raw.books, spFmt)}</td>
                 <td class="pa-num">${aggCell(r.raw.cites)}</td>
+                <td class="pa-num">${aggCell(r.raw.sep)}</td>
             </tr>`).join("");
         }).join("");
         const rbBody = document.getElementById("rb-tbody");
@@ -2068,7 +2135,7 @@
             const r = ROBUST.find(x => x.dept === tr.dataset.dept);
             const d = document.createElement("tr");
             d.className = "pa-drawer" + (tr.classList.contains("rb-more") ? " rb-more" : "");
-            d.innerHTML = `<td colspan="7">${rbDrawer(r)}</td>`;
+            d.innerHTML = `<td colspan="8">${rbDrawer(r)}</td>`;
             tr.after(d);
             tr.classList.add("expanded");
         });
@@ -2105,6 +2172,7 @@
                 <td class="pa-num">${aggCell(r.raw.sanders, spFmt)}</td>
                 <td class="pa-num">${aggCell(r.raw.books, spFmt)}</td>
                 <td class="pa-num">${aggCell(r.raw.cites)}</td>
+                <td class="pa-num">${aggCell(r.raw.sep)}</td>
             </tr>
         `).join("");
         const w = Object.keys(AGG_SOURCES).map(k => `${AGG_SOURCES[k].label} ${aggWeights[k]}`).join(", ");
@@ -2145,7 +2213,9 @@
         { key: "books", section: "books", unit: "points",
           text: "Winners and honorable mentions of six peer-judged book prizes in philosophy, including the APA, Lakatos, and <em>JHP</em> prizes, {{first_year}}–{{bk_last}}." },
         { key: "cites", section: "cites", unit: "articles",
-          text: "Articles on Brian Weatherson’s yearly lists of the most-cited recent articles in philosophy journals, {{first_year}}–{{ct_last}}." }
+          text: "Articles on Brian Weatherson’s yearly lists of the most-cited recent articles in philosophy journals, {{first_year}}–{{ct_last}}." },
+        { key: "sep", section: "sep", unit: "entries",
+          text: "Authorship of the {{sep_entries}} current entries in the <em>Stanford Encyclopedia of Philosophy</em>, credited to each author’s department." }
     ];
     document.getElementById("home-cards").innerHTML = HOME_CARDS.map(c => {
         const totals = AGG_SOURCES[c.key].totals;
@@ -2198,7 +2268,7 @@
         const cmp = PGR_2024.map(([gr, dept, mean]) => {
             const r = byDept[dept];
             return { gr, dept, mean, ours: r ? r.rank : null, score: r ? r.score : -999, row: r,
-                     raw: r ? r.raw : { cycle: 0, pa: 0, sanders: 0, books: 0, cites: 0 },
+                     raw: r ? r.raw : { cycle: 0, pa: 0, sanders: 0, books: 0, cites: 0, sep: 0 },
                      diff: r ? gr - r.rank : null };
         });
         const means = cmp.map(c => c.mean);
@@ -2209,7 +2279,8 @@
             cycle: gSpearman(means, cmp.map(c => c.raw.cycle)),
             sanders: gSpearman(means, cmp.map(c => c.raw.sanders)),
             books: gSpearman(means, cmp.map(c => c.raw.books)),
-            cites: gSpearman(means, cmp.map(c => c.raw.cites))
+            cites: gSpearman(means, cmp.map(c => c.raw.cites)),
+            sep: gSpearman(means, cmp.map(c => c.raw.sep))
         };
         document.querySelectorAll("[data-g]").forEach(el => { el.textContent = fmt2(rho[el.dataset.g]); });
 
@@ -2233,6 +2304,7 @@
             [fmt2(rho.sanders), "Essay prizes alone"],
             [fmt2(rho.books), "Book prizes alone"],
             [fmt2(rho.cites), "Citations alone"],
+            [fmt2(rho.sep), "SEP alone"],
             [`${shared9.length} / ${gTop9.length}`, "Gourmet top 9 with a median of 9 or better"],
             [`${shared20.length} / ${gTop19.length}`, "Gourmet top 19 with a median of 20 or better"]
         ];
@@ -2241,7 +2313,7 @@
 
         const diffCell = d => d === null ? "—"
             : d > 0 ? `<span class="g-gap-up">+${d}</span>` : d < 0 ? `<span class="g-gap-down">${d}</span>` : "0";
-        const credit = r => `${r.cycle} · ${r.pa} · ${spFmt(r.sanders)} · ${spFmt(r.books)} · ${r.cites}`;
+        const credit = r => `${r.cycle} · ${r.pa} · ${spFmt(r.sanders)} · ${spFmt(r.books)} · ${r.cites} · ${r.sep}`;
 
         // Largest differences: six each way, ranked departments only.
         const ranked = cmp.filter(c => c.diff !== null);
@@ -2272,7 +2344,7 @@
         const cmp = APDA_2025.map(([name, key, rate], i) => {
             const r = key ? byDept[key] : null;
             return { order: i + 1, name, key, rate, ours: r ? r.rank : null, score: r ? r.score : -999, row: r,
-                     raw: r ? r.raw : { cycle: 0, pa: 0, sanders: 0, books: 0, cites: 0 } };
+                     raw: r ? r.raw : { cycle: 0, pa: 0, sanders: 0, books: 0, cites: 0, sep: 0 } };
         });
         const order = cmp.map(c => -c.order);
         const credited = cmp.filter(c => c.ours !== null);
@@ -2311,7 +2383,7 @@
         document.getElementById("a-stats").innerHTML = stats.map(([n, l]) =>
             `<div class="stat-card"><span class="stat-number">${n}</span><span class="stat-label">${l}</span></div>`).join("");
 
-        const credit = r => `${r.cycle} · ${r.pa} · ${spFmt(r.sanders)} · ${spFmt(r.books)} · ${r.cites}`;
+        const credit = r => `${r.cycle} · ${r.pa} · ${spFmt(r.sanders)} · ${spFmt(r.books)} · ${r.cites} · ${r.sep}`;
         const gapUp = credited.slice().sort((a, b) => (a.ours - a.order) - (b.ours - b.order)).slice(0, 4);
         const gapDown = credited.slice().sort((a, b) => (b.ours - b.order) - (a.ours - a.order) || a.order - b.order).slice(0, 4);
         const APDA_SELECTED = gapUp.concat(gapDown).map(c => c.key);
@@ -2755,8 +2827,8 @@
         const counted = CITE_ARTICLES.filter(a => a.y >= CITE_FROM);
         const tally = names => { const c = {}; names.forEach(n => c[n] = (c[n] || 0) + 1); return Object.entries(c).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([n, k]) => k > 1 ? `${n} (${k})` : n).join(", "); };
 
-        // Comparison with the other four sub-rankings at equal weights.
-        const others = ["cycle", "pa", "sanders", "books"];
+        // Comparison with the other sub-rankings at equal weights.
+        const others = ["cycle", "pa", "sanders", "books", "sep"];
         const oth = {};
         AGG_DEPTS.forEach(d => { let s = 0; others.forEach(k => s += (AGG_SOURCES[k].totals[d] || 0) / AGG_MAX[k]); oth[d] = s; });
         const rho = gSpearman(agg.map(r => tot[r.dept] || 0), agg.map(r => oth[r.dept] || 0));
@@ -2768,7 +2840,7 @@
             `A handful of people account for much of it, namely, ${join(rows.slice(0, 3).map(r => { const t = tally(who[r.dept]).split(", ")[0]; return `${t} at ${r.dept}`; }))}.`;
         const pr = (a, b) => gSpearman(AGG_DEPTS.map(d => AGG_SOURCES[a].totals[d] || 0), AGG_DEPTS.map(d => AGG_SOURCES[b].totals[d] || 0)).toFixed(2);
         (document.getElementById("c-rho-text") || {}).textContent =
-            `Across all ${agg.length} departments in the aggregate, the rank correlation between this tally and the other four sub-rankings combined is ${rho.toFixed(2)}. ` +
+            `Across all ${agg.length} departments in the aggregate, the rank correlation between this tally and the other five sub-rankings combined is ${rho.toFixed(2)}. ` +
             `Taken one at a time, it tracks the Cycle (${pr("cites", "cycle")}) and The Philosopher’s Annual (${pr("cites", "pa")}) about as closely as those two track each other (${pr("cycle", "pa")}), and the essay-prize and book rankings much less (${pr("cites", "sanders")} and ${pr("cites", "books")}).` +
             (fresh.length ? ` ${join(fresh)} ${fresh.length > 1 ? "have" : "has"} no credit on any other sub-ranking.` : "");
 
@@ -2827,6 +2899,77 @@
         }
         document.getElementById("c-toggle-old").addEventListener("click", () => { showOld = !showOld; draw(); });
         draw();
+    })();
+
+    // =========================================================================
+    // STANFORD ENCYCLOPEDIA
+    // =========================================================================
+    (function renderSep() {
+        const tot = SEP_TOTALS, who = {};
+        SEP_ENTRIES.forEach(e => e.a.forEach(([n, d]) => { if (d) (who[d] = who[d] || []).push(n); }));
+        const rows = Object.keys(tot).map(d => ({ dept: d, n: tot[d] })).sort((a, b) => (b.n - a.n) || a.dept.localeCompare(b.dept));
+        let prev = null, rank = 0;
+        rows.forEach((r, i) => { if (r.n !== prev) { rank = i + 1; prev = r.n; } r.rank = rank; });
+        const agg = combinedRows();
+        const aggBy = Object.fromEntries(agg.map(r => [r.dept, r]));
+        const tally = names => { const c = {}; names.forEach(n => c[n] = (c[n] || 0) + 1); return Object.entries(c).sort((a, b) => b[1] - a[1] || getSurname(a[0]).localeCompare(getSurname(b[0]))).map(([n, k]) => getSurname(n) + (k > 1 ? ` (${k})` : "")).join(", "); };
+        const others = ["cycle", "pa", "sanders", "books", "cites"], oth = {};
+        AGG_DEPTS.forEach(d => { let s = 0; others.forEach(k => s += (AGG_SOURCES[k].totals[d] || 0) / AGG_MAX[k]); oth[d] = s; });
+        const rho = gSpearman(agg.map(r => tot[r.dept] || 0), agg.map(r => oth[r.dept] || 0));
+        const credited = SEP_ENTRIES.filter(e => e.a.some(([, d]) => d)).length;
+        const stats = [
+            [SEP_ENTRIES.length, "Current entries"],
+            [credited, "Entries with at least one credited author"],
+            [rows.length, "Departments with credit"],
+            [rho.toFixed(2), "Rank correlation with the other sources"]
+        ];
+        document.getElementById("sep-stats").innerHTML = stats.map(([n, l]) =>
+            `<div class="stat-card"><span class="stat-number">${n}</span><span class="stat-label">${l}</span></div>`).join("");
+
+        const link = e => `<a class="journal-link" href="https://plato.stanford.edu/entries/${e.s}/">${e.t}</a>`;
+        const sDrawer = dept => {
+            const people = {};
+            SEP_ENTRIES.forEach(e => e.a.forEach(([n, d]) => { if (d === dept) (people[n] = people[n] || []).push(e); }));
+            const cards = Object.entries(people).map(([name, list]) => ({ name, n: list.length, html: `
+                <div class="pa-faculty-card">
+                    <div class="pa-faculty-top"><span>${name}</span><span class="pa-vol-tag">${list.length} ${list.length === 1 ? "entry" : "entries"}</span></div>
+                    <ul class="sp-award-list">${list.map(e => `<li>${link(e)}</li>`).join("")}</ul>
+                </div>` })).sort((a, b) => b.n - a.n || getSurname(a.name).localeCompare(getSurname(b.name)));
+            return `<div class="pa-drawer-grid">${cards.map(c => c.html).join("")}</div>`;
+        };
+        const open = new Set(), tbody = document.getElementById("sep-tbody");
+        function draw() {
+            tbody.innerHTML = rows.map(r => `
+            <tr class="pa-data-row${open.has(r.dept) ? " expanded" : ""}" data-dept="${r.dept}"><td class="pa-rank">${r.rank}</td><td class="pa-dept"><span class="pa-caret">▶</span> ${r.dept}</td><td class="pa-num"><strong>${r.n}</strong></td>
+            <td class="pa-surnames">${tally(who[r.dept])}</td>
+            <td class="pa-num rb-range">${rangeStr(aggBy[r.dept])}</td></tr>` +
+            (open.has(r.dept) ? `<tr class="pa-drawer"><td colspan="5">${sDrawer(r.dept)}</td></tr>` : "")).join("");
+        }
+        tbody.addEventListener("click", ev => {
+            if (ev.target.closest("a")) return;
+            const tr = ev.target.closest("tr.pa-data-row");
+            if (!tr) return;
+            const d = tr.dataset.dept;
+            open.has(d) ? open.delete(d) : open.add(d);
+            draw();
+        });
+        draw();
+        document.getElementById("sep-meta").textContent =
+            `${rows.length} departments · 1 point per entry per author · combined range across ${ROBUST_WEIGHTINGS.length} weightings, out of ${agg.length} · Click any row to see the entries`;
+
+        const list = SEP_ENTRIES.slice().sort((a, b) => a.t.localeCompare(b.t));
+        const ebody = document.getElementById("sep-etbody"), q = document.getElementById("sep-search");
+        function drawEntries() {
+            const s = q.value.trim().toLowerCase();
+            const shown = list.filter(e => !s || e.t.toLowerCase().includes(s) || e.a.some(([n, d, note]) => (n + " " + (d || "") + " " + (note || "")).toLowerCase().includes(s)));
+            ebody.innerHTML = shown.slice(0, 300).map(e => `
+                <tr><td>${link(e)}</td>
+                <td>${e.a.map(([n, d, note]) => `${n}: ${d ? d : `<span class="b-none">${note || "no credit"}</span>`}`).join("<br>")}</td></tr>`).join("");
+            document.getElementById("sep-emeta").textContent =
+                `${shown.length} of ${list.length} entries` + (shown.length > 300 ? " · showing the first 300; filter to narrow the list" : "");
+        }
+        q.addEventListener("input", drawEntries);
+        drawEntries();
     })();
 
     // Wrap every data table in a horizontal scroll box (phones).

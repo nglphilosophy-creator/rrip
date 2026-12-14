@@ -1,7 +1,7 @@
 name,also_known_as,department,note
 Robert Merrihew Adams,,,
 Han Thomas Adriaenssen,,Groningen,
-Jan A. Aertsen,,,Died 2016
+Jan A. Aertsen,Jan Aertsen,,Died 2016
 Donald Ainslie,,Toronto,
 Joshua Alexander,,,Siena College (no PhD program)
 Anna Alexandrova,,Cambridge (HPS),
@@ -12,8 +12,8 @@ Mark Alznauer,,Northwestern,
 Charity Anderson,,Baylor,
 Elizabeth Anderson,,Michigan,
 Raphaële Andrault,,ENS de Lyon,
-Peter R. Anstey,,,"Australian Catholic, Western Civilisation Program"
-André Ariew,,,
+Peter R. Anstey,Peter Anstey,,"Australian Catholic, Western Civilisation Program"
+André Ariew,,Missouri,
 Brad Armendt,,,
 Richard T. W. Arthur,,,Emeritus
 Paul Audi,,,Union College (no PhD program)
@@ -26,13 +26,13 @@ Zach Barnett,,Notre Dame,
 Jeffrey Barrett,,UC Irvine,
 Saba Bazargan,,UC San Diego,
 Jc Beall,,Notre Dame,
-Helen Beebee,,,
-Evan Behrle,,,
+Helen Beebee,,Leeds,
+Evan Behrle,,,"Research fellowship, not a faculty appointment"
 Frederick C. Beiser,,,Emeritus
 Gordon Belot,,Michigan,
 John Bengson,,UT Austin,
 Karen Bennett,,Rutgers,
-Johan van Benthem,,,
+Johan van Benthem,,Stanford,
 Selim Berker,,Harvard,
 Sam Berstler,,MIT,
 Graham Bex-Priestley,,Leeds,
@@ -41,7 +41,7 @@ Marshall Bierson,,Catholic University of America,
 Francesca Zaffora Blando,,Carnegie Mellon,
 Ned Block,,NYU,
 Kyle Blumberg,,Melbourne,
-Susanne Bobzien,,,
+Susanne Bobzien,,,Emeritus
 Paul Boghossian,,NYU,
 Lisa Bortolotti,,Birmingham,
 Luc Bovens,,UNC Chapel Hill,
@@ -58,14 +58,14 @@ Lara Buchak,,Princeton,
 David Builes,,Princeton,
 Sarah Buss,,Michigan,
 T. Ryan Byerly,,Sheffield,
-Alex Byrne,,,
+Alex Byrne,,MIT,
 Michael Caie,,Toronto,
 Craig Callender,,UC San Diego,
-Ross P. Cameron,,Virginia,
+Ross P. Cameron,Ross Cameron,Virginia,
 Fabrizio Cariani,,Maryland,
 Allen Carlson,,,Emeritus
 J. Adam Carter,,Glasgow,
-Gregg D. Caruso,,,SUNY Corning (no PhD program)
+Gregg D. Caruso,Gregg Caruso,,SUNY Corning (no PhD program)
 David Chalmers,,NYU,
 Colin Chamberlain,,UCL,
 Rosalind Chaplin,,UNC Chapel Hill,
@@ -79,19 +79,19 @@ Jonathan Cohen,,UC San Diego,
 Bradford Cokelet,,Kansas,
 Chiara Cordelli,,,
 Aaron Cotnoir,,St Andrews,
-Carl Craver,,,
+Carl Craver,,Washington University in St. Louis,
 Troy Cross,,,Reed College (no PhD program)
 Terence Cuneo,,,Vermont (no PhD program)
 Brian Cutter,,Notre Dame,
 Lindley Darden,,,
 Shamik Dasgupta,,Berkeley,
 Whitney Davis,,,"Berkeley, History of Art"
-Keith DeRose,,,
+Keith DeRose,,Yale,
 Louis deRosset,,Notre Dame,
-Nicholas DiBella,,,
+Nicholas DiBella,,,No current academic post found
 Joshua DiPaolo,,,Cal State Fullerton (no PhD program)
 Scott Dixon,,,Lawrence University (no PhD program)
-John M. Doris,,Cornell,
+John M. Doris,John Doris,Cornell,
 Cian Dorr,,NYU,
 Kevin Dorst,,MIT,
 Kristie Dotson,,Michigan,
@@ -110,23 +110,23 @@ Maegan Fairchild,,Michigan,
 Michael Fara,,,No current academic post found
 Carrie Figdor,,Iowa,
 Kit Fine,,NYU,
-Kai von Fintel,,,
+Kai von Fintel,,MIT,MIT Department of Linguistics and Philosophy
 John Martin Fischer,,UC Riverside,
 Justin Fisher,,,
 Talia Fisher,,,
 Samuel Fleischacker,,UIC,
 Marc Fleurbaey,,,
-Graeme A. Forbes,,,No current academic post found; left Kent in 2022
+Graeme A. Forbes,Graeme Forbes,,No current academic post found; left Kent in 2022
 Michael Forster,,Bonn,
 Thomas Forster,,,
-Christopher Fowles,,,
+Christopher Fowles,,,"Warwick teaching fellowship, not a research-track post"
 Nils Franzén,,Umeå,
 Ben Fraser,,,
 Rachel Fraser,,Oxford,
 Jane Friedman,,NYU,
 Helen Frowe,,Stockholm,
 Melissa Fusco,,Columbia,
-Nathan Gabriel,,,
+Nathan Gabriel,,,Visiting appointment at Emory
 J. Dmitri Gallow,,USC,
 Tamar Gendler,Tamar Szabó Gendler,Yale,
 Anthony Gillies,,Arizona,
@@ -150,7 +150,7 @@ Ned Hall,,Harvard,
 Louise Hanson,,Oxford,
 Sally Haslanger,,MIT,
 Nicole Hassoun,,Binghamton,
-Daniel Hausman,,,Emeritus
+Daniel Hausman,Daniel M. Hausman,,Emeritus
 John Hawthorne,,USC,
 Richard Healey,,,Emeritus
 Brian Hedden,,MIT,
@@ -167,8 +167,8 @@ John Horty,,Maryland,
 Chris Howard,,McGill,
 Michael Huemer,,Colorado Boulder,
 Thomas Hurka,,,
-Nadeem Hussain,,Stanford,
-Waheed Hussain,,,
+Nadeem Hussain,Nadeem J. Z. Hussain,Stanford,
+Waheed Hussain,,,Died 2021
 Keith Hyams,,,"Politics and International Studies, University of Warwick"
 Alan Hájek,,ANU,
 Karolina Hübner,,UCLA,
@@ -182,7 +182,7 @@ Caspar Jacobs,,Leiden,
 Jonathan Jacobs,,Saint Louis,
 Daniel Jacobson,,Colorado Boulder,
 C. S. Jenkins,,British Columbia,
-Matthias Jenny,,,
+Matthias Jenny,,,Current post not found
 Mark Johnston,,Princeton,
 Nicholas Jones,,Oxford,
 Julia Jorati,,UMass Amherst,
@@ -207,13 +207,13 @@ Jennifer Lackey,,Northwestern,
 Peter Lamarque,,,Emeritus
 Melissa Lane,,,Princeton Politics; associated faculty in Philosophy
 Marc Lange,,Rutgers,
-Rae Langton,,,
+Rae Langton,,Cambridge,
 Peter Lasersohn,,,
 Maria Lasonen-Aarnio,,Helsinki,
 Jordan Lavender,,Texas A&M,
 Harvey Lederman,,NYU,
 Andrew Y. Lee,,Toronto,
-Chungyoung Lee,,,
+Chungyoung Lee,,,POSTECH (no PhD program)
 Mi-Kyoung Lee,,Colorado Boulder,
 Fiona Leigh,,UCL,
 Matthew Leisinger,,York (Canada),
@@ -221,7 +221,7 @@ Hannes Leitgeb,,LMU Munich,
 Sabina Leonelli,,TU Munich,
 Stephan Leuenberger,,Glasgow,
 Samuel Levey,,,
-Tim Lewens,,,
+Tim Lewens,,Cambridge (HPS),
 David Lewis,,,
 Hallie Liberto,,Maryland,
 Jeffrey Lidz,,,
@@ -244,14 +244,14 @@ Eric Mandelbaum,,CUNY Graduate Center,
 Matthew Mandelkern,Matt Mandelkern,NYU,
 Kate Manne,,Cornell,
 Adrienne Martin,,,Claremont McKenna (no PhD program)
-M. G. F. Martin,,,
+M. G. F. Martin,,Oxford,
 Berislav Marušić,,Edinburgh,
 Michela Massimi,,Edinburgh,
 Mohan Matthen,,,
 Conor Mayo-Wilson,,University of Washington,
 Kris McDaniel,,Notre Dame,
 Austen McDougal,,Binghamton,
-Victoria McGeer,,,
+Victoria McGeer,,ANU,
 Jon McGinnis,,Toronto,
 Matthew McGrath,,Washington University in St. Louis,
 Tristram McPherson,,Ohio State,
@@ -276,8 +276,8 @@ Jennifer Nagel,,Toronto,
 Shyam Nair,,Arizona State,
 Lodi Nauta,,Groningen,
 Jacob Nebel,Jake Nebel,Princeton,
-Dana Kay Nelkin,,UC San Diego,
-Frederick Neuhouser,,,
+Dana Kay Nelkin,Dana K. Nelkin,UC San Diego,
+Frederick Neuhouser,,,Emeritus
 Michael Newall,,,"Kent, History of Art"
 Samuel Newlands,,Notre Dame,
 Karen Ng,,Vanderbilt,
@@ -300,12 +300,12 @@ Robert Pasnau,,Colorado Boulder,
 L. A. Paul,,Yale,
 Sarah Paul,,,
 Marc Pauly,,Groningen,
-Christopher Peacocke,,,
+Christopher Peacocke,,Columbia,
 Kenneth L. Pearce,,,James Madison University (no PhD program)
 Ian Shane Peebles,,Arizona State,
 Caleb Perl,,Australian Catholic,
 Richard Pettigrew,,Oxford,
-Philip Pettit,,,
+Philip Pettit,,ANU,"Princeton Politics and Human Values; also Distinguished University Professor of Philosophy, ANU"
 Ian Phillips,,Johns Hopkins,
 Martin Pickup,,Birmingham,
 Paul Pietroski,,Rutgers,
@@ -313,13 +313,13 @@ Guillermo Del Pinal,,UMass Amherst,
 David Pitt,,,
 David Plunkett,,,Dartmouth (no PhD program)
 Anya Plutynski,,Washington University in St. Louis,
-Nicolas Porot,,,
+Nicolas Porot,,,Mohammed VI Polytechnic University (no PhD program)
 Ted Poston,,,University of South Alabama (no PhD program)
 Thomas Pradeu,,,"CNRS immunology lab, University of Bordeaux (no philosophy PhD program)"
-Huw Price,,,
+Huw Price,,,Emeritus
 Duncan Pritchard,,UC Irvine,
 Sara Protasi,,,Puget Sound (no PhD program)
-James Pryor,,,
+James Pryor,,UNC Chapel Hill,
 Theron Pummer,,St Andrews,
 Jake Quilty-Dunn,,Rutgers,
 Wlodek Rabinowicz,,,
@@ -341,7 +341,7 @@ Ezra Rubenstein,,Berkeley,
 Laura Ruetsche,,Michigan,
 Jeffrey Sanford Russell,,USC,
 Paul Russell,,,Emeritus
-Toni Rønnow-Rasmussen,,,
+Toni Rønnow-Rasmussen,,,Emeritus
 Brad Saad,,,"Research post, not a faculty appointment"
 Yuriko Saito,,,Rhode Island School of Design
 Paolo Santorio,,Maryland,
@@ -359,7 +359,7 @@ Eric Schwitzgebel,,UC Riverside,
 Charles Sebens,,,
 Aaron Segal,,Hebrew University,
 Nishi Shah,,,
-Lawrence Shapiro,,Wisconsin–Madison,
+Lawrence Shapiro,,,Emeritus
 Stewart Shapiro,,,
 Nicholas Shea,,,"Institute of Philosophy, London (no philosophy PhD program)"
 Sanford Shieh,,,Wesleyan (no PhD program)
@@ -373,12 +373,12 @@ Neil Sinclair,,Nottingham,
 Thomas Sinclair,,Oxford,
 Alexander Skiles,,Rutgers,
 Bradford Skow,,MIT,
-Brian Skyrms,,,
+Brian Skyrms,,,Over 85; emeritus at Stanford
 Paulina Sliwa,,Vienna,
 David Livingstone Smith,,,University of New England (no PhD program)
 Declan Smithies,,Ohio State,
 Daniel Smyth,,,Wesleyan (no PhD program)
-Josh Snyder,,,
+Josh Snyder,,,Current post not found
 Elliott Sober,,,Emeritus
 Jean-Luc Solère,,Boston College,
 Levi Spectre,,,
@@ -386,24 +386,24 @@ Joshua Spencer,,,UW–Milwaukee (no PhD program)
 Wolfgang Spohn,,,Emeritus
 Amia Srinivasan,,Oxford,
 Julia Staffel,,Colorado Boulder,
-Robert Stalnaker,,,
+Robert Stalnaker,,,Emeritus
 Jason Stanley,,Toronto,
 Kim Sterelny,,ANU,
 Josef Stern,,,Emeritus
 Stephen Stich,,,Emeritus
 Una Stojnić,,Princeton,
 Alison Stone,,Lancaster,
-Sharon Street,,,
+Sharon Street,,NYU,
 Robert Sugden,,,"East Anglia, Economics"
 Tim Sundell,,Kentucky,
 Han Sungil,,Seoul National,
 Stacey Swain,,,No current academic post found
 Philip Swenson,,,William & Mary (no PhD program)
-Zoltán Gendler Szabó,,,
+Zoltán Gendler Szabó,,Yale,
 Verónica Gómez Sánchez,,Berkeley,
 Paul C. Taylor,,UCLA,
 Amie Thomasson,,,Dartmouth (no PhD program)
-Michael Titelbaum,,Wisconsin–Madison,
+Michael Titelbaum,Michael G. Titelbaum,Wisconsin–Madison,
 Clinton Tolley,,UC San Diego,
 Alessandro Torza,,UNAM,
 Charles Travis,,,
@@ -419,7 +419,7 @@ Daniel Viehoff,,NYU,
 Alex Voorhoeve,,LSE,
 Kenneth Walden,,,Dartmouth College (no PhD program)
 David Wallace,,Pittsburgh,
-Denis Walsh,,,
+Denis Walsh,,Toronto,
 Owen Ware,,Toronto,
 Gabriel Watts,,,Current post not found
 Jonathan Weinberg,,Arizona,
@@ -429,11 +429,11 @@ Fabian Wendt,,,"Smith Institute, Chapman University (not a philosophy department
 Dennis Whitcomb,,,Western Washington University (no PhD program)
 P. Quinn White,,Harvard,
 Roger White,,MIT,
-Stephen J. White,,,
+Stephen J. White,,,Died 2021
 Alexander Williams,,Maryland,
 Bekka Williams,,,
 J. Robert G. Williams,,Leeds,
-Timothy Williamson,,,
+Timothy Williamson,,,Visiting appointment at Yale; emeritus at Oxford
 Jessica Wilson,,Toronto,
 Daniel Wodak,,Penn,
 Monique Wonderly,,Johns Hopkins,
@@ -454,12 +454,12 @@ Catherine Kendig,,Michigan State,
 István Aranyosi,,Bilkent,
 Wendy Salkin,,Stanford,
 John Oberdiek,,,Rutgers Law School (associate graduate faculty in philosophy only)
-Jeffrey Howard,,,"UCL Political Science (affiliated with, not appointed in, philosophy)"
+Jeffrey Howard,Jeffrey W. Howard,,"UCL Political Science (affiliated with, not appointed in, philosophy)"
 Deborah Hellman,,,University of Virginia School of Law
 Patrick Tomlin,,Warwick,
-Christopher Heath Wellman,Kit Wellman,Washington University in St. Louis,
+Christopher Heath Wellman,Kit Wellman,Arizona,
 Kimberly Kessler Ferzan,,Penn,Penn Carey Law; also Professor of Philosophy
-Gideon Yaffe,,Yale,Yale Law School; also Professor of Philosophy
+Gideon Yaffe,,Yale,
 Jeppe von Platz,,,University of Richmond (no PhD program)
 David A. Reidy,,,Emeritus
 Mark Greenberg,,UCLA,UCLA School of Law; also Professor of Philosophy
@@ -500,3 +500,2104 @@ Jesse Mulder,,Utrecht,
 Sebastian Sunday Grève,,Peking,
 José Gusmão Rodrigues,,,Graduate student
 Mariam Thalos,,Tennessee,
+A. Rebecca Rozelle-Stone,,,No PhD program
+Aaron Garrett,,Boston University,
+Aaron Hughes,,,Main appointment outside philosophy
+Aaron Schultz,,,Current post not found
+Aaron Smuts,,,No PhD program
+Abner Shimony,,,Deceased
+Abraham Sesshu Roth,,Ohio State,
+Achille Varzi,,Columbia,
+Adam Burgos,,,No PhD program
+Adam Cureton,,Tennessee,
+Adam Etinson,,St Andrews,
+Adam Green,,Oklahoma,
+Adam Lerner,,,Fixed-term research post
+Adam Loughnane,,Cork,
+Adam Moore,,,Main appointment outside philosophy
+Adam Omelianchuk,,,Main appointment outside philosophy
+Adam Pease,,,Main appointment outside philosophy
+Adam Pelser,,,No PhD program
+Adam Přenosil,,,Main appointment outside philosophy
+Adam Sennet,,UC Davis,
+Adina Roskies,,UC Santa Barbara,
+Adrian Brasoveanu,,,Main appointment outside philosophy
+Adrian Guiu,,,No PhD program
+Adrian Johnston,,New Mexico,
+Adrien Lecerf,,Sorbonne Université,
+Adrienne Asch,,,Deceased
+Adrienne Prettyman,,,No PhD program
+Agnes Tam,,Calgary,
+Agnieszka Jaworska,,UC Riverside,
+Ahmed Alwishah,,,No PhD program
+Aili Bresnahan,,,No PhD program
+Ajume Wingo,,Colorado Boulder,
+Alan Baker,,,No PhD program
+Alan Chalmers,,,Over 85
+Alan Chan,,,Full-time administrator
+Alan Kim,,Stony Brook,
+Alan Love,,Minnesota,
+Alan Musgrave,,,Deceased
+Alan Nelson,,,Emeritus
+Alan Weir,,,Emeritus
+Alan Wertheimer,,,Deceased
+Albert Atkin,,Macquarie University,
+Albert Visser,,,Emeritus
+Alberto Cordero,,CUNY Graduate Center,
+Alberto Giubilini,,,Fixed-term or non-professorial post
+Alberto Naibo,,Paris 1,
+Alberto Voltolini,,Turin,
+Alberto Zanardo,,,Main appointment outside philosophy
+Alec Walen,,Rutgers,
+Alessandro Conti,,,No PhD program
+Alessandro Giovannelli,,,No PhD program
+Alessandro Mulieri,,,Fixed-term research post
+Alessandro Salice,,Cork,
+Alessandro Sontuoso,,,Main appointment outside philosophy
+Alex Barber,,Open University,
+Alex Kocurek,,UC San Diego,
+Alex Tuckness,,,Main appointment outside philosophy
+Alex Worsnip,,UNC Chapel Hill,
+Alexander Bird,,Cambridge,
+Alexander Broadie,,,Emeritus
+Alexander Hieke,,Salzburg,
+Alexander Miller,,Otago,
+Alexander Motchoulski,,Virginia,
+Alexander Paseau,,Oxford,
+Alexander Reutlinger,,LMU Munich,
+Alexander Rosenberg,,Duke,
+Alexander Sarch,,,Main appointment outside philosophy
+Alexander Wilce,,,Main appointment outside philosophy
+Alexandra Plakias,,,No PhD program
+Alexandru Baltag,,Amsterdam,
+Alexandru Radulescu,,Missouri,
+Alexus McLeod,,,Main appointment outside philosophy
+Alfred I. Tauber,,,Emeritus
+Alfred Ivry,,,Deceased
+Ali Hasan,,Iowa,
+Alice Sowaal,,,No PhD program
+Alisa Bokulich,,Boston University,
+Alison McIntyre,,,No PhD program
+Alison Springle,,Miami,
+Alison Walsh,,,Current post not found
+Alkistis Elliott-Graves,,Bielefeld,
+Allan Franklin,,,Over 85
+Allan Silverman,,,Emeritus
+Allen Buchanan,,Arizona,
+Allen Habib,,Calgary,
+Allen Hazen,,,Main appointment outside philosophy
+Allen Janis,,,Deceased
+Allen Speight,,Boston University,
+Allison Aitken,,Columbia,
+Alvin Goldman,,,Emeritus
+Amber L. Griffioen,,,Teaching-track post
+Amira Eran,,,Current post not found
+Amit Hagar,,Indiana,
+Amita Chatterjee,,,Emeritus
+Amos Bertolacci,,,Fixed-term or non-professorial post
+Amy Allen,,Penn State,
+Amy M. Schmitter,,Alberta,
+Amy Mullin,,Toronto,
+Amy R. Baehr,,,No PhD program
+Ana María Mora-Márquez,,,Fixed-term or non-professorial post
+Ana Rosa Pérez Ransanz,,UNAM,
+Anand Vaidya,,,Deceased
+Anat Biletzki,,,No PhD program
+Anat Matar,,,Emeritus
+Anca Gheaus,,,Main appointment outside philosophy
+Anders Kraal,,,Teaching-track post
+Andre Gallois,,,Deceased
+Andrea Cantini,,,Emeritus
+Andrea Falcon,,,Emeritus
+Andrea Sangiacomo,,Groningen,
+Andrea Sangiovanni,,King's College London,
+Andrea Scarantino,,,No PhD program
+Andrea Staiti,,Parma,
+Andrea Westlund,,Florida State,
+Andreas Blank,,,Fixed-term or non-professorial post
+Andreas De Block,,KU Leuven,
+Andreas Follesdal,,,Main appointment outside philosophy
+Andreas Hüttemann,,Cologne,
+Andrei Marmor,,Cornell,
+Andrew Arlig,,,No PhD program
+Andrew Bollhagen,,,Current post not found
+Andrew Bowie,,,Emeritus
+Andrew Brennan,,,Current post not found
+Andrew Brook,,,Emeritus
+Andrew Buskell,,,Main appointment outside philosophy
+Andrew David Irvine,,,No PhD program
+Andrew Fiala,,,No PhD program
+Andrew Hodges,,,Emeritus
+Andrew Janiak,,Duke,
+Andrew Kania,,,No PhD program
+Andrew M. Bailey,,,Fixed-term or non-professorial post
+Andrew Moore,,,Current post not found
+Andrew Siegel,,,Main appointment outside philosophy
+Andrew Williams,,,Main appointment outside philosophy
+Andrew Youpa,,Southern Illinois Carbondale,
+András Kraft,,,Fixed-term research post
+André Carus,,,Visiting appointment
+Andy Hamilton,,Durham,
+Angela Mendelovici,,Western,
+Angelika Kratzer,,,Emeritus
+Angelo Bassi,,,Main appointment outside philosophy
+Anil Gomes,,Oxford,
+Anil Gupta,,Pittsburgh,
+Anita Avramides,,,Emeritus
+Anita Silvers,,,Deceased
+Anita Superson,,Kentucky,
+Anjan Chakravartty,,Miami,
+Ann Cudd,,,Current post not confirmed
+Ann Ferguson,,,Emeritus
+Ann Garry,,,Emeritus
+Anna-Sofia Maurin,,Gothenburg,
+Anne Newman,,,Full-time administrator
+Annette Dufner,,Bielefeld,
+Anthony Celano,,,No PhD program
+Anthony Landreth,,,Current post not found
+Anthony Price,,,Emeritus
+Anthony Sangiuliano,,,Main appointment outside philosophy
+Anthony Skelton,,Western,
+Anthony Steinbock,,Stony Brook,
+Antis Loizides,,,Current post not found
+Antje Rumberg,,,Fixed-term research post
+Antoine Côté,,,Current post not found
+Antonella Mallozzi,,,No PhD program
+Antonia LoLordo,,Virginia,
+Antonia Peacocke,,Stanford,
+Antony Duff,,,Emeritus
+Antony Eagle,,Adelaide,
+Antti Kauppinen,,Helsinki,
+Arianna Betti,,Amsterdam,
+Arianna Falbo,,,Fixed-term or non-professorial post
+Armin Schulz,,Kansas,
+Arnold Farr,,Kentucky,
+Arnon Cahen,,,Fixed-term or non-professorial post
+Arthur Fine,,,Emeritus
+Arthur Schipper,,,No PhD program
+Arvind-Pal S. Mandair,,,Main appointment outside philosophy
+Aurélien Robert,,Paris Cité,
+Axel Gosseries,,UCLouvain,
+B. Jack Copeland,,Canterbury (NZ),
+B. Tamsin Kimoto,,,Main appointment outside philosophy
+Bakinaz Abdalla,,,No PhD program
+Barbara C. Scholz,,,Deceased
+Barbara Sattler,,Bochum,
+Baron Reed,,Northwestern,
+Barry Dainton,,Liverpool,
+Barry Maund,,,Main appointment outside philosophy
+Barry Smith,,Buffalo,
+Bart Geurts,,,Main appointment outside philosophy
+Barteld Kooi,,Groningen,
+Bartlomiej Swiatczak,,,Main appointment outside philosophy
+Barton Schultz,,,Current post not confirmed
+Bas van der Vossen,,,No PhD program
+Beate Roessler,,Amsterdam,
+Behnam Zolghadr,,,Current post not confirmed
+Ben Bradley,,Syracuse,
+Ben Curtis,,,Current post not found
+Ben Phillips,,Arizona State,
+Bence Nanay,,Antwerp,
+Benedict Eastaugh,,Warwick,
+Benjamin Ferguson,,Warwick,
+Benjamin Kiesewetter,,Bielefeld,
+Benjamin Morison,,Princeton,
+Benjamin P. Davis,,,Main appointment outside philosophy
+Benjamin Pollock,,,Main appointment outside philosophy
+Bennett Helm,,,No PhD program
+Berit Brogaard,,Miami,
+Bernard Boxill,,,Over 85
+Bernard Dauenhauer,,,Emeritus
+Bernard Gert,,,Deceased
+Bernard Linsky,,,Emeritus
+Bert Mosselmans,,,No PhD program
+Beth Preston,,,Emeritus
+Bettina Bergo,,Montréal,
+Billy Christmas,,,Main appointment outside philosophy
+Bjørn Ramberg,,Oslo,
+Boaz Faraday Schuman,,,Fixed-term or non-professorial post
+Bob Beddor,,Florida,
+Bongrae Seok,,,No PhD program
+Boris Kment,,Princeton,
+Boudewijn de Bruin,,Groningen,Joint appointment in philosophy
+Brad Hooker,,,Emeritus
+Brad Skow,,MIT,
+Bradley Armour-Garb,,Albany,
+Bradley Monton,,,No current academic post found
+Bradley Rettler,,,No PhD program
+Brandon C. Look,,Kentucky,
+Brandon Warmke,,,Main appointment outside philosophy
+Brendan Gillon,,,Main appointment outside philosophy
+Brendan Sweetman,,,No PhD program
+Brent Kious,,,Current post not confirmed
+Brent Pickett,,,Main appointment outside philosophy
+Bret W. Davis,,,No PhD program
+Brian Bix,,Minnesota,
+Brian Copenhaver,,,Emeritus
+Brian Glenney,,,No PhD program
+Brian Hepburn,,,No PhD program
+Brian Leftow,,Rutgers,
+Brian Leiter,,,Main appointment outside philosophy
+Brian McLaughlin,,Rutgers,
+Brian Rabern,,Edinburgh,
+Brian Treanor,,,No PhD program
+Brian Weatherson,,Michigan,
+Brie Gertler,,Virginia,
+Brigitte Sassen,,,Current post not found
+Brook Ziporyn,,,Main appointment outside philosophy
+Bruce Hunter,,,Emeritus
+Bruce Reichenbach,,,Emeritus
+Bruce Russell,,,Emeritus
+Bruno Tremblay,,,Fixed-term or non-professorial post
+Bryan Frances,,,No current academic post found
+Bryan Pickel,,Glasgow,
+Bryan Renne,,,Current post not found
+Bryan Van Norden,,,Main appointment outside philosophy
+Bryan W. Roberts,,LSE,
+Börje Bydén,,,Current post not found
+C. D. C. Reeve,,,Emeritus
+C. Stephen Evans,,Baylor,
+C.A.J. Coady,,,Over 85
+C.C.W. Taylor,,,Over 85
+Cailin O’Connor,,UC Irvine,
+Candice Delmas,,,No PhD program
+Carl Huffman,,,Emeritus
+Carl Knight,,,Main appointment outside philosophy
+Carl Sachs,,,No PhD program
+Carla Bagnoli,,,No PhD program
+Carla Fehr,,Waterloo,
+Carles Noguera,,,Main appointment outside philosophy
+Carlo Ierna,,VU Amsterdam,
+Carlo Rovelli,,,Main appointment outside philosophy
+Carlos Lévy,,,Main appointment outside philosophy
+Carlos Mariscal,,,No PhD program
+Carlos Steel,,,Emeritus
+Carlos Sánchez,,,No PhD program
+Carlotta Pavese,,Oxford,
+Carmela Baffioni,,,Main appointment outside philosophy
+Caroline West,,Sydney,
+Carolyn Korsmeyer,,,Emeritus
+Carolyn McLeod,,Western,
+Carsten Held,,Erfurt,
+Cary Nederman,,,Main appointment outside philosophy
+Catalin Partenie,,,Current post not found
+Catherine Driscoll,,,Emeritus
+Catherine E. Hundleby,,,Deceased
+Catherine Legg,,Deakin,
+Catherine Lu,,,Main appointment outside philosophy
+Catherine Wilson,,,Emeritus
+Cecilia Martini Bonadeo,,,Main appointment outside philosophy
+Chad Hansen,,,Emeritus
+Chad Mohler,,,No PhD program
+Chandra Chiara Ehm,,,Current post not found
+Chandra Sripada,,Michigan,
+Charles Bolyard,,,No PhD program
+Charles Brittain,,Cornell,
+Charles Cross,,,Emeritus
+Charles Girard,,,Fixed-term research post
+Charles Goodman,,Binghamton,
+Charles Guignon,,,Deceased
+Charles H. Pence,,UCLouvain,
+Charles L. Griswold,,,Emeritus
+Charles Manekin,,,Emeritus
+Charles Pigden,,Otago,
+Charles Siewert,,Rice,
+Charles T. Wolfe,,Toulouse Jean-Jaurès,
+Charles Taliaferro,,,Emeritus
+Charlotte Unruh,,Southampton,
+Charlotte Werndl,,Salzburg,
+Charlotte Witt,,,No PhD program
+Chris Bobonich,,Stanford,
+Chris Eberle,,,No PhD program
+Chris Fraser,,,Current post not confirmed
+Chris Gowans,,Fordham,
+Chris Mortensen,,,Emeritus
+Chris Thornhill,,,Current post not confirmed
+Chris Tucker,,,No PhD program
+Chrisoula Andreou,,Utah,
+Christi Favor,,,Teaching-track post
+Christian B. Miller,,,No PhD program
+Christian Barry,,ANU,
+Christian Coseru,,,No PhD program
+Christian G. Fermüller,,,Main appointment outside philosophy
+Christian Henkel,,,Fixed-term research post
+Christian Strasser,,Bochum,
+Christian Tarsney,,Toronto,
+Christian Tornau,,,Main appointment outside philosophy
+Christian Wildberg,,,Main appointment outside philosophy
+Christian Wüthrich,,Geneva,
+Christina Van Dyke,,,Current post not confirmed
+Christine Sypnowich,,Queen's (Canada),
+Christof Rapp,,LMU Munich,
+Christoph Benzmüller,,,Current post not confirmed
+Christoph Helmig,,Cologne,
+Christopher Bertram,,,Emeritus
+Christopher Blake-Turner,,,No PhD program
+Christopher Daly,,Manchester,
+Christopher Franklin,,,No PhD program
+Christopher Hitchcock,,,No PhD program
+Christopher Hookway,,,Deceased
+Christopher Howard,,McGill,
+Christopher Macleod,,Lancaster,
+Christopher Mole,,British Columbia,
+Christopher P. Noble,,Syracuse,
+Christopher Pincock,,Ohio State,
+Christopher S. Celenza,,,Full-time administrator
+Christopher Schabel,,,Main appointment outside philosophy
+Christopher Shields,,UC San Diego,
+Christopher Smeenk,,Western,
+Clara Fischer,,,Current post not confirmed
+Clare Carlisle,,King's College London,
+Claude Panaccio,,,Emeritus
+Claudia Bloeser,,Cologne,
+Claudia Leeb,,,Main appointment outside philosophy
+Claudio Calosi,,Ca' Foscari Venice,
+Claus Beisbart,,Bern,
+Clayton Littlejohn,,Australian Catholic,
+Clyde Lee Miller,,,Over 85
+Colin Allen,,UC Santa Barbara,
+Colin McLear,,Nebraska–Lincoln,
+Colleen McCluskey,,,Emeritus
+Colleen Murphy,,Illinois,
+Concha Martínez-Vidal,,Santiago de Compostela,
+Connie S. Rosati,,UT Austin,
+Corey Barnes,,Northwestern,
+Corey Dyck,,Western,
+Cory Wright,,,No PhD program
+Courtney Fugate,,Florida State,
+Craig French,,Nottingham,
+Craig Martin,,Ca' Foscari Venice,
+Craig Smith,,,Main appointment outside philosophy
+Creagh McLean Cole,,,Current post not found
+Cressida Heyes,,Alberta,Joint appointment in philosophy
+Crispin Sartwell,,,Emeritus
+Cristina Bicchieri,,Penn,
+Cristina D’Ancona,,Pisa,
+Curtis Brown,,,No PhD program
+Curtis Franks,,Notre Dame,
+Cynthia Nielsen,,Dallas,
+Cynthia Willett,,Emory,
+D. Justin Coates,,,No PhD program
+Dafydd Huw Rees,,,Current post not found
+Dag Nikolaus Hasse,,Würzburg,
+Dag Westerståhl,,,Emeritus
+Dale Dorsey,,,Deceased
+Dale E. Miller,,,No PhD program
+Dale Miller,,,Main appointment outside philosophy
+Dale Tuggy,,,No current academic post found
+Dalia Nassar,,Sydney,
+Damian Cox,,,Current post not confirmed
+Damiano Costa,,USI Lugano,
+Dan Breazeale,,,Emeritus
+Dan Dombrowski,,,No PhD program
+Dan Haybron,,Saint Louis,
+Dan Marshall,,Lingnan,
+Dan Zahavi,,Copenhagen,
+Daniel A. Di Liscia,,,Fixed-term research post
+Daniel Arnold,,,Main appointment outside philosophy
+Daniel Bell,,,Main appointment outside philosophy
+Daniel Boisvert,,,Teaching-track post
+Daniel Cohnitz,,Utrecht,
+Daniel Dahlstrom,,Boston University,
+Daniel Giberman,,Gothenburg,
+Daniel Gregory,,,Research post outside a philosophy unit
+Daniel Howard-Snyder,,,No PhD program
+Daniel Howe,,,Emeritus
+Daniel Hutto,,Wollongong,
+Daniel J. McKaughan,,Boston College,
+Daniel Kelly,,Purdue,
+Daniel M. Johnson,,,No PhD program
+Daniel Markovits,,,Main appointment outside philosophy
+Daniel Moseley,,,Current post not confirmed
+Daniel Munro,,Boston University,
+Daniel Nolan,,UC Santa Cruz,
+Daniel P. Faith,,,No current academic post found
+Daniel Philpott,,,Main appointment outside philosophy
+Daniel Putnam,,,Current post not found
+Daniel Rynhold,,,Full-time administrator
+Daniel Schwartz,,,Main appointment outside philosophy
+Daniel Singer,,Penn,
+Daniel Smith,,Purdue,
+Daniel Stephen Brooks,,,Current post not found
+Daniel Stoljar,,ANU,
+Daniel W. Graham,,,Emeritus
+Daniel Weidner,,,Main appointment outside philosophy
+Daniela Voss,,,Fixed-term research post
+Danielle Lake,,,Main appointment outside philosophy
+David Axelsen,,,Main appointment outside philosophy
+David Baggett,,,No PhD program
+David Basinger,,,Full-time administrator
+David Blank,,UCLA,Joint appointment in philosophy
+David Bourget,,Western,
+David Braun,,,Emeritus
+David Brink,,UC San Diego,
+David Cole,,,No PhD program
+David Copp,,,Emeritus
+David Crossley,,,Current post not found
+David Cunning,,Iowa,
+David DeGrazia,,,No PhD program
+David Dowe,,,Main appointment outside philosophy
+David Elstein,,,No PhD program
+David Heyd,,,Emeritus
+David Hilbert,,UIC,
+David Hildebrand,,,No PhD program
+David Hills,,,Main appointment outside philosophy
+David Hitchcock,,,Emeritus
+David Hunt,,,No PhD program
+David I. Beaver,,,Main appointment outside philosophy
+David Ingram,,York (UK),
+David Jenkins,,,No current academic post found
+David Konstan,,,Main appointment outside philosophy
+David Lefkowitz,,,No PhD program
+David Leopold,,,Main appointment outside philosophy
+David Lines,,,Main appointment outside philosophy
+David Ludwig,,,Main appointment outside philosophy
+David Marshall Miller,,,Main appointment outside philosophy
+David McNaughton,,,Emeritus
+David Meißner,,,Current post not found
+David Miller,,,Main appointment outside philosophy
+David Nicolas,,,Current post not confirmed
+David P. Schweikard,,,Visiting appointment
+David Papineau,,King's College London,
+David Pellauer,,,Emeritus
+David Robb,,,No PhD program
+David Runia,,,Main appointment outside philosophy
+David Sanson,,,No PhD program
+David Schmidtz,,,Main appointment outside philosophy
+David Sidorsky,,,Deceased
+David Stump,,,Emeritus
+David Sullivan,,,Current post not found
+David Thorstad,,Vanderbilt,
+David Vander Laan,,,No PhD program
+David Wasserman,,,Main appointment outside philosophy
+David Weinstein,,,No PhD program
+David Wendler,,,No current academic post found
+David William Archard,,,Emeritus
+David Wong,,Duke,
+Dean Rickles,,Sydney (HPS),
+Debra Bergoffen,,,Emeritus
+Debra Nails,,,Emeritus
+Debra Satz,,Stanford,
+Del Ratzsch,,,No PhD program
+Denis Cleary,,,Current post not found
+Denis Fisette,,UQAM,
+Denis Kambouchner,,,Emeritus
+Dennis Dieks,,,Emeritus
+Dennis Hirota,,,Main appointment outside philosophy
+Derek Turner,,,No PhD program
+Derk Pereboom,,Cornell,
+Dermot Moran,,Boston College,
+Desmond Clarke,,,Emeritus
+Devin Frank,,,No PhD program
+Diana Ines Perez,,Buenos Aires,
+Diana Meyers,,,Emeritus
+Diane Jeske,,,Emeritus
+Diego Machuca,,,Research post outside a philosophy unit
+Diego Marconi,,,Emeritus
+Dilek Huseyinzadegan,,Emory,
+Dilwyn Knox,,,Main appointment outside philosophy
+Dimitri Gutas,,,Main appointment outside philosophy
+Dimitrios Kyritsis,,,Main appointment outside philosophy
+Dina Babushkina,,Twente,
+Dirk Baltzly,,Tasmania,
+Dismas Masolo,,,Emeritus
+Domenic D’Ettore,,St. Thomas (Houston),
+Dominic Hyde,,,Emeritus
+Dominic Murphy,,Sydney (HPS),
+Dominik Klein,,Utrecht,
+Dominique Leydet,,,Current post not found
+Don A. Howard,,Notre Dame,
+Don Loeb,,,No PhD program
+Don Ross,,Cork,
+Donald Viney,,,Emeritus
+Donald Zeyl,,,Emeritus
+Donnchadh O Conaill,,,Current post not found
+Donovan Wishon,,,No PhD program
+Dorothea Frede,,,Emeritus
+Dorothy Edgington,,,Emeritus
+Douglas Bridges,,,Emeritus
+Douglas Duckworth,,,Main appointment outside philosophy
+Douglas Ehring,,,No PhD program
+Douglas Kellner,,,Main appointment outside philosophy
+Douglas Lackey,,CUNY Graduate Center,
+Douglas MacKay,,,Main appointment outside philosophy
+Douglas Moggach,,,Emeritus
+Douglas W. Portmore,,Notre Dame,
+Drew Khlentzos,,,Current post not found
+Dror Ehrlich,,,Current post not found
+Dunja Šešelja,,Bochum,
+Dustin Stokes,,Utah,
+E. Jennifer Ashworth,,,Emeritus
+E. Jonathan Lowe,,,Deceased
+Edgar Morscher,,,Emeritus
+Edi Pavlović,,,Fixed-term research post
+Edoardo Rivello,,,Main appointment outside philosophy
+Edouard Machery,,Pittsburgh (HPS),
+Eduardo Garcia Ramirez,,UNAM,
+Eduardo Mendieta,,,Deceased
+Eduardo Rivera López,,,No PhD program
+Edward Elliott,,Notre Dame,
+Edward N. Zalta,,Stanford,
+Edward Slowik,,,No PhD program
+Edward Wierenga,,,Emeritus
+Edwin Mares,,Victoria (Wellington),
+Ege Selin Islekel,,Texas A&M,
+Ehud Krinis,,,Current post not found
+Ehud Lamm,,Tel Aviv,
+Eileen Sweeney,,Boston College,
+Elena Castellani,,Florence,
+Elijah Chudnoff,,Miami,
+Elijah Millgram,,Utah,
+Elinor Mason,,UC Santa Barbara,
+Eliot Michaelson,,King's College London,
+Elisabeth Lloyd,,Indiana (HPS),
+Elisabeth Schellekens,,Uppsala,
+Elisabeth Widmer,,,Fixed-term research post
+Elizabeth A. Buchanan,,,No current academic post found
+Elizabeth Ashford,,St Andrews,
+Elizabeth Harman,,Princeton,
+Elizabeth Jackson,,Saint Louis,
+Elizabeth Levinson,,,Graduate student
+Elizabeth S. Radcliffe,,,No PhD program
+Ellie Anderson,,,No PhD program
+Ellie Ripley,,Monash,
+Elliot Samuel Paul,,Queen's (Canada),
+Elmar Kremer,,,Emeritus
+Elvira Di Bona,,Turin,
+Elzbieta Jung,,,Current post not confirmed
+Elzė Sigutė Mikalonytė,,,Fixed-term research post
+Emad Atiq,,Cornell,
+Emar Maier,,Groningen,
+Emiliano Ferrari,,,Current post not found
+Emily A. E. Thomas,,Durham,
+Emily C. Parke,,Auckland,
+Emily Zakin,,,No PhD program
+Emine Hande Tuna,,UC Santa Cruz,
+Emma Saunders-Hastings,,,Main appointment outside philosophy
+Emma Tobin,,,Main appointment outside philosophy
+Eran Tal,,McGill,
+Eric Brown,,Washington University in St. Louis,
+Eric Christian Barnes,,,No PhD program
+Eric Entrican Wilson,,,No PhD program
+Eric Juengst,,,Main appointment outside philosophy
+Eric MacPhail,,,Main appointment outside philosophy
+Eric Mack,,,Emeritus
+Eric Margolis,,British Columbia,
+Eric Oberheim,,,Main appointment outside philosophy
+Eric Pacuit,,Maryland,
+Eric Schliesser,,,Main appointment outside philosophy
+Eric T. Olson,,Sheffield,
+Eric Watkins,,UC San Diego,
+Eric Wiland,,,No PhD program
+Eric Winsberg,,South Florida,
+Erich Hatala Matthes,,,No PhD program
+Erich Reck,,UC Riverside,
+Erik Curiel,,,Fixed-term or non-professorial post
+Erik Olsson,,Lund,
+Erik Palmgren,,,Deceased
+Erik-Jan Bos,,,Current post not confirmed
+Erika Brown,,,Teaching-track post
+Erika Rummel,,,Main appointment outside philosophy
+Erin McCarthy,,,No PhD program
+Erin Tarver,,,No PhD program
+Erland Sellberg,,,Emeritus
+Ernest Lepore,,Rutgers,
+Ernest Sosa,,,Over 85
+Ernesto Priani,,UNAM,
+Esa Diaz-Leon,,Barcelona,
+Eva Del Soldato,,,Current post not confirmed
+Evan Westra,,Purdue,
+Evangelia (Lina) Papadaki,,Crete,
+Eyjólfur Emilsson,,,Emeritus
+Ezio Vailati,,,No PhD program
+Fabian Pregel,,,Current post not found
+Fabienne Peter,,Warwick,
+Fabienne Pironet,,,Current post not found
+Fabio Malfara,,,Current post not found
+Fabrice Correia,,Geneva,
+Fabrizio Pregadio,,,Main appointment outside philosophy
+Farid Masrour,,Wisconsin–Madison,
+Faviola Rivera,,UNAM,
+Fedor Benevich,,Edinburgh,
+Felice Cardone,,,Main appointment outside philosophy
+Fenrong Liu,,Tsinghua,
+Fernando Rudy-Hiller,,UNAM,
+Fernando Velázquez-Quesada,,,Main appointment outside philosophy
+Filippo Casati,,,No PhD program
+Filippo Santoni de Sio,,,Main appointment outside philosophy
+Fiona Fidler,,Melbourne,
+Florencia Luna,,,Research post outside a philosophy unit
+Florian Steinberger,,Birkbeck,
+Floris Roelofsen,,Amsterdam,
+Folke Tersman,,Uppsala,
+Fouad Ben Ahmed,,,Current post not found
+Frances Howard-Snyder,,,No PhD program
+Francesca Poggiolesi,,Paris 1,
+Francesco Berto,,St Andrews,
+Francesco Molinarolo,,,Current post not found
+Francesco Orilia,,,Current post not confirmed
+Francesco Verde,,Sapienza,
+Francis Jeffry Pelletier,,,Emeritus
+Francisco Fernflores,,,Current post not found
+Francisco Javier Lopez Frias,,,Main appointment outside philosophy
+Frank Arntzenius,,,Emeritus
+Frank Griffel,,,Main appointment outside philosophy
+Frank Lovett,,Washington University in St. Louis,
+Frank Y. C. Chong,,,Teaching-track post
+Franklin Perkins,,Hawaii,
+Franz Dietrich,,,Main appointment outside philosophy
+Franz Huber,,Toronto,
+Fraser MacBride,,Manchester,
+Fred Ablondi,,,No PhD program
+Fred Adams,,,Emeritus
+Fred D’Agostino,,,Emeritus
+Fred Feldman,,,Emeritus
+Fred Kronz,,,Current post not found
+Fred Kroon,,,Emeritus
+Fred Miller,,,Emeritus
+Fred Purnell,,,Current post not found
+Frederic Bouchard,,Montréal,
+Frederic Portoraro,,,Current post not found
+Frederick Eberhardt,,,No PhD program
+Frederick Rauscher,,Michigan State,
+Frederik Van De Putte,,Erasmus Rotterdam,
+Friederike Moltmann,,,Current post not confirmed
+Friedrich Hamm,,,Main appointment outside philosophy
+Friedrich Stadler,,,Emeritus
+Frédéric Seyler,,DePaul,
+Frédérique de Vignemont,,ENS Paris,
+G. Aldo Antonelli,,,Deceased
+Gabe Dupre,,UC Davis,
+Gabriel Uzquiano,,USC,
+Gabriele Ferretti,,,Fixed-term or non-professorial post
+Gabriele Schimmenti,,,Current post not found
+Gabriella Pigozzi,,,Main appointment outside philosophy
+Gareth Matthews,,,Deceased
+Gareth Sparham,,,Current post not found
+Garrath Williams,,Lancaster,
+Garrett Cullity,,ANU,
+Garry Hagberg,,,No PhD program
+Gary Aylesworth,,,Emeritus
+Gary Ebbs,,Indiana,
+Gary Gutting,,,Deceased
+Gary Hatfield,,,Emeritus
+Gary Kemp,,Glasgow,
+Gary Ostertag,,CUNY Graduate Center,
+Gary Rosenkrantz,,,No PhD program
+Geoff Sayre-McCord,,UNC Chapel Hill,
+Geoffrey K. Pullum,,,Emeritus
+Georg Schiemer,,Vienna,
+George Ellis,,,Over 85
+George Gale,,,Emeritus
+George Graham,,,Deceased
+George Karamanolis,,Vienna,
+George Smith,,,No PhD program
+George Wrisley,,,Current post not found
+George di Giovanni,,,Emeritus
+Georges Rey,,,Emeritus
+Georgia Warnke,,,Main appointment outside philosophy
+Gerald Dworkin,,,Emeritus
+Gerard B. Wegemer,,,Emeritus
+Gerhard Heinzmann,,,Emeritus
+Gerhard Schurz,,,Emeritus
+Gerhard Zecha,,,Emeritus
+Germana Ernst,,,Deceased
+Gert-Jan Lokhorst,,,Emeritus
+Giacomo Fornasieri,,,Current post not found
+Giacomo Sillari,,,Main appointment outside philosophy
+Giancarlo Ghirardi,,,Deceased
+Gideon Elford,,,Current post not found
+Gideon Fujiwara,,,Current post not confirmed
+Gideon Rosen,,Princeton,
+Gil Sagi,,Haifa,
+Gillian Brock,,Auckland,
+Gillian Russell,,ANU,
+Giovanni Grandi,,,No PhD program
+Giulia De Cesaris,,,Fixed-term or non-professorial post
+Giulia Palazzolo,,,Fixed-term or non-professorial post
+Giuseppe Primiero,,Milan,
+Giuseppe Spolaore,,Padua,
+Giuseppina D’Oro,,,Emeritus
+Glen Pettigrove,,Glasgow,
+Glen Van Brummelen,,,Current post not confirmed
+Gloria Frost,,,No PhD program
+Gonzalo Rodriguez-Pereyra,,Oxford,
+Gopal Sreenivasan,,Duke,
+Gordon Graham,,,No PhD program
+Graciela De Pierris,,,Retired or moved since 2024
+Graham E. Leigh,,Gothenburg,
+Graham Macdonald,,,Emeritus
+Graham Oddie,,,Emeritus
+Graham Oppy,,Monash,
+Graham Parkes,,,Emeritus
+Graham Priest,,,Retired or moved since 2024
+Graham White,,,Main appointment outside philosophy
+Grant Lamond,,,Main appointment outside philosophy
+Graziana Ciola,,Radboud,
+Greg Fitch,,,Deceased
+Gregory Currie,,,Emeritus
+Gregory W. Dawes,,,Emeritus
+Gregory Wheeler,,,No PhD program
+Gualtiero Piccinini,,Missouri,
+Guglielmo Verdirame,,,Main appointment outside philosophy
+Guido Bacciagaluppi,,Utrecht (HPS),
+Guido Giglioni,,Macerata,
+Guilherme Almeida,,,Main appointment outside philosophy
+Guillermo Hurtado,,UNAM,
+Gustaf Arrhenius,,Stockholm,
+Gustavo Cevolani,,IMT Lucca,
+Gustavo Ortiz Millán,,UNAM,
+Guy Dove,,Louisville,
+Guy Longworth,,Warwick,
+Gwen Griffith-Dickson,,,No current academic post found
+Gyongyi Hegedus,,,Current post not found
+Gyula Klima,,Fordham,
+H. Orri Stefánsson,,Stockholm,
+Hajime Ishihara,,,Current post not confirmed
+Halla Kim,,Sogang,
+Hamid Taieb,,,Fixed-term research post
+Hannah Ginsborg,,Berkeley,
+Hannah Kasher,,,Emeritus
+Hanne Andersen,,,Main appointment outside philosophy
+Hans Bernhard Schmid,,Vienna,
+Hans Halvorson,,Princeton,
+Hans Hansen,,,Current post not found
+Hans Maes,,,Fixed-term or non-professorial post
+Hans Rott,,,Emeritus
+Hans Thijssen,,,Emeritus
+Hanti Lin,,UC Davis,
+Harald Atmanspacher,,,Emeritus
+Harald Thorsrud,,,No PhD program
+Harold Noonan,,Nottingham,
+Harry Deutsch,,,Deceased
+Hasok Chang,,Cambridge (HPS),
+Heidi Grasswick,,,No PhD program
+Heikki Mikkeli,,,Current post not found
+Heine Hansen,,,Main appointment outside philosophy
+Heinrich Wansing,,Bochum,
+Heinz-Juergen Schmidt,,,Emeritus
+Helen De Cruz,,,Deceased
+Helen Longino,,,Emeritus
+Helge Kragh,,,Emeritus
+Hendrik Lorenz,,Princeton,
+Henrik Andersson,,Lund,
+Henrik Lagerlund,,Stockholm,
+Henrique Gomes,,,Fixed-term or non-professorial post
+Henry Hardy,,,Current post not confirmed
+Henry Jackman,,York (Canada),
+Henry Mendell,,,Emeritus
+Henry Pickford,,Duke,
+Henry Rosemont Jr.,,,Deceased
+Henry S. Richardson,,,Emeritus
+Herbert Korté,,,Emeritus
+Herman Cappelen,,Hong Kong,
+Herman Saatkamp,,,Emeritus
+Herman Tavani,,,Emeritus
+Hester Gelber,,,Emeritus
+Hilary Bok,,,Emeritus
+Hock Lai Ho,,,Main appointment outside philosophy
+Holger Andreas,,,No PhD program
+Howard Robinson,,,Current post not confirmed
+Hsueh Qu,,NUS,
+Hugh J. McCann,,,Emeritus
+Hugh Rice,,,Deceased
+Hylarie Kochiras,,,Current post not found
+Hynek Janousek,,,Current post not confirmed
+Iacopo Costa,,,Research post outside a philosophy unit
+Iain Thomson,,New Mexico,
+Ian Carter,,,Main appointment outside philosophy
+Ian Deweese-Boyd,,,No PhD program
+Ian Harris,,,Main appointment outside philosophy
+Ian Proops,,UT Austin,
+Ian Ravenscroft,,Flinders,
+Ibo van de Poel,,,Main appointment outside philosophy
+Idris Samawi Hamid,,,No PhD program
+Igor Primoratz,,,Emeritus
+Ilkin Huseynli,,,Current post not found
+Ilkka Niiniluoto,,,Emeritus
+Ingo Brigandt,,Alberta,
+Ingo Farin,,,Current post not found
+Ingrid Robeyns,,Utrecht,
+Inmaculada de Melo-Martin,,,Main appointment outside philosophy
+Irem Kurtsal,,,No PhD program
+Istvan Bodnar,,ELTE Budapest,
+Ivan Boldyrev,,,Main appointment outside philosophy
+Ivan Jaksic,,,Main appointment outside philosophy
+Ivar Hannikainen,,Granada,
+Ivor Grattan-Guinness,,,Deceased
+J. Angelo Corlett,,,No PhD program
+J. Donald Monk,,,Emeritus
+J. J. C. Smart,,,Deceased
+J. L. Schellenberg,,,No PhD program
+J. McKenzie Alexander,,LSE,
+J.B. Shank,,,Main appointment outside philosophy
+J.C. Berendzen,,,No PhD program
+JB Manchak,,UC Irvine,
+Jaap Mansfeld,,,Emeritus
+Jack Crittenden,,,No PhD program
+Jack Lyons,,Glasgow,
+Jack Reynolds,,Deakin,
+Jack Zupko,,Alberta,
+Jackie Leach Scully,,,Main appointment outside philosophy
+Jacob Neal,,Oregon,
+Jacob T. Levy,,,Main appointment outside philosophy
+Jacoby Adeshei Carter,,Boston College,
+Jacopo Tagliabue,,,Current post not found
+Jacqueline Broad,,Monash,
+Jacques Morizot,,,Emeritus
+Jake Chandler,,La Trobe,
+Jameliah Inga Shorter-Bourhanou,,,No PhD program
+James Apple,,,Main appointment outside philosophy
+James Blumenthal,,,Deceased
+James Bogen,,,Deceased
+James Connelly,,,Main appointment outside philosophy
+James DuBois,,,Main appointment outside philosophy
+James E. Crimmins,,,Emeritus
+James Edwards,,,Main appointment outside philosophy
+James Edwin Mahon,,,Current post not confirmed
+James Fetzer,,,Emeritus
+James Franklin,,,Emeritus
+James Garson,,,Emeritus
+James Gordon Finlayson,,,Emeritus
+James Hawthorne,,,Emeritus
+James Joyce,,Michigan,
+James Ladyman,,Bristol,
+James Lennox,,,Emeritus
+James Lesher,,,Deceased
+James Martin,,,Main appointment outside philosophy
+James Nguyen,,Stockholm,
+James Nickel,,,Emeritus
+James Penner,,,Main appointment outside philosophy
+James R. Hamilton,,,Emeritus
+James Read,,Oxford,
+James Robert Brown,,,Emeritus
+James Shelley,,,No PhD program
+James T. Robinson,,,Main appointment outside philosophy
+James Tabery,,Utah,
+James Woodbridge,,,No PhD program
+Jan Baedke,,Bochum,
+Jan Christoph Westerhoff,,Oxford,
+Jan Faye,,,Emeritus
+Jan Hilgevoord,,,Emeritus
+Jan Olof Bengtsson,,,Current post not found
+Jan Papy,,,Main appointment outside philosophy
+Jan Sprenger,,Turin,
+Jan Woleński,,,Over 85
+Jan van Eijck,,,Emeritus
+Jan von Plato,,,Emeritus
+Jan Šebestik,,,Deceased
+Jan-Erik Jones,,,No PhD program
+Jan-Willem Romeijn,,Groningen,
+Jana McAuliffe,,,No PhD program
+Jana Rošker,,,Main appointment outside philosophy
+Jane Maienschein,,,Current post not confirmed
+Janet Levin,,,Emeritus
+Jason Aleksander,,,No PhD program
+Jason Brennan,,,Main appointment outside philosophy
+Jason Marsh,,,No PhD program
+Javier Legris,,,Main appointment outside philosophy
+Jay Odenbaugh,,,No PhD program
+Jean De Groot,,,Emeritus
+Jean Paul Van Bendegem,,,Emeritus
+Jean-Paul De Lucca,,Malta,
+Jean-Philippe Deranty,,Macquarie University,
+Jean-Pierre Marquis,,,Current post not found
+Jeanine Diller,,,No PhD program
+Jeff Jordan,,,Deceased
+Jeff Malpas,,,Emeritus
+Jeff Speaks,,Notre Dame,
+Jeffrey Blustein,,CUNY Graduate Center,
+Jeffrey Brower,,Purdue,
+Jeffrey Bub,,,Emeritus
+Jeffrey C. King,,Rutgers,
+Jeffrey C. Witt,,,No PhD program
+Jeffrey Flynn,,Fordham,
+Jeffrey K. McDonough,,Harvard,
+Jeffrey Koperski,,,No PhD program
+Jeffrey Moriarty,,,No PhD program
+Jeffrey Paris,,,Main appointment outside philosophy
+Jenann Ismael,,Johns Hopkins,
+Jennifer Flynn,,,Main appointment outside philosophy
+Jennifer Hawkins,,Duke,
+Jennifer Herdt,,,Main appointment outside philosophy
+Jennifer M. Windt,,Monash,
+Jennifer Radden,,,Emeritus
+Jennifer Saul,,Waterloo,
+Jennifer Tsien,,,Main appointment outside philosophy
+Jenny Pelletier,,,Current post not found
+Jeremiah Hackett,,,Emeritus
+Jeremy Avigad,,Carnegie Mellon,
+Jeremy Gray,,,Emeritus
+Jeremy Heis,,UC Irvine,
+Jeremy Kuhn,,,Main appointment outside philosophy
+Jeremy Waldron,,,Main appointment outside philosophy
+Jeremy Wyatt,,Waikato,
+Jeroen van den Hoven,,,Main appointment outside philosophy
+Jerome Bickenbach,,,Emeritus
+Jerome Dokic,,EHESS,
+Jerome Gellman,,,Emeritus
+Jerry Samet,,,No PhD program
+Jesper Ryberg,,,No PhD program
+Jesse Alama,,,No current academic post found
+Jessica Begon,,,Main appointment outside philosophy
+Jessica Gordon-Roth,,Minnesota,
+Jill Buroker,,,No PhD program
+Joakim Sandberg,,Gothenburg,
+Joan Bagaria,,,Main appointment outside philosophy
+Joan Landes,,,Emeritus
+Joan Moschovakis,,,Emeritus
+Joe Lau,,Hong Kong,
+Joe Salerno,,Saint Louis,
+Joel Pust,,Delaware,
+Joel Smith,,Carnegie Mellon,
+Joel Velasco,,,No PhD program
+Johann Marek,,,Current post not found
+Johanna Oksala,,Loyola Chicago,
+Johanna Seibt,,Aarhus,
+Johannes Korbmacher,,Utrecht,
+Johannes L. Brandl,,,Emeritus
+John Bickle,,,No PhD program
+John Bishop,,,Emeritus
+John C. Maraldo,,,Current post not found
+John Capps,,,No PhD program
+John Christman,,Penn State,
+John Conley,,,No PhD program
+John Corcoran,,,Deceased
+John Culp,,,Emeritus
+John Dougherty,,,Fixed-term or non-professorial post
+John Drabinski,,,Main appointment outside philosophy
+John Drummond,,,Emeritus
+John Dupré,,Exeter,
+John Earman,,,Emeritus
+John Finnis,,,Emeritus
+John Greco,,Georgetown,
+John Hacker-Wright,,Guelph,
+John Hare,,,Main appointment outside philosophy
+John Heil,,,Retired or moved since 2024
+John Henry,,,Main appointment outside philosophy
+John Hyman,,UCL,
+John Kleinig,,,Emeritus
+John Krummel,,,Main appointment outside philosophy
+John L. Bell,,,Emeritus
+John Lippitt,,,Main appointment outside philosophy
+John Longeway,,,Emeritus
+John Maier,,,No PhD program
+John Marenbon,,,Emeritus
+John Morreall,,,No PhD program
+John Mumma,,,No PhD program
+John Nolt,,,Emeritus
+John P. Pittman,,,No PhD program
+John Palmer,,Florida,
+John Perry,,,Emeritus
+John Preston,,Reading,
+John Protevi,,,Main appointment outside philosophy
+John S. Wilkins,,,No current academic post found
+John Sisko,,,Full-time administrator
+John Stanton-Ife,,,Main appointment outside philosophy
+John Sullins,,,No PhD program
+John Sutton,,,Current post not confirmed
+John Symons,,Kansas,
+John T. Slotemaker,,,No PhD program
+John Tasioulas,,Oxford,
+John Thrasher,,,No PhD program
+John Tucker,,,Main appointment outside philosophy
+John Turri,,Waterloo,
+John W. Carroll,,,Emeritus
+John Walsh,,,Fixed-term research post
+John Whipple,,UIC,
+John Wilcox,,,No current academic post found
+John William Devine,,,Main appointment outside philosophy
+John Wippel,,,Deceased
+John-Jules Meyer,,,Deceased
+Joke Spruyt,,,No PhD program
+Jon Hoover,,,Main appointment outside philosophy
+Jon Miller,,Queen's (Canada),
+Jon Robson,,Nottingham,
+Jonardon Ganeri,,Toronto,
+Jonathan Barker,,,Teaching-track post
+Jonathan Birch,,LSE,
+Jonathan C. Gold,,,Main appointment outside philosophy
+Jonathan Craig Walmsley,,,Current post not found
+Jonathan Dancy,,,Emeritus
+Jonathan Ichikawa,,British Columbia,
+Jonathan Kuyper,,,Main appointment outside philosophy
+Jonathan Lamberton,,,Current post not found
+Jonathan Matheson,,,No PhD program
+Jonathan Parry,,LSE,
+Jonathan Phillips,,,Main appointment outside philosophy
+Jonathan Quong,,USC,
+Jonathan Regier,,,Current post not found
+Jonathan Tallant,,Nottingham,
+Jonathan Way,,Southampton,
+Jonathan Weisberg,,Toronto,
+Jonathan Wolff,,,Main appointment outside philosophy
+Jonathan Y. Tsou,,,No PhD program
+Jordan Pascoe,,Binghamton,
+Jordi Cat,,Indiana (HPS),
+Jorge Gracia,,,Deceased
+Jorge Morales,,Duke,
+Jos Uffink,,,Emeritus
+Josep Puig Montada,,,Emeritus
+Joseph A. Stramondo,,,No PhD program
+Joseph Berkovitz,,Toronto (IHPST),
+Joseph Burke,,,Teaching-track post
+Joseph Heath,,Toronto,
+Joseph LaPorte,,,No PhD program
+Joseph Millum,,St Andrews,
+Joseph Schmid,,,Graduate student
+Joshua Benson,,,Main appointment outside philosophy
+Joshua C. Thurow,,,No PhD program
+Joshua Gert,,,No PhD program
+Joshua Hoffman,,,Emeritus
+Joshua L. Cherniss,,,Main appointment outside philosophy
+Joshua Rasmussen,,,No PhD program
+Joshua Sack,,,Main appointment outside philosophy
+José Bermúdez,,Texas A&M,
+José Ferreirós,,Seville,
+José Filipe Silva,,Helsinki,
+José L. Falguera,,Santiago de Compostela,
+José Manuel García Valverde,,,Current post not confirmed
+Jouko Väänänen,,,Main appointment outside philosophy
+Jouni-Matti Kuukkanen,,,Current post not found
+Joyce C. Havstad,,Utah,
+João Marcos,,,Main appointment outside philosophy
+Joél Biard,,,Emeritus
+Juan Comesaña,,Rutgers,
+Juan S. Piñeros Glasscock,,,No PhD program
+Judith DeCew,,,Deceased
+Judy Whipps,,,No PhD program
+Juhana Toivanen,,,Full-time administrator
+Julia Driver,,UT Austin,
+Julia Tanney,,,Current post not confirmed
+Julian Lamont,,Queensland,
+Julian Reiss,,JKU Linz,
+Julian Wuerth,,Vanderbilt,
+Juliana Bidadanure,,NYU,
+Julie Brumberg-Chaumont,,,Research post outside a philosophy unit
+Julie Dickson,,,Main appointment outside philosophy
+Julie E. Maybee,,CUNY Graduate Center,
+Julie Tannenbaum,,,No PhD program
+Julie Zahle,,Bergen,
+Juliet Floyd,,Boston University,
+Juliette Kennedy,,,Main appointment outside philosophy
+Juliusz Doboszewski,,,Fixed-term research post
+June Yang,,,No PhD program
+Juri Viehoff,,Utrecht,
+Justin Bernstein,,Virginia,
+Justin Capes,,,No PhD program
+Justin D’Arms,,Ohio State,
+Justin Morton,,,Teaching-track post
+Justin Steinberg,,Cornell,
+Justin Sytsma,,Victoria (Wellington),
+Justin Tiwald,,Hong Kong,
+Justin Winzenrieth,,,Graduate student
+Jutta Schickore,,Indiana,
+Jörg Löschke,,Stuttgart,
+K. Scarlett Kingsley,,,Main appointment outside philosophy
+Kadri Vihvelin,,USC,
+Kai Spiekermann,,,Main appointment outside philosophy
+Kalle Puolakka,,,Fixed-term research post
+Kara Richardson,,Syracuse,
+Kareem Khalifa,,UCLA,
+Karen Bollermann,,,Current post not found
+Karen Detlefsen,,Penn,
+Karen Green,,,Emeritus
+Karen J. Warren,,,Deceased
+Karen Neander,,,Deceased
+Karen S. Lewis,,Columbia,
+Karolina Prochownik,,,Main appointment outside philosophy
+Karsten Stueber,,,No PhD program
+Kasper Lippert-Rasmussen,,,Main appointment outside philosophy
+Katalin Bimbó,,Alberta,
+Katarina Perovic,,Iowa,
+Katarzyna M. Jaszczolt,,,Main appointment outside philosophy
+Katerina Bantinaki,,Crete,
+Katerina Ierodiakonou,,Geneva,
+Katharine Jenkins,,Glasgow,
+Katherina Kinzel,,Utrecht,
+Katherine Brading,,Duke,
+Katherine Hawley,,,Deceased
+Katherine Meadows,,Indiana,
+Katherine Thomson-Jones,,,No PhD program
+Katherine Wayne,,,Current post not found
+Kathleen Lennon,,,Emeritus
+Kathrin Glüer,,Stockholm,
+Kathryn Norlock,,,No PhD program
+Kathryn Sophia Belle,,,No current academic post found
+Katia D. Hay,,,Main appointment outside philosophy
+Katie B. Howard,,,No PhD program
+Katie Steele,,ANU,
+Katie Tullmann,,,Current post not found
+Katja Vogt,,Columbia,
+Katrien Devolder,,Oxford,
+Katrin Fischer,,,Current post not found
+Kavita Reddy,,,Graduate student
+Keith Allen Korcz,,,No PhD program
+Keith Campbell,,,Deceased
+Keith Hankins,,,Main appointment outside philosophy
+Keith Peterson,,,No PhD program
+Kelly A. Parker,,,No PhD program
+Kelly Trogdon,,,No PhD program
+Ken Aizawa,,,No PhD program
+Ken Himma,,,Teaching-track post
+Ken Waters,,Calgary,
+Kenneth Seeskin,,,Main appointment outside philosophy
+Kent Gustavsson,,,Current post not found
+Kepa Korta,,Basque Country (UPV/EHU),
+Kevin Aho,,,No PhD program
+Kevin Connolly,,,Current post not found
+Kevin Corrigan,,,Main appointment outside philosophy
+Kevin Guilfoy,,,No PhD program
+Kevin Klement,,UMass Amherst,
+Kevin Lower,,,Graduate student
+Kevin Mulligan,,,Emeritus
+Kevin N. Cawley,,,Current post not confirmed
+Kevin Reuter,,Gothenburg,
+Kevin Schilbrack,,,Main appointment outside philosophy
+Kevin Timpe,,,No PhD program
+Kevin Tobia,,,Main appointment outside philosophy
+Kieran Setiya,,MIT,
+Kimberley Brownlee,,British Columbia,
+Kirill Thompson,,,Current post not found
+Klaas Kraay,,,No PhD program
+Klaus Corcilius,,Tübingen,
+Klodian Coko,,,Fixed-term research post
+Koji Tanaka,,,Current post not confirmed
+Konstantin Genin,,Utah,
+Kourken Michaelian,,Grenoble Alpes,
+Kristen Rundle,,,Current post not confirmed
+Krister Segerberg,,,Deceased
+Kristie Denlinger,,,Current post not found
+Kristin Andrews,,CUNY Graduate Center,
+Kristin Gjesdal,,Temple,
+Kurt Mueller-Vollmer,,,Emeritus
+Kurt Smith,,,No PhD program
+Kwame Gyekye,,,Deceased
+Kyle Stanford,,UC Irvine,
+L. Michael Harrington,,Duquesne,
+Lachlan Walmsley,,,Current post not found
+Lambert Zuidervaart,,,Emeritus
+Lara Denis,,,No PhD program
+Larisa Svirsky,,,Current post not found
+Larry Alexander,,,Main appointment outside philosophy
+Larry M. Jorgensen,,,No PhD program
+Lars Vinx,,,Main appointment outside philosophy
+Laura Crosilla,,,Fixed-term research post
+Laura Danón,,Córdoba (Argentina),
+Laura J. Snyder,,,No current academic post found
+Laura Schroeter,,Melbourne,
+Laura W. Ekstrom,,,No PhD program
+Lauren Ross,,UC Irvine,
+Laurence Carlin,,,No PhD program
+Laurence R. Horn,,,Main appointment outside philosophy
+Lawrence Blum,,,Emeritus
+Lawrence Nolan,,,No PhD program
+Lawrence Pasternack,,,No PhD program
+Lawrence S. Moss,,,Main appointment outside philosophy
+Leah Henderson,,Groningen,
+Leif Wenar,,Stanford,
+Lenhart Schubert,,,Main appointment outside philosophy
+Leo Groarke,,,Full-time administrator
+Leon Horsten,,Konstanz,
+Leon van der Torre,,,Main appointment outside philosophy
+Leonard D. Katz,,,Visiting appointment
+Leonard Lawlor,,Penn State,
+Leonard Levin,,,Main appointment outside philosophy
+Leopold Stubenberg,,,Emeritus
+Leora Batnitzky,,,Main appointment outside philosophy
+Leora Dahan-Katz,,,Main appointment outside philosophy
+Leslie Francis,,Utah,
+Leslie Green,,,Main appointment outside philosophy
+Letitia Meynell,,Dalhousie,
+Lev Vaidman,,,Emeritus
+Lewis Kornhauser,,,Main appointment outside philosophy
+Lex Newman,,Utah,
+Li-Hsiang Rosenlee,,,No PhD program
+Liam Shields,,,Main appointment outside philosophy
+Liesbeth De Mol,,Lille,
+Linda Alcoff,,CUNY Graduate Center,
+Linda Radzik,,Binghamton,
+Linda Zagzebski,,,Emeritus
+Lionel Shapiro,,UConn,
+Lisa Downing,,Ohio State,
+Lisa Gannett,,,No PhD program
+Lisa Herzog,,Groningen,
+Lisa Raphals,,,Main appointment outside philosophy
+Lisa Shabel,,Ohio State,
+Lisa Shapiro,,McGill,
+Lloyd Humberstone,,,Emeritus
+Lloyd Newton,,,Current post not found
+Lorenz Demey,,KU Leuven,
+Lorenzo Casini,,,No PhD program
+Lorenzo Rossi,,,Fixed-term or non-professorial post
+Lori Gruen,,,No PhD program
+Lori Watson,,Washington University in St. Louis,
+Lorne Falkenstein,,,Emeritus
+Louis C. Charland,,,Deceased
+Louis Rouquayrol,,,Research post outside a philosophy unit
+Luca Barlassina,,Sheffield,
+Luca Gasparri,,Lille,
+Luca Guzzardi,,Milan,
+Luca Moretti,,Eastern Piedmont,
+Luca Oliva,,,Main appointment outside philosophy
+Lucas Introna,,,Main appointment outside philosophy
+Lucas Matthews,,,No current academic post found
+Luciano Floridi,,,Main appointment outside philosophy
+Lucie Laplane,,Paris 1,
+Lucius T. Outlaw Jr.,,,Emeritus
+Lucy Hyekyung Jee,,,Current post not found
+Luis Xavier López-Farjeat,,Panamericana,
+Lukas Meyer,,Graz,
+Luke Russell,,Sydney,
+Luvell Anderson,,Illinois,
+Lydia L. Moland,,,No PhD program
+Lydia Patton,,,No PhD program
+M. A. Roberts,,,No PhD program
+M. Andrew Holowchak,,,Emeritus
+M. Folescu,,Missouri,
+M. Randall Holmes,,,Emeritus
+Maarten Franssen,,,Emeritus
+Maarten Hoenen,,,Emeritus
+Madhav Deshpande,,,Emeritus
+Malcolm Keating,,,No PhD program
+Manuel Fasko,,,Fixed-term research post
+Manus Visser,,,Main appointment outside philosophy
+Marc Alspector-Kelly,,,No PhD program
+Marc Artiga,,Valencia,
+Marc Bobro,,,No PhD program
+Marc Ereshefsky,,Calgary,
+Marc Foglia,,,Current post not found
+Marcel Jackson,,,Main appointment outside philosophy
+Marcel Weber,,Geneva,
+Marcello Di Bello,,Arizona State,
+Marcelo Esteban Coniglio,,Unicamp,
+Marcia Homiak,,,No PhD program
+Marcia Robinson,,,Main appointment outside philosophy
+Marcin Lewiński,,,Main appointment outside philosophy
+Marco Genovese,,,Main appointment outside philosophy
+Marco Giovanelli,,Turin,
+Marcus Giaquinto,,,Emeritus
+Marcus Kracht,,,Main appointment outside philosophy
+Marcus P. Adams,,Albany,
+Marcus Rossberg,,UConn,
+Margaret Bowman,,,Teaching-track post
+Margaret Cameron,,Melbourne,
+Margaret Graver,,,Main appointment outside philosophy
+Margaret Kohn,,,Main appointment outside philosophy
+Margaret Meek Lange,,,Current post not found
+Margaret Moore,,Queen's (Canada),
+Margaret Schabas,,British Columbia,
+Marguerite Deslauriers,,McGill,
+Marguerite La Caze,,Queensland,
+Mari Mikkola,,Amsterdam,
+Maria Aloni,,Amsterdam,
+Maria Alvarez,,King's College London,
+Maria Baghramian,,University College Dublin,
+Maria Carla Galavotti,,,Emeritus
+Maria Reicher,,Aachen,
+Marian David,,Graz,
+Marianna Antonutti Marfori,,Paris 1,
+Marianna Ganapini,,,No PhD program
+Maricarmen Martinez,,,Main appointment outside philosophy
+Marie Draz,,,Main appointment outside philosophy
+Marie-Hélène Gorisse,,,Main appointment outside philosophy
+Marije Martijn,,VU Amsterdam,
+Marina DiMarco,,Washington University in St. Louis,
+Mario Guenther,,,Fixed-term or non-professorial post
+Mario Gómez-Torrente,,UNAM,
+Mario Turchetti,,,Emeritus
+Marion Durand,,Oxford,
+Marion Smiley,,,No PhD program
+Mariska Leunissen,,UNC Chapel Hill,
+Marius Stan,,Boston College,
+Marjolein Degenaar,,,Current post not found
+Mark Balaguer,,,No PhD program
+Mark Boespflug,,,No PhD program
+Mark Cain,,Oxford Brookes,
+Mark Colyvan,,Sydney,
+Mark Csikszentmihalyi,,,Main appointment outside philosophy
+Mark J. Edwards,,,Main appointment outside philosophy
+Mark Jago,,Nottingham,
+Mark Kulstad,,,Emeritus
+Mark LeBar,,Florida State,
+Mark Murphy,,,Emeritus
+Mark Philp,,,Main appointment outside philosophy
+Mark Rowlands,,Miami,
+Mark Siderits,,,Emeritus
+Mark Steen,,,No PhD program
+Mark Textor,,King's College London,
+Mark Timmons,,Arizona,
+Mark Webb,,,No PhD program
+Mark Wrathall,,Oxford,
+Mark Wynn,,Oxford,
+Mark van Atten,,ENS Paris,
+Mark van Roojen,,Nebraska–Lincoln,
+Markku Peltonen,,,Main appointment outside philosophy
+Markus Führer,,,Current post not found
+Markus I. Eronen,,Groningen,
+Markus Messling,,,Main appointment outside philosophy
+Markus Schlosser,,,Current post not found
+Marshall D. Willman,,,Current post not found
+Marta Halina,,Cambridge (HPS),
+Martha Bolton,,,Deceased
+Martijn Blaauw,,,Current post not confirmed
+Martijn Warnier,,,Main appointment outside philosophy
+Martin Coleman,,,Current post not confirmed
+Martin Kusch,,Vienna,
+Martin Lin,,Rutgers,
+Martin O’Neill,,York (UK),
+Martin Peterson,,,Retired or moved since 2024
+Martin Schönfeld,,,Current post not found
+Martin Wilkinson,,,Main appointment outside philosophy
+Martina Reuter,,,Main appointment outside philosophy
+Martine Nida-Rümelin,,,Emeritus
+Mary Domski,,New Mexico,
+Mary-Jane Rubenstein,,,Main appointment outside philosophy
+Mary-Louise Gill,,Brown,
+María José Frápolli,,Granada,
+María Manzano,,,Current post not confirmed
+Mateusz Łełyk,,Warsaw,
+Mathias Frisch,,Hannover,
+Mathieu Marion,,UQAM,
+Mats Wahlberg,,,Main appointment outside philosophy
+Matt Duncan,,,No PhD program
+Matt Haber,,Utah,
+Matt Hettche,,,Teaching-track post
+Matt Shafer,,,Main appointment outside philosophy
+Matt Zwolinski,,,No PhD program
+Matteo Ravasio,,,Main appointment outside philosophy
+Matthew Adler,,Duke,
+Matthew Charles,,,Main appointment outside philosophy
+Matthew Cull,,,Fixed-term research post
+Matthew Davidson,,,No PhD program
+Matthew Duncombe,,Nottingham,
+Matthew Festenstein,,,Main appointment outside philosophy
+Matthew Frise,,,No PhD program
+Matthew Fulkerson,,UC San Diego,
+Matthew J. Barker,,,No PhD program
+Matthew McKeever,,,Current post not found
+Matthew S. Bedke,,British Columbia,
+Matthew Soteriou,,Pittsburgh,
+Matthew Talbert,,,No PhD program
+Matthew X. Etchemendy,,,No current academic post found
+Matthias Kaufmann,,,Current post not confirmed
+Matthias Neuber,,,Fixed-term or non-professorial post
+Matthias Steup,,Colorado Boulder,
+Matti Eklund,,Uppsala,
+Mattias Iser,,Binghamton,
+Maureen A. O’Malley,,Sydney (HPS),
+Maurice Hamington,,,No PhD program
+Maurizio Passerin d’Entreves,,,Current post not found
+Mauro Bonazzi,,Bologna,
+Mauro Zonta,,,Deceased
+Max A. Freund,,,Current post not confirmed
+Max Deutsch,,Hong Kong,
+Mechthild Nagel,,,No PhD program
+Megan Burke,,,No PhD program
+Megan Delehanty,,Calgary,
+Meghan Sullivan,,Notre Dame,
+Mehdi Aminrazavi,,,No PhD program
+Meinard Kuhlmann,,,Fixed-term or non-professorial post
+Melinda Bonnie Fagan,,Utah,
+Melinda C. Hall,,,No PhD program
+Melvin Fitting,,,Emeritus
+Merel Noorman,,,No PhD program
+Michael B. Gill,,Edinburgh,
+Michael Barber,,,Emeritus
+Michael Barnes,,Oslo,
+Michael Beaney,,Aberdeen,
+Michael Blake,,University of Washington,
+Michael Bradie,,,Emeritus
+Michael Brownstein,,CUNY Graduate Center,
+Michael Cuffaro,,,Fixed-term research post
+Michael Dietrich,,Pittsburgh (HPS),
+Michael Engel,,,Current post not found
+Michael Franke,,,Main appointment outside philosophy
+Michael Friedman,,,Retired or moved since 2024
+Michael Glanzberg,,Rutgers,
+Michael Hallett,,McGill,
+Michael Hickson,,,No PhD program
+Michael J. Zimmerman,,,Emeritus
+Michael James,,,Main appointment outside philosophy
+Michael Klenk,,,Main appointment outside philosophy
+Michael LeBuffe,,Otago,
+Michael Levine,,,Emeritus
+Michael McKenna,,Arizona,
+Michael Moore,,,Main appointment outside philosophy
+Michael Moortgat,,,Emeritus
+Michael Morreau,,Tromsø,
+Michael Nelson,,UC Riverside,
+Michael Pritchard,,,Emeritus
+Michael Rathjen,,,Main appointment outside philosophy
+Michael Rescorla,,UCLA,
+Michael Ridge,,Edinburgh,
+Michael Rohlf,,Catholic University of America,
+Michael Ruse,,,Emeritus
+Michael Scott,,Manchester,
+Michael Seidler,,,No PhD program
+Michael Thompson,,,Main appointment outside philosophy
+Michael Tooley,,,Emeritus
+Michael Trestman,,,Current post not found
+Michael W. Dunne,,Maynooth,
+Michael Wade,,,Main appointment outside philosophy
+Michael Wallner,,,Fixed-term research post
+Michael Weisberg,,Penn,
+Michael Wreen,,Marquette,
+Michael Zank,,,Main appointment outside philosophy
+Michael Zimmer,,,Main appointment outside philosophy
+Michaela Boenke,,,Fixed-term or non-professorial post
+Michel Bourdeau,,,Emeritus
+Michele Paolini Paoletti,,,Current post not confirmed
+Michelle Grier,,,No PhD program
+Mikel Burley,,Leeds,Joint appointment in philosophy
+Mikko Tolonen,,,Main appointment outside philosophy
+Mikko Yrjönsuuri,,Jyväskylä,
+Miklós Rédei,,LSE,
+Milo Crimi,,,Current post not found
+Miroslav Hanke,,,No current academic post found
+Mitchell Aboulafia,,,Emeritus
+Mitchell Green,,UConn,
+Mohammad Saleh Zarepour,,Manchester,
+Mohammed Rustom,,,No PhD program
+Monika Piotrowska,,Albany,
+Monima Chadha,,Oxford,
+Monique Roelofs,,Amsterdam,
+Morten Fibieger Byskov,,,Current post not found
+Moshe Kahan,,,Main appointment outside philosophy
+Muhammad U. Faruque,,,Main appointment outside philosophy
+Murat Aydede,,British Columbia,
+Murray Shanahan,,,Main appointment outside philosophy
+Nabeel Hamid,,,No PhD program
+Nadja Germann,,Freiburg,
+Naftali Weinberger,,,Fixed-term research post
+Nancy Frankenberry,,,Emeritus
+Naomi Thompson,,Bristol,
+Natalia Strok,,Buenos Aires,
+Natalie Stoljar,,McGill,
+Natalja Deng,,,Main appointment outside philosophy
+Naveen Sundar Govindarajulu,,,No current academic post found
+Neal Tognazzini,,,No PhD program
+Ned Markosian,,UMass Amherst,
+Nedah Nemati,,,Fixed-term research post
+Neera K. Badhwar,,,Emeritus
+Neil Dalal,,Alberta,
+Neil Immerman,,,Emeritus
+Neil Lewis,,Georgetown,
+Neil Roughley,,Duisburg-Essen,
+Neil Tennant,,Ohio State,
+Neri Marsili,,,Fixed-term research post
+Niall Keane,,,No PhD program
+Nicholaos Jones,,,No PhD program
+Nicholas Davey,,,Deceased
+Nicholas F. Stang,,Toronto,
+Nicholas J.J. Smith,,UConn,
+Nicholas Silins,,Cornell,
+Nicholas Smyth,,Fordham,
+Nicholas Teh,,Notre Dame,
+Nick Huggett,,UIC,
+Nick Leonard,,,No PhD program
+Nick Zangwill,,,Emeritus
+Nickolas Pappas,,CUNY Graduate Center,
+Nicola Angius,,,Current post not confirmed
+Nicola Polloni,,Messina,
+Nicola Williams,,,Fixed-term or non-professorial post
+Nicolas Bommarito,,,No PhD program
+Nicolas Clerbout,,,Current post not found
+Nicolas Troquard,,,Main appointment outside philosophy
+Nicos Stavropoulos,,,Main appointment outside philosophy
+Nien-hê Hsieh,,,Current post not confirmed
+Nikhil Krishnan,,Cambridge,
+Nikolaj Jang Lee Linding Pedersen,,,Current post not found
+Nilanjan Das,,Cornell,
+Nils Holtug,,Copenhagen,
+Nils-Hennes Stear,,,Fixed-term research post
+Nina Emery,,,Main appointment outside philosophy
+Nir Eisikovits,,,No PhD program
+Nir Eyal,,Rutgers,
+Noa Ronkin,,,Current post not found
+Noa Shein,,Hebrew University,
+Nora Mills Boyd,,,No PhD program
+Norbert Gratzl,,LMU Munich,
+Norman Daniels,,,Emeritus
+Norva Y. S. Lo,,,Current post not found
+Noëlle McAfee,,Emory,
+Ofra Magidor,,Oxford,
+Olga Lizzini,,,Main appointment outside philosophy
+Olimpia Lombardi,,Buenos Aires,
+Oliver Bott,,,Main appointment outside philosophy
+Oliver Holmes,,,No PhD program
+Oliver Lemon,,,Main appointment outside philosophy
+Oliver Marshall,,,Current post not confirmed
+Oliver Pooley,,Oxford,
+Oliver Schulte,,,Main appointment outside philosophy
+Olivia Sultanescu,,,No PhD program
+On-cho Ng,,,Main appointment outside philosophy
+Ori Herstein,,,Main appointment outside philosophy
+Otávio Bueno,,Miami,
+Owen Hulatt,,York (UK),
+Owen Maroney,,,Teaching-track post
+P. N. Singer,,,Main appointment outside philosophy
+Pablo Gilabert,,,No PhD program
+Pablo Lorenzano,,,No PhD program
+Paisley Livingston,,,Visiting appointment
+Panu Raatikainen,,Tampere,
+Paolo Livieri,,,Current post not found
+Paolo Mancosu,,Berkeley,
+Paolo Turrini,,,Main appointment outside philosophy
+Partha Dasgupta,,,Emeritus
+Pascale Hugon,,,Main appointment outside philosophy
+Pascale Willemsen,,,Fixed-term or non-professorial post
+Pasquale Porro,,Milan,
+Patricia Blanchette,,Notre Dame,
+Patricia Curd,,,Emeritus
+Patricia Easton,,,Current post not confirmed
+Patricia Palacios,,Salzburg,
+Patricia Sheridan,,Guelph,
+Patrick Forber,,,No PhD program
+Patrick Frierson,,,No PhD program
+Patrick Grim,,,Emeritus
+Patrick McAllister,,,Main appointment outside philosophy
+Patrick Rysiew,,Victoria (Canada),
+Patrick Taylor Smith,,,No current academic post found
+Patti Tamara Lenard,,,Main appointment outside philosophy
+Paul Bartha,,British Columbia,
+Paul Draper,,Purdue,
+Paul Egré,,ENS Paris,
+Paul Griffiths,,,Emeritus
+Paul Hoyningen-Huene,,,Emeritus
+Paul Kalligas,,,Deceased
+Paul McNamara,,,No PhD program
+Paul Needham,,,Emeritus
+Paul R. Goldin,,,Current post not confirmed
+Paul Raymont,,,Teaching-track post
+Paul Redding,,,Emeritus
+Paul Rusnock,,,Current post not found
+Paul Snowdon,,,Emeritus
+Paul Streveler,,,Emeritus
+Paul Studtmann,,,No PhD program
+Paul Thagard,,,Emeritus
+Paul Vincent Spade,,,Emeritus
+Paul Weirich,,,Emeritus
+Paul Woodruff,,,Deceased
+Paula Gottlieb,,Wisconsin–Madison,
+Pauline Kleingeld,,Groningen,
+Pawel Garbacz,,Catholic University of Lublin,
+Pedro Pricladnitzky,,,Fixed-term research post
+Peg Brand Weiser,,,Main appointment outside philosophy
+Pekka Väyrynen,,Leeds,
+Penelope Mackie,,,Deceased
+Per Hasle,,,Current post not confirmed
+Perry Zurn,,,No PhD program
+Peter Adamson,,LMU Munich,
+Peter Andrews,,,Emeritus
+Peter Boettke,,,Main appointment outside philosophy
+Peter Bokulich,,,Current post not confirmed
+Peter Carruthers,,Maryland,
+Peter Dybjer,,,Emeritus
+Peter Eardley,,Guelph,
+Peter Forrest,,,Emeritus
+Peter Gildenhuys,,,No PhD program
+Peter Gratton,,,Current post not found
+Peter Hershock,,,No current academic post found
+Peter Hylton,,,Emeritus
+Peter Jones,,,Emeritus
+Peter King,,Toronto,
+Peter Klein,,,Emeritus
+Peter Koellner,,Harvard,
+Peter Langland-Hassan,,Cincinnati,
+Peter Levine,,,No PhD program
+Peter Ludlow,,,No current academic post found
+Peter Mandik,,,No PhD program
+Peter Markie,,,Emeritus
+Peter Menzies,,,Deceased
+Peter Nosco,,,Emeritus
+Peter Osborne,,Kingston,
+Peter Osorio,,,Main appointment outside philosophy
+Peter Pagin,,,Emeritus
+Peter Schroeder-Heister,,,Emeritus
+Peter Schulte,,Umeå,
+Peter Simons,,,Emeritus
+Peter Thielke,,,No PhD program
+Peter W. Evans,,,Fixed-term research post
+Peter West,,,No PhD program
+Peter van Inwagen,,,Emeritus
+Peter Øhrstrøm,,,Emeritus
+Petr Cintula,,,Main appointment outside philosophy
+Philip Atkins,,,Teaching-track post
+Philip Goff,,Durham,
+Philip Kremer,,Toronto,
+Philip Robbins,,Missouri,
+Philippe Balbiani,,,Main appointment outside philosophy
+Philippe Hamou,,Sorbonne Université,
+Phillip Bricker,,,Emeritus
+Phillip Sloan,,,Emeritus
+Phyllis Illari,,,Main appointment outside philosophy
+Pierfrancesco Basile,,,No current academic post found
+Pierluigi Minari,,,Current post not confirmed
+Pierre Destrée,,UCLouvain,
+Pierre Jacob,,,Emeritus
+Pierre-Jean Renaudie,,Lyon 3,
+Pierrick Bourrat,,Macquarie University,
+Pieter Adriaans,,,Emeritus
+Pietro Galliani,,,Main appointment outside philosophy
+Pietro Gori,,,Research post outside a philosophy unit
+Piotr Balcerowicz,,,Main appointment outside philosophy
+Plínio Junqueira Smith,,UNIFESP,
+Quill R Kukla,,Georgetown,
+R. David Walker,,,Current post not found
+R. E. Houser,,,Emeritus
+R. Jay Wallace,,Berkeley,
+R. Lanier Anderson,,Stanford,
+Rachana Kamtekar,,Cornell,
+Rachel A. Ankeny,,Wageningen,
+Rachel Barney,,Toronto,
+Rachel Cohon,,Albany,
+Racheli Haliva,,,Main appointment outside philosophy
+Rafal Urbaniak,,Gdańsk,
+Rahim Acar,,,Main appointment outside philosophy
+Rainer Forst,,Frankfurt,
+Raja Halwani,,,No PhD program
+Ralph Weir,,Lincoln,
+Ram Neta,,UNC Chapel Hill,
+Ramon Alvarado,,Oregon,
+Ramon Jansana,,Barcelona,
+Randall Curren,,Rochester,
+Randolph Clarke,,Florida State,
+Raphael Woolf,,King's College London,
+Raphael van Riel,,Duisburg-Essen,
+Raphaël Millière,,Oxford,
+Raquel Bouso,,,Main appointment outside philosophy
+Rasmus Grønfeldt Winther,,,Fixed-term or non-professorial post
+Rasmus Rendsvig,,,Main appointment outside philosophy
+Raymond Turner,,,Main appointment outside philosophy
+Rebecca Chan,,,No PhD program
+Rebecca Copenhaver,,Washington University in St. Louis,
+Rebecca Wallbank,,,Fixed-term research post
+Rebecca Whisnant,,,No PhD program
+Remy Debes,,Memphis,
+Renee Conroy,,,Emeritus
+Resianne Fontaine,,,Current post not found
+Reuven Brandt,,,Main appointment outside philosophy
+Riccardo Bruni,,Florence,
+Riccardo Chiaradonna,,Roma Tre,
+Riccardo Strobino,,,No PhD program
+Richard Allen,,,No current academic post found
+Richard Amesbury,,Arizona State,
+Richard Bellamy,,,Main appointment outside philosophy
+Richard Bett,,Johns Hopkins,
+Richard C. McCammon,,,No PhD program
+Richard Creath,,,Main appointment outside philosophy
+Richard Cross,,Notre Dame,
+Richard Dagger,,,No PhD program
+Richard E. Grandy,,,Emeritus
+Richard Feldman,,,Emeritus
+Richard Fumerton,,Iowa,
+Richard Gaskin,,Liverpool,
+Richard Hayes,,,Emeritus
+Richard J. Oosterhoff,,,Main appointment outside philosophy
+Richard Jones,,,No current academic post found
+Richard Joyce,,Victoria (Wellington),
+Richard Kraut,,,Emeritus
+Richard Manning,,South Florida,
+Richard Moore,,Warwick,
+Richard Parry,,,Emeritus
+Richard Warner,,,Main appointment outside philosophy
+Richard Zach,,Calgary,
+Richmond Campbell,,,Emeritus
+Richmond Thomason,,,Emeritus
+Rick Anthony Furtak,,,No PhD program
+Rick Grush,,,Emeritus
+Rick Nouwen,,,Main appointment outside philosophy
+Ricki Bliss,,,No PhD program
+Rineke (L.C.) Verbrugge,,,Current post not confirmed
+Rob Reich,,Stanford,
+Robert A. Wilson,,Western Australia,
+Robert B. Griffiths,,,Over 85
+Robert Bishop,,,No PhD program
+Robert Briscoe,,,No PhD program
+Robert Burch,,,Emeritus
+Robert Carter,,,Emeritus
+Robert DiSalle,,Western,
+Robert Eli Sanchez,"Robert Eli Sanchez, Jr.",,No PhD program
+Robert Fullinwider,,,Emeritus
+Robert Gooding-Williams,,Yale,
+Robert Hanna,,,No current academic post found
+Robert Johnson,,Missouri,
+Robert Kirk,,,Emeritus
+Robert Koons,,UT Austin,
+Robert Larmer,,,No PhD program
+Robert M. Gordon,,,Emeritus
+Robert Meunier,,,Fixed-term research post
+Robert Noggle,,,No PhD program
+Robert Roberts,,,Emeritus
+Robert Rynasiewicz,,Johns Hopkins,
+Robert Shaver,,,No PhD program
+Robert Stern,,,Deceased
+Robert Streiffer,,Wisconsin–Madison,
+Robert Talisse,,Vanderbilt,
+Robert Van Gulick,,Syracuse,
+Robert Wicks,,Auckland,
+Robert Young,,,Emeritus
+Robert van Rooij,,Amsterdam,
+Roberta Ballarin,,British Columbia,
+Roberta L. Millstein,,,Emeritus
+Roberto Casati,,ENS Paris,
+Roberto Di Cosmo,,,Main appointment outside philosophy
+Roberto Granieri,,Roma Tre,
+Roberto Lambertini,,,Main appointment outside philosophy
+Roberto Poli,,,Main appointment outside philosophy
+Roberto Torretti,,,Deceased
+Robin Celikates,,FU Berlin,
+Robin Douglass,,,Main appointment outside philosophy
+Robin Hendry,,Durham,
+Robin L. West,,,Main appointment outside philosophy
+Robin Rollinger,,,Visiting appointment
+Robin S. Dillon,,,Emeritus
+Robin Smith,,,Emeritus
+Robin Stenwall,,Lund,
+Rocco Gennaro,,,No PhD program
+Roderick T. Long,,,No PhD program
+Roger Ariew,,South Florida,
+Roger Crisp,,,Emeritus
+Rolando Pérez,,,Emeritus
+Rolf-Peter Horstmann,,,Emeritus
+Roman Frigg,,LSE,
+Ronald Aronson,,,Emeritus
+Ronald Desmet,,,No current academic post found
+Ronald Sundstrom,,,No PhD program
+Ronald de Sousa,,,Emeritus
+Rondo Keele,,,No PhD program
+Ronny Miron,,,Main appointment outside philosophy
+Rosalie Iemhoff,,Utrecht,
+Rosalind Hursthouse,,,Emeritus
+Rosemary Hennessy,,,Main appointment outside philosophy
+Rowan Cruft,,St Andrews,
+Roxanne Marcotte,,,Main appointment outside philosophy
+Roy Cook,,Minnesota,
+Roy Sorensen,,UT Austin,
+Rudolf Makkreel,,,Emeritus
+Rudolf Schuessler,,Bayreuth,
+Russell Dancy,,,Emeritus
+Russell Goodman,,,Emeritus
+Russell L. Friedman,,KU Leuven,
+Ruth Faden,,,Main appointment outside philosophy
+Ryan Conlon,,,Current post not found
+Ryan Muldoon,,Buffalo,
+Ryan Nefdt,,Cape Town,
+Ryan Nichols,,,No PhD program
+Ryan Wasserman,,,No PhD program
+S. Marc Cohen,,,Emeritus
+S. Sara Monoson,,Northwestern,Joint appointment in philosophy
+Saja Parvizian,,,Current post not found
+Sajjad Rizvi,,,Main appointment outside philosophy
+Sam Cowling,,,No PhD program
+Sam Cumming,,UCLA,
+Sameer Bajaj,,Warwick,
+Samia Hesni,,,Main appointment outside philosophy
+Samuel Freeman,,,Emeritus
+Samuel Kerstein,,Maryland,
+Samuel Rickless,,UC San Diego,
+Sandra Shapshay,,CUNY Graduate Center,
+Sandrine Berges,,Bilkent,
+Sanford Goldberg,,Northwestern,
+Santiago Echeverri,,UNAM,
+Sara Bernstein,,UC Santa Cruz,
+Sara Goering,,University of Washington,
+Sara Green,,,Main appointment outside philosophy
+Sara L. Uckelman,,Durham,
+Sarah Hutton,,,Emeritus
+Sarah Pessin,,,No PhD program
+Sarah Song,,,Main appointment outside philosophy
+Sarah Stroud,,UNC Chapel Hill,
+Sarah-Jane Leslie,,Princeton,
+Saul Fisher,,,No PhD program
+Scott A. Davison,,,No PhD program
+Scott Anderson,,British Columbia,
+Scott Davidson,,,No PhD program
+Scott Edgar,,,No PhD program
+Scott F. Gilbert,,,Emeritus
+Scott Pratt,,Oregon,
+Scott Taylor,,,Graduate student
+Seamus Bradley,,,Current post not confirmed
+Sean Aas,,Georgetown,
+Sean Allen-Hermanson,,,No PhD program
+Sean McKeever,,,No PhD program
+Sean Valles,,Michigan State,
+Sebastian Lutz,,Uppsala,
+Sebastian Sequoiah-Grayson,,,Main appointment outside philosophy
+Seena Eftekhari,,,No PhD program
+Selmer Bringsjord,,,Main appointment outside philosophy
+Serena Parekh,,,No PhD program
+Serene Khader,,CUNY Graduate Center,
+Sergei Artemov,,CUNY Graduate Center,
+Sergio Tenenbaum,,Toronto,
+Sergius Kodera,,,Fixed-term or non-professorial post
+Seth Lazar,,,Retired or moved since 2024
+Seumas Miller,,,Main appointment outside philosophy
+Seyed N. Mousavian,,Loyola Chicago,
+Shalom Sadik,,,Current post not confirmed
+Shane D. Courtland,,,Full-time administrator
+Shane Ryan,,,No PhD program
+Shannon Spaulding,,,No PhD program
+Shannon Sullivan,,,No PhD program
+Shannon Vallor,,Edinburgh,
+Sharon A. Lloyd,,USC,
+Sharon Crasnow,,,Emeritus
+Sharon Ryan,,,No PhD program
+Shaun Gallagher,,Memphis,
+Sheila Rabin,,,Emeritus
+Shelby Moser,,,Teaching-track post
+Sheldon Goldstein,,,Current post not confirmed
+Shelley Wilcox,,,No PhD program
+Shen-yi Liao,,,No PhD program
+Sherrilyn Roush,,UCLA,
+Shigenori Nagatomo,,,Main appointment outside philosophy
+Shira Weiss,,,Main appointment outside philosophy
+Siegfried Jaag,,,Fixed-term research post
+Silvia De Toffoli,,IUSS Pavia,
+Simo Knuuttila,,,Emeritus
+Simon Caney,,,Main appointment outside philosophy
+Simon Fitzpatrick,,,No PhD program
+Simon Friederich,,Groningen,
+Simon Trépanier,,,Main appointment outside philosophy
+Siobhan Chapman,,,Main appointment outside philosophy
+Sirine Shebaya,,,No current academic post found
+Slobodan Perovic,,Belgrade,
+Somogy Varga,,Aarhus,
+Sonam Thakchoe,,Tasmania,
+Sonia Di Loreto,,,Main appointment outside philosophy
+Sonja Smets,,Amsterdam,
+Sophie Gibb,,Durham,
+Sophie Kikkert,,,Fixed-term or non-professorial post
+Sophie-Grace Chappell,,Open University,
+Souleymane Bachir Diagne,,,Main appointment outside philosophy
+Stanley Burris,,,Emeritus
+Stathis Psillos,,Athens,
+Stefan Gosepath,,FU Berlin,
+Stefan Kirschner,,,Main appointment outside philosophy
+Stefan Linquist,,Guelph,
+Stefan Sciaraffa,,McMaster,
+Stefania Centrone,,TU Munich,
+Sten Ebbesen,,,Emeritus
+Stephan Blatti,,,Main appointment outside philosophy
+Stephan Guttinger,,Exeter,
+Stephan Hartmann,,LMU Munich,
+Stephan Meier-Oeser,,,Fixed-term or non-professorial post
+Stephanie Rivera Berruz,,Marquette,
+Stephen C. Angle,,,No PhD program
+Stephen Finlay,,Illinois,
+Stephen Grimm,,Fordham,
+Stephen Houlgate,,Warwick,
+Stephen Laurence,,Sheffield,
+Stephen M. Campbell,,,No PhD program
+Stephen M. Downes,,Utah,
+Stephen Mackereth,,,Fixed-term research post
+Stephen Phillips,,,Emeritus
+Stephen Read,,,Emeritus
+Stephen Setman,,,No PhD program
+Stephen Thompson,,,Current post not found
+Stephen Thornton,,,Current post not found
+Stephen Wilkinson,,Lancaster,
+Steve Harvey,,,Emeritus
+Steven French,,,Emeritus
+Steven Hecht Orzack,,,No PhD program
+Steven Kuhn,,,Emeritus
+Steven Luper,,,No PhD program
+Steven Nadler,,Wisconsin–Madison,
+Steven Savitt,,,Emeritus
+Steven Wall,,Arizona,
+Steven Weinstein,,Waterloo,
+Steven Yalowitz,,,No PhD program
+Stewart Candlish,,,Emeritus
+Stewart Duncan,,Buffalo,
+Stuart White,,,Current post not confirmed
+Stéphanie Ruphy,,ENS Paris,
+Sukjae Lee,,Seoul National,
+Sun-Joo Shin,,Yale,
+Sung Ho Kim,,,Main appointment outside philosophy
+Sungho Choi,,Kyung Hee,
+Susan Dieleman,,,No PhD program
+Susan Vineberg,,Wayne State,
+Susana Monsó,,UNED,
+Susana Nuccetelli,,,No PhD program
+Susanna Siegel,,Harvard,
+Susanne Sreedhar,,Boston University,
+Suzanne Dovi,,,Main appointment outside philosophy
+Suzanne Sumner,,,Current post not confirmed
+Sven Ove Hansson,,,Emeritus
+Sylvain Roudaut,,,Fixed-term research post
+Sylvana Tomaselli,,,Main appointment outside philosophy
+Sylvia Berryman,,British Columbia,
+Szilvia Szanyi,,,Current post not found
+T. Parent,,,No PhD program
+Tad Schmaltz,,Michigan,
+Takashi Yagisawa,,,Emeritus
+Talia Bettcher,,,No PhD program
+Tamar Kushnir,,Duke,
+Tamar Rudavsky,,,Emeritus
+Tamás Demeter,,,No current academic post found
+Tarek R. Dika,,Toronto,
+Tatjana Tömmel,,,Current post not found
+Tawrin Baker,,,Visiting appointment
+Ted Toadvine,,Penn State,
+Teemu Toppinen,,Tampere,
+Tengiz Iremadze,,Grigol Robakidze,
+Terence Ball,,,Emeritus
+Terence Parsons,,,Emeritus
+Teresa Baron,,Nottingham,
+Teresa Kouri Kissel,,,No PhD program
+Teresa Robertson Ishii,,UC Santa Barbara,
+Tero Tulenheimo,,,Current post not found
+Terrance McConnell,,,Emeritus
+Terry Nardin,,,Emeritus
+Teruji Thomas,,,Main appointment outside philosophy
+Thaddeus Metz,,Pretoria,
+Theo M. V. Janssen,,,Deceased
+Theodore George,,Texas A&M,
+Theodore M. Lechterman,,,No PhD program
+Therese-Anne Druart,,,Emeritus
+Thierry Coquand,,,Main appointment outside philosophy
+Thom Brooks,,,Main appointment outside philosophy
+Thomas A. Ryckman,,,Emeritus
+Thomas Adajian,,,Emeritus
+Thomas Adams,,,Main appointment outside philosophy
+Thomas Ainsworth,,,Teaching-track post
+Thomas Blanchard,,Bordeaux Montaigne,
+Thomas Bolander,,,Main appointment outside philosophy
+Thomas D. Williams,,Georgetown,
+Thomas Ede Zimmermann,,,Main appointment outside philosophy
+Thomas Feeney,,,No PhD program
+Thomas Izbicki,,,Current post not found
+Thomas Kasulis,,,Emeritus
+Thomas Kelly,,Princeton,
+Thomas Mulligan,,,Main appointment outside philosophy
+Thomas Nickles,,,Emeritus
+Thomas Oberdan,,,Current post not found
+Thomas Raysmith,,,Current post not found
+Thomas Scanlon,,,Main appointment outside philosophy
+Thomas Studer,,,Main appointment outside philosophy
+Thomas Szanto,,Flensburg,
+Thomas Talbott,,,Emeritus
+Thomas Uebel,,,Emeritus
+Thomas Wartenberg,,,Main appointment outside philosophy
+Thomas Williams,,Georgetown,
+Thomas Ågotnes,,,Main appointment outside philosophy
+Till Grüne-Yanoff,,KTH,
+Tim Crane,,CEU,
+Tim Maudlin,,NYU,
+Tim Mulgan,,Auckland,
+Tim Noone,,,Deceased
+Tim O’Keefe,,,No PhD program
+Tim Schroeder,,Rice,
+Timothy Bays,,Notre Dame,
+Timothy Costelloe,,,No PhD program
+Timothy Endicott,,,Current post not confirmed
+Timothy McGrew,,,No PhD program
+Timothy O’Connor,,Indiana,
+Timothy Perrine,,,Fixed-term research post
+Timothy Stoll,,Warwick,
+Timothy Yenter,,,No PhD program
+Titus Stahl,,Groningen,
+Tobias Flattery,,,Teaching-track post
+Tobias Hoffmann,,Sorbonne Université,
+Todd Calder,,,No PhD program
+Todd Gooch,,,No PhD program
+Toivo J. Holopainen,,,Current post not found
+Tom Baldwin,,,Emeritus
+Tom Beauchamp,,,Emeritus
+Tom Christiano,,Arizona,
+Tom Leddy,,,No PhD program
+Tom Parr,,,Main appointment outside philosophy
+Tom Tillemans,,,Emeritus
+Tomasz Bigaj,,Warsaw,
+Tommaso De Robertis,,,Fixed-term research post
+Tommaso Piazza,,Pavia,
+Tony Cheng,,,Main appointment outside philosophy
+Tony Manela,,,No PhD program
+Tony Street,,Notre Dame Australia,
+Torben Braüner,,,Main appointment outside philosophy
+Torbjörn Tännsjö,,,Emeritus
+Torin Alter,,,No PhD program
+Tracy Lupher,,,No PhD program
+Travis Timmerman,,,No PhD program
+Troy Jollimore,,,No PhD program
+Tudor Baetu,,,No PhD program
+Tuomas E. Tahko,,Bristol,
+Tyler Doggett,,,No PhD program
+Tze-Ki Hon,,,Main appointment outside philosophy
+Tzvi Langermann,,,Main appointment outside philosophy
+Valentin Goranko,,Stockholm,
+Valentine Moulard-Leonard,,,Current post not found
+Vaughan Pratt,,,Emeritus
+Victor Caston,,Michigan,
+Victor Rodych,,,No PhD program
+Vincent C. Müller,,,Main appointment outside philosophy
+Vincenzo Crupi,,Turin,
+Vittoria Perrone Compagni,,,Emeritus
+Volker Halbach,,Oxford,
+Volker Leppin,,,Main appointment outside philosophy
+Volker Peckhaus,,,Emeritus
+Voula Tsouna,,UC Santa Barbara,
+Véronique Decaix,,Paris 1,
+Víctor Aranda,,,Current post not confirmed
+W. Julian Korab-Karpowicz,,,Main appointment outside philosophy
+Walter Carnielli,,Unicamp,
+Walter Dean,,Warwick,
+Walter Sinnott-Armstrong,,Duke,
+Wayne Cristaudo,,,Emeritus
+Wayne Davis,,,Emeritus
+Wayne Wu,,Carnegie Mellon,
+Wendy Parker,,,No PhD program
+Wil Waluchow,,,Current post not found
+Wilfrid Hodges,,,Emeritus
+Wilfried Sieg,,Carnegie Mellon,
+Willem deVries,,,No PhD program
+Willi Goetschel,,Toronto,
+William Bechtel,,,Emeritus
+William Bristow,,,No PhD program
+William Chittick,,,Main appointment outside philosophy
+William Clare Roberts,,,Current post not confirmed
+William Ewald,,,Main appointment outside philosophy
+William F. Vallicella,,,Emeritus
+William FitzPatrick,,Rochester,
+William Harms,,,No PhD program
+William Hasker,,,Over 85
+William Lewis,,,No PhD program
+William Lycan,,,Current post not confirmed
+William MacAskill,,,Current post not confirmed
+William Mander,,Oxford,
+William Ramsey,,,No PhD program
+William Robinson,,,Emeritus
+William Scheuerman,,,Current post not confirmed
+William Seager,,,Emeritus
+William Sweet,,,No PhD program
+William Uzgalis,,,No PhD program
+William Wainwright,,,Emeritus
+William Wood,,,Main appointment outside philosophy
+Willow Starr,,Cornell,
+Winthrop Wetherbee,,,Emeritus
+Wojciech Sady,,,Current post not confirmed
+Wolfgang Huemer,,Parma,
+Wolfgang Schwarz,,Edinburgh,
+Wolter Pieters,,,Main appointment outside philosophy
+Wouter Goris,,Bonn,
+Yael Friedman,,,Current post not found
+Yanjing Wang,,Peking,
+Yaroslav Shramko,,,Current post not confirmed
+Yiftach Fehige,,Toronto (IHPST),
+Yishai Cohen,,,No PhD program
+Yitzhak Y. Melamed,,Johns Hopkins,
+Yolaine Escande,,,Main appointment outside philosophy
+Yoshinari Yoshida,,,Fixed-term research post
+Yuri Pines,,,Current post not confirmed
+Zach Weber,,Otago,
+Zachary Braiterman,,,Main appointment outside philosophy
+Zachary Davis,,,No PhD program
+Zachary Hoskins,,Nottingham,
+Zoe Drayson,,UC Davis,
+Zoe McConaughey,,Lille,
+Ádám Tamás Tuboly,,,No current academic post found
+Ásta,,Duke,
+Åsa Wikforss,,Stockholm,
+David Woodruff Smith,,,Emeritus
+Joerg Tuske,,,Salisbury University (no PhD program)

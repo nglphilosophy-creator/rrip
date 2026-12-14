@@ -182,6 +182,33 @@ for r in read("citations.csv"):
 out["CITE_ARTICLES"] = CITES
 values["ct_last"] = max(max(c["l"]) for c in CITES)
 
+# ------------------------------------------------------------------ Stanford Encyclopedia of Philosophy
+SEP = []
+_sep_cut = settings.get("sep_cutoff", "1996-12-13")
+_sep_out = 0
+for r in read("sep_entries.csv"):
+    _latest = max(r.get("first_published", ""), r.get("revised", ""))
+    if not _latest:
+        warn(f"sep_entries.csv: no publication date for {r['entry']}")
+    elif _latest < _sep_cut:
+        _sep_out += 1
+        continue
+    auth = []
+    for n in [a.strip() for a in r["authors"].split(";") if a.strip()]:
+        d, why = credit(n, "sep_entries.csv")
+        auth.append([n, d, why])
+    SEP.append({"s": r["entry"], "t": r["title"] or r["entry"].replace("-", " "), "a": auth})
+out["SEP_ENTRIES"] = SEP
+values["sep_entries"] = len(SEP)
+values["sep_excluded"] = _sep_out
+values["sep_window"] = settings.get("sep_window", "thirty years")
+values["sep_cutoff_text"] = settings.get("sep_cutoff_text", "December 1996")
+if _sep_out == 0:
+    values["sep_window_note"] = "Every current entry meets that test, since the Encyclopedia keeps its entries under revision."
+else:
+    values["sep_window_note"] = f"{_sep_out:,} {'entry falls' if _sep_out == 1 else 'entries fall'} outside the window and {'does' if _sep_out == 1 else 'do'} not count."
+values["sep_as_of"] = settings.get("sep_as_of", settings["as_of"])
+
 # ------------------------------------------------------------------ The Cycle
 JOURNALS = ["Phil Review", "Noûs", "Mind", "PPR", "J. Phil"]
 cyclers = read("cyclers.csv")
